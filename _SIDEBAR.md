@@ -1,22 +1,21 @@
   * [[Downloads]]
-  * [Downloads](Downloads)
-  * [Requirements](Requirements)
-  * [Getting Started](Getting Started)
-    * [What is Duality?](Getting Started#what-is-duality)
-    * [Installing Duality](Getting Started#installing-duality)
-    * [Project Setup](Getting Started#setting-up-a-project)
-    * [Editor Layout](Getting Started#editor-layout)
-    * [Building a Scene](Getting Started#building-a-scene)
-    * [Writing Code](Getting Started#writing-code)
-    * [Run, Debug and Publish](Getting Started#run-debug-and-publish)
-  * [Working with Resources](Resource)
-    * [Introduction](Resource#introduction)
-    * [Overview](Resource#overview)
-    * [Accessing Resources](Resource#accessing-resources)
-    * [Custom Resources](Resource#custom-resources)
-    * [Best Practices](Resource#best-practices)
-  * [Working with GameObjects](GameObject)
-    * [Introduction](GameObject#introduction)
-    * [Overview](GameObject#overview)
-  * [Public Game Content](Public Resources)
-  * [Version History](Project Version History)
+  * [[Requirements]]
+  * [[Getting Started]]
+    * [[What is Duality?|Getting Started#what-is-duality]]
+    * [[Installing Duality|Getting Started#installing-duality]]
+    * [[Project Setup|Getting Started#setting-up-a-project]]
+    * [[Editor Layout|Getting Started#editor-layout]]
+    * [[Building a Scene|Getting Started#building-a-scene]]
+    * [[Writing Code|Getting Started#writing-code]]
+    * [[Run, Debug and Publish|Getting Started#run-debug-and-publish]]
+  * [[Working with Resources|Resource]]
+    * [[Introduction|Resource#introduction]]
+    * [[Overview|Resource#overview]]
+    * [[Accessing Resources|Resource#accessing-resources]]
+    * [[Custom Resources|Resource#custom-resources]]
+    * [[Best Practices|Resource#best-practices]]
+  * [[Working with GameObjects|GameObject]]
+    * [[Introduction|GameObject#introduction]]
+    * [[Overview|GameObject#overview]]
+  * [[Public Game Content|Public Resources]]
+  * [[Version History|Project Version History]]
