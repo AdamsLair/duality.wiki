@@ -1,3 +1,4 @@
+  * [[Downloads]]
   * [Downloads](Downloads)
   * [Requirements](Requirements)
   * [Getting Started](Getting Started)
