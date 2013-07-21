@@ -1,96 +1,71 @@
-
   * **2009-??-??**: Finished the [ZweiDe](http://zweide.fetzenet.de) engine, a 2D game development framework that could be considered a sketchy predecessor to Duality.
-  
-<p align=center>
-<a href="./img/ProjectVersionHistory/ZweiDePreview.jpg" target="_BLANK"><img src="./img/ProjectVersionHistory/ZweiDePreview.jpg" width="300px" /></a></p>
+
+  [[/img/ProjectVersionHistory/ZweiDePreview.jpg|align=center|width=300px]]
 
   * **2010-10-11**: Finished the [Nullpunkt](http://www.indiedb.com/games/nullpunkt-point-zero) project. Its engine and specialized editor system were based on [ZweiDe](http://zweide.fetzenet.de). The decision was made to keep future engines and editor systems more flexible.
   
-<p align=center>
-<a href="./img/ProjectVersionHistory/Nullpunkt.jpg" target="_BLANK"><img src="./img/ProjectVersionHistory/Nullpunkt.jpg" width="300px" /></a></p>
+  [[/img/ProjectVersionHistory/Nullpunkt.jpg|align=center|width=300px]]
 
   * **2010-11-01**: Engine prototyping
-  * **2010-11-20**: Launch of the [http://blog.fetzenet.de developer blog].
+  * **2010-11-20**: Launch of the [developer blog](http://blog.fetzenet.de).
   * **2010-11-21**: First public appearance of the Duality project - yet without a name.
   
-<p align=center>
-<a href="./img/ProjectVersionHistory/Duality1.jpg" target="_BLANK"><img src="./img/ProjectVersionHistory/Duality1.jpg" width="300px" /></a></p>
+  [[/img/ProjectVersionHistory/Duality1.jpg|align=center|width=300px]]
  
   * **2010-11-23**: Experimenting with serialization, cloning, logging and other basic infrastructure.
   * **2010-12-11**: Introducing plugin architecture
   * **2010-12-20**: Official announcement of the Duality project, begin of editor development.
   
-<p align=center>
-<a href="./img/ProjectVersionHistory/Duality2.jpg" target="_BLANK"><img src="./img/ProjectVersionHistory/Duality2.jpg" width="300px" /></a></p>
+  [[/img/ProjectVersionHistory/Duality2.jpg|align=center|width=300px]]
 
   * **2010-12-20**: Material system, texturing, cached rendering, multisampling and other rendering related topics.
   
-<p align=center>
-<a href="./img/ProjectVersionHistory/Duality3.jpg" target="_BLANK"><img src="./img/ProjectVersionHistory/Duality3.jpg" width="300px" /></a></p>
+  [[/img/ProjectVersionHistory/Duality3.jpg|align=center|width=300px]]
 
-  * **2010-12-20**: Working on the Duality editor: Project View, picking techniques.
-  
-<p align=center>
-<a href="./img/ProjectVersionHistory/Duality4.jpg" target="_BLANK"><img src="./img/ProjectVersionHistory/Duality4.jpg" width="250px" /></a>
-<a href="./img/ProjectVersionHistory/Duality5.jpg" target="_BLANK"><img src="./img/ProjectVersionHistory/Duality5.jpg" width="250px" /></a>
-<a href="./img/ProjectVersionHistory/Duality6.jpg" target="_BLANK"><img src="./img/ProjectVersionHistory/Duality6.jpg" width="250px" /></a></p
+  * **2010-12-20**: Working on the Duality editor: Project View, picking techniques. 
+  [[/img/ProjectVersionHistory/Duality4.jpg|width=250px]][[/img/ProjectVersionHistory/Duality5.jpg|width=250px]][[/img/ProjectVersionHistory/Duality6.jpg|width=250px]]
 
   * **2011-03-01**: Mostly Minecraft.
   
-<p align=center>
-<a href="./img/ProjectVersionHistory/Minecraft.jpg" target="_BLANK"><img src="./img/ProjectVersionHistory/Minecraft.jpg" width="300px" /></a><a href="./img/ProjectVersionHistory/Minecraft2.jpg" target="_BLANK"><img src="./img/ProjectVersionHistory/Minecraft2.jpg" width="300px" /></a></p>
+  [[/img/ProjectVersionHistory/Minecraft.jpg|width=300px]][[/img/ProjectVersionHistory/Minecraft2.jpg|width=300px]]
 
   * **2011-04-11**: Prefab system design and implementation.
   * **2011-04-16**: First iteration of the custom Property Grid used in the `Object Inspector`
   
-<p align=center>
-<a href="./img/ProjectVersionHistory/PropertyGrid.jpg" target="_BLANK"><img src="./img/ProjectVersionHistory/PropertyGrid.jpg" width="300px" /></a></p>
+  [[/img/ProjectVersionHistory/PropertyGrid.jpg|align=center|width=300px]]
 
   * **2011-04-16**: The editor slowly takes shape: Scene View, Object Inspector and Resource Inspector added.
   
-<p align=center>
-<a href="./img/ProjectVersionHistory/Duality7.jpg" target="_BLANK"><img src="./img/ProjectVersionHistory/Duality7.jpg" width="300px" /></a></p>
+  [[/img/ProjectVersionHistory/Duality7.jpg|align=center|width=300px]]
 
   * **2011-05-03**: Moved the project to google code and made it open source.
-  * **2011-05-25**: First public demonstration of Dualtiy via [http://www.youtube.com/watch?v=g3FmwBSEy-U video blog].
-  * **2011-06-04**: Implemented an audio subsystem based on OpenAL. Mostly a refined version of the one that was implemented in [http://zweide.fetzenet.de ZweiDe] and [http://www.indiedb.com/games/nullpunkt-point-zero Nullpunkt].
+  * **2011-05-25**: First public demonstration of Dualtiy via [video blog](http://www.youtube.com/watch?v=g3FmwBSEy-U).
+  * **2011-06-04**: Implemented an audio subsystem based on OpenAL. Mostly a refined version of the one that was implemented in [ZweiDe](http://zweide.fetzenet.de) and [Nullpunkt]([http://www.indiedb.com/games/nullpunkt-point-zero).
   
-<p align=center>
-<a href="./img/ProjectVersionHistory/Duality8.jpg" target="_BLANK"><img src="./img/ProjectVersionHistory/Duality8.jpg" width="300px" /></a></p>
+  [[/img/ProjectVersionHistory/Duality8.jpg|align=center|width=300px]]
 
   * **2011-06-07**: Experimenting with smooth sprite animation techniques.
   
-<p align=center>
-<a href="./img/ProjectVersionHistory/Duality9.jpg" target="_BLANK"><img src="./img/ProjectVersionHistory/Duality9.jpg" width="300px" /></a></p>
+  [[/img/ProjectVersionHistory/Duality9.jpg|align=center|width=300px]]
 
-  * **2011-07-08**: Video blog: [http://www.youtube.com/watch?v=UVLaQoIW7D8 Sprite Animation, Text Rendering, Postprocessing]
-  * **2011-08-11**: Video blog: [http://www.youtube.com/watch?v=evF-jln3jFY Asteroids Demo, Serialization, Metadata]
-  * **2011-08-31**: Video blog: [http://www.youtube.com/watch?v=5b7oQXf1iQ4 Documentation]
-  * **2012-02-16**: Video blog: [http://www.youtube.com/watch?v=QzdCjVX7lVY Sandbox, Xml and Physics]
+  * **2011-07-08**: Video blog: [Sprite Animation, Text Rendering, Postprocessing](http://www.youtube.com/watch?v=UVLaQoIW7D8)
+  * **2011-08-11**: Video blog: [Asteroids Demo, Serialization, Metadata](http://www.youtube.com/watch?v=evF-jln3jFY)
+  * **2011-08-31**: Video blog: [Documentation](http://www.youtube.com/watch?v=5b7oQXf1iQ4)
+  * **2012-02-16**: Video blog: [Sandbox, Xml and Physics](http://www.youtube.com/watch?v=QzdCjVX7lVY)
   * **2012-03-21**: Rewrote the custom Property Grid, introduced intelligent drag drop and a complete editor redesign.
+  [[/img/ProjectVersionHistory/Duality10.jpg|width=200px]][[/img/ProjectVersionHistory/Duality11.jpg|width=200px]][[/img/ProjectVersionHistory/Duality12.jpg|width=200px]][[/img/ProjectVersionHistory/Duality13.jpg|width=200px]]
+
+  * **2012-03-26**: Implemented custom Visual Studio [debugger visualizers](http://www.fetzenet.de/blog/?p=616) for Duality.
   
-<p align=center>
-<a href="./img/ProjectVersionHistory/Duality10.jpg" target="_BLANK"><img src="./img/ProjectVersionHistory/Duality10.jpg" width="200px" /></a><a href="./img/ProjectVersionHistory/Duality11.jpg" target="_BLANK"><img src="./img/ProjectVersionHistory/Duality11.jpg" width="200px" /></a><a href="./img/ProjectVersionHistory/Duality12.jpg" target="_BLANK"><img src="./img/ProjectVersionHistory/Duality12.jpg" width="200px" /></a><a href="./img/ProjectVersionHistory/Duality13.jpg" target="_BLANK"><img src="./img/ProjectVersionHistory/Duality13.jpg" width="200px" /></a></p>
+  [[/img/ProjectVersionHistory/DebugVisualizer.jpg|align=center|width=300px]]
 
-  * **2012-03-26**: Implemented custom Visual Studio [http://www.fetzenet.de/blog/?p=616 debugger visualizers] for Duality.
-  
-<p align=center>
-<a href="./img/ProjectVersionHistory/DebugVisualizer.jpg" target="_BLANK"><img src="./img/ProjectVersionHistory/DebugVisualizer.jpg" width="300px" /></a></p>
+  * **2012-04-29**: Ported Farseer Physics to OpenTK and (roughly) added it to the Duality framework. Created a small physics-driven [Tetris demo](https://duality.googlecode.com/svn/trunk/Other/TechDemos/Packages/Tetris.zip).
+  * **2012-07-31**: Finished implementing physics and created a small [Physics demo](https://duality.googlecode.com/svn/trunk/Other/TechDemos/Packages/Physics.zip).
+  [[/img/ProjectVersionHistory/Duality14.png|width=250px]][[/img/ProjectVersionHistory/Duality15.png|width=250px]][[/img/ProjectVersionHistory/Duality16.png|width=250px]][[/img/ProjectVersionHistory/Duality17.png|width=250px]][[/img/ProjectVersionHistory/Duality18.png|width=250px]][[/img/ProjectVersionHistory/Duality19.png|width=250px]]
 
-  * **2012-04-29**: Ported Farseer Physics to OpenTK and (roughly) added it to the Duality framework. Created a small physics-driven [https://duality.googlecode.com/svn/trunk/Other/TechDemos/Packages/Tetris.zip Tetris demo].
-  * **2012-07-31**: Finished implementing physics and created a small [https://duality.googlecode.com/svn/trunk/Other/TechDemos/Packages/Physics.zip Physics demo].
-
-<p align=center>
-<a href="./img/ProjectVersionHistory/Duality14.png" target="_BLANK"><img src="./img/ProjectVersionHistory/Duality14.png" width="250px" /></a><a href="./img/ProjectVersionHistory/Duality15.png" target="_BLANK"><img src="./img/ProjectVersionHistory/Duality15.png" width="250px" /></a><a href="./img/ProjectVersionHistory/Duality16.png" target="_BLANK"><img src="./img/ProjectVersionHistory/Duality16.png" width="250px" /></a></p>
-<p align=center>
-<a href="./img/ProjectVersionHistory/Duality17.png" target="_BLANK"><img src="./img/ProjectVersionHistory/Duality17.png" width="250px" /></a><a href="./img/ProjectVersionHistory/Duality18.png" target="_BLANK"><img src="./img/ProjectVersionHistory/Duality18.png" width="250px" /></a><a href="./img/ProjectVersionHistory/Duality19.png" target="_BLANK"><img src="./img/ProjectVersionHistory/Duality19.png" width="250px" /></a></p>
-
-  * **2012-08-13**: Video blog: [http://www.youtube.com/watch?v=3rAB2GRJfcc Physical Platformer]
+  * **2012-08-13**: Video blog: [Physical Platformer](http://www.youtube.com/watch?v=3rAB2GRJfcc)
   * **2012-08-23**: General usability tweaking in the Duality editor.
-  
-<p align=center>
-<a href="./img/ProjectVersionHistory/Duality20.jpg" target="_BLANK"><img src="./img/ProjectVersionHistory/Duality20.jpg" width="150px" height="150px" /></a><a href="./img/ProjectVersionHistory/Duality21.jpg" target="_BLANK"><img src="./img/ProjectVersionHistory/Duality21.jpg" width="150px" height="150px" /></a><a href="./img/ProjectVersionHistory/Duality22.jpg" target="_BLANK"><img src="./img/ProjectVersionHistory/Duality22.jpg" width="150px" height="150px" /></a><a href="./img/ProjectVersionHistory/Duality23.jpg" target="_BLANK"><img src="./img/ProjectVersionHistory/Duality23.jpg" width="150px" height="150px" /></a><a href="./img/ProjectVersionHistory/Duality24.jpg" target="_BLANK"><img src="./img/ProjectVersionHistory/Duality24.jpg" width="150px" height="150px" /></a></p>
-<p align=center>
+  [[/img/ProjectVersionHistory/Duality20.jpg|width=150px]][[/img/ProjectVersionHistory/Duality21.jpg|width=150px]][[/img/ProjectVersionHistory/Duality22.jpg|width=150px]][[/img/ProjectVersionHistory/Duality23.jpg|width=150px]][[/img/ProjectVersionHistory/Duality24.jpg|width=150px]]
 
-  * **2013-02-18**: Released a [https://duality.googlecode.com/svn/trunk/Other/Resources/Bachelorarbeit_PdfReader.pdf bachelor thesis] dealing with the internals of Duality to the public.
-  
+  * **2013-02-18**: Released a [bachelor thesis](https://duality.googlecode.com/svn/trunk/Other/Resources/Bachelorarbeit_PdfReader.pdf) dealing with the internals of Duality to the public.
+  * **2013-07-21**: Moved project from [google code](https://code.google.com/p/duality/) to to GitHub.
