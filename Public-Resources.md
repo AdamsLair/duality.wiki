@@ -1,9 +1,10 @@
 #Introduction
 
-The Duality subversion repository provides [some resources](Other/Resources) you can use in your own projects. Some (but not all) of them are displayed on this page to give you an idea of what's available.
+The Duality subversion repository provides [some resources](https://github.com/AdamsLair/duality/tree/master/Other/Resources) you can use in your own projects. Some (but not all) of them are displayed on this page to give you an idea of what's available.
 
 #Duality Logos
 
+[[/Other/Resources/Logo/DualitorLogo.png]]
 https://duality.googlecode.com/svn/trunk/Other/Resources/Logo/DualityLogo3_large.png
 https://duality.googlecode.com/svn/trunk/Other/Resources/Logo/DualityLogo3_medium.png
 https://duality.googlecode.com/svn/trunk/Other/Resources/Logo/DualityLogo3_small.png
