@@ -4,7 +4,7 @@ The Duality subversion repository provides [some resources](https://github.com/A
 
 #Duality Logos
 
-[[/Other/Resources/Logo/DualitorLogo.png]]
+[[https://raw.github.com/AdamsLair/duality/master/Other/Resources/Logo/DualitorLogo.png]]
 https://duality.googlecode.com/svn/trunk/Other/Resources/Logo/DualityLogo3_large.png
 https://duality.googlecode.com/svn/trunk/Other/Resources/Logo/DualityLogo3_medium.png
 https://duality.googlecode.com/svn/trunk/Other/Resources/Logo/DualityLogo3_small.png
