@@ -1,16 +1,12 @@
-#summary Working with GameObjects
-#sidebar Sidebar
-
-= Introduction =
+#Introduction
 
 In a component-based gameobject system like the one used in Duality, most objects are represented by a multitude of Components. GameObjects are what glues them together, providing a context and mutual base for each of them. This article should explain the basic principles behind the system.
 
-= Overview =
+#Overview
 
 So, what is a component-based gameobject system? It's easier to begin with what it's _not_: A "classic" approach on modelling object classes and behaviours is some kind of inheritance tree that might look like this:
 
-<p align=center>
-<img src="https://duality.googlecode.com/svn/wiki/img/GameObject/InheritanceHierarchy.png" /></p>
+[[/img/GameObject/InheritanceHierarchy.png|align=center]]
 
 <p>Its structure depends on the games actual needs. Tanks and Cars make noise, so they're likely to need some kind of sound emitting logic. As they're both vehicles, we may directly implement the sound-emitting logic in Vehicle.</p>
 
@@ -20,15 +16,13 @@ To be utmost flexile, why not implement _all_ the logic in GameObject? That soun
 
 The idea behind it is that a GameObject is nothing more than a container and manager of Components. Each Component handles a chunk of specific logic and we are free to compose a GameObject out of any combination of Components at runtime. Here's a list of reasonable examples to give you a more concrete idea of it:
 
-<p align=center>
-<img src="https://duality.googlecode.com/svn/wiki/img/GameObject/ComponentGameObject.png" /></p>
+[[/img/GameObject/ComponentGameObject.png|align=center]]
 
-  * *Transform*: The objects position, rotation and scale in the scene
-  * *Renderer*: Abstract component that handles the objects visual representation. _Requires Transform._
-  * *Camera*: Renders the scene from the objects point of view. _Requires Transform._
-  * *SoundEmitter*: Emits a sound at a specific position in space. _Requires Transform._
+  * **Transform**: The objects position, rotation and scale in the scene
+  * **Renderer**: Abstract component that handles the objects visual representation. _Requires Transform._
+  * **Camera**: Renders the scene from the objects point of view. _Requires Transform._
+  * **SoundEmitter**: Emits a sound at a specific position in space. _Requires Transform._
 
 To avoid ambiguity trouble, a GameObject may in general only contain one Component of each type. 
 
-_Quoted from [http://www.fetzenet.de/blog/?p=79 here]_
-	  
+_Quoted from [this blog posting](http://www.fetzenet.de/blog/?p=79)_
