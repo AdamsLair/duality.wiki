@@ -1,8 +1,8 @@
   * [Downloads](Downloads)
   * [Requirements](Requirements)
   * [Getting Started](Getting Started)
-    * [GettingStarted#Introduction Introduction]
-    * [GettingStarted#Installing_Duality Installing Duality]
+    * [Introduction](Getting Started#Introduction)
+    * [Installing Duality](Getting Started#Installing Duality)
     * [GettingStarted#Setting_up_a_Project Project Setup]
     * [GettingStarted#Editor_Layout Editor Layout]
     * [GettingStarted#Building_a_Scene Building a Scene]
