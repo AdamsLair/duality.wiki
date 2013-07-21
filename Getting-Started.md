@@ -161,7 +161,7 @@ Enough with all the preparations. Time to write some code! Click on the `Open So
 
 In the Solution Explorer you will see two code files are already part of the project: `CorePlugin.cs` and `YourCustomComponentType.cs`. The first one identifies your Duality plugin and provides an interface for global logic. For now, leave it alone. Instead, rename `YourCustomComponentType.cs` to `Player.cs` and do the same to the class that is defined within this file. Open it and you should see the following code:
 
-[code]
+```csharp
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -177,7 +177,7 @@ namespace YourFirstProject
 
     }
 }
-[/code]
+```
 
 It defines a class named Player that derives from the Component base class. This is the primary way to introduce new logic to Duality: By defining custom Components that can then be added to Gameobjects in the editor. Let's implement some basic player ship logic step by step:
 [list=1]
@@ -194,7 +194,7 @@ It defines a class named Player that derives from the Component base class. This
 
 By now, your custom Player Component should look something like this:
 
-[code]
+```csharp
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -230,7 +230,7 @@ namespace YourFirstProject
         }
     }
 }
-[/code]
+```
 
 That's all we need for now. Right-click on the `CorePlugin` project (not the .cs file) in the Solution Explorer and select `Build` to compile the Plugin. Now switch back to the Dualitor - it will notice that you recompiled and automatically reload the Plugin. Now right-click on the player ship Gameobject in the Scene View and select `New / YourFirstProject / Player`. Enter the Sandbox mode. Fly using the arrow keys.
 
@@ -285,6 +285,6 @@ Although it might be tempting to hide your precious source code and game Resourc
 
 #What next?
 
-If you're reading this, you've probably completed this tutorial. So far so good - but what you've got is hardly a game. There may be a lot of open questions, more than a quick intro article like this can cover. How to proceed? First of all, there is the integrated help system (called "Advisor", as you may recall) and the API reference you can invoke via F1 or by opening `DDoc.chm` from the Duality installation package. It explains a lot of vital concepts and may prove to be a helpful source of information. When encountering problems that you can't seem to solve by yourself or just want to ask some questions, a visit to the <a href="http://forum.fetzenet.de/">Duality forums</a> might pay off. There are also some <a href="http://blog.fetzenet.de/">blog entries</a> that might prove helpful.
+If you're reading this, you've probably completed this tutorial. So far so good - but what you've got is hardly a game. There may be a lot of open questions, more than a quick intro article like this can cover. How to proceed? First of all, there is the integrated help system (called "Advisor", as you may recall) and the API reference you can invoke via F1 or by opening `DDoc.chm` from the Duality installation package. It explains a lot of vital concepts and may prove to be a helpful source of information. When encountering problems that you can't seem to solve by yourself or just want to ask some questions, a visit to the [Duality forums](http://forum.fetzenet.de/) might pay off. There are also some [blog entries](http://blog.fetzenet.de/) that might prove helpful.
 
 Other than that - learning by doing is a really powerful concept and Duality does its best to nudge you in the right direction. Explore the possibilities. Click all the buttons and use all the API methods. Create a game prototype. Even better: Create a lot of game prototypes. And most importantly: Have fun! :)
