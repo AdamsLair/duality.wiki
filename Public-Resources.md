@@ -1,6 +1,6 @@
 #Introduction
 
-The Duality subversion repository provides [some resources](/Other/Resources) you can use in your own projects. Some (but not all) of them are displayed on this page to give you an idea of what's available.
+The Duality subversion repository provides [some resources](Other/Resources) you can use in your own projects. Some (but not all) of them are displayed on this page to give you an idea of what's available.
 
 #Duality Logos
 
