@@ -46,7 +46,7 @@ texRef = GameRes.Data.Gfx.SomeObject_Texture;
 texRef = Texture.Checkerboard256;
 ```
 
-You will notice that the type you're dealing with isn't a Resource object but rather a ContentRef<Resource> or IContentRef. Its purpose is to reference Resources in an abstract way based on their actual path. It is an indirection layer that simplifies dealing with certain use cases: While actual Resources may be unavailable, not-yet-loaded, disposed or disposed-and-then-reloaded, their ContentRefs always remain comparable and reliable. You can think of it as a smart reference that knows what it _should_ contain and takes care of actually doing so. _Find more information about the design choices behind ContentRef<T> [here](http://www.fetzenet.de/blog/?p=1037) if you're interested._
+You will notice that the type you're dealing with isn't a Resource object but rather a `ContentRef<Resource>` or `IContentRef`. Its purpose is to reference Resources in an abstract way based on their actual path. It is an indirection layer that simplifies dealing with certain use cases: While actual Resources may be unavailable, not-yet-loaded, disposed or disposed-and-then-reloaded, their ContentRefs always remain comparable and reliable. You can think of it as a smart reference that knows what it _should_ contain and takes care of actually doing so. _Find more information about the design choices behind `ContentRef<T>` [here](http://www.fetzenet.de/blog/?p=1037) if you're interested._
 
 A ContentRef is able to provide some basic information about its content without actually loading the associated Resource. Other than that, it does its best to assist without getting in the way. The following example is an overview of how to use them:
 
@@ -132,9 +132,9 @@ It's quite easy. Just derive from the Resource base class and implement as neede
 
 On referencing Resources:
 
-  * Fields should always use ContentRef<T> instead of T.
-  * Non-private Properties should always use ContentRef<T> instead of T.
-  * Non-private Methods should always use ContentRef<T> instead of T in both parameters and return value.
+  * Fields should always use `ContentRef<T>` instead of `T`.
+  * Non-private Properties should always use `ContentRef<T>` instead of `T`.
+  * Non-private Methods should always use `ContentRef<T>` instead of `T` in both parameters and return value.
   * You may safely hold direct references locally. However, do not store it anywhere except local variables.
 
 ```csharp
@@ -149,14 +149,14 @@ On referencing Resources:
     }
 ```
 
-  * Accessing ContentRef<T>.Res is very cheap - except when the Resource hasn't been loaded before and loading is triggered on-demand. To manually trigger loading, use ContentRef<T>.MakeAvailable(). You can trigger loading of certain data directories using GameRes.Data.MyDirectory.MakeAvailable().
-  * Always assume that content may be unavailable and ContentRef<T>.Res might return null.
+  * Accessing `ContentRef<T>.Res` is very cheap - except when the Resource hasn't been loaded before and loading is triggered on-demand. To manually trigger loading, use `ContentRef<T>.MakeAvailable()`. You can trigger loading of certain data directories using `GameRes.Data.MyDirectory.MakeAvailable()`.
+  * Always assume that content may be unavailable and `ContentRef<T>.Res` might return null.
   
 On other topics:
 
   * Resources should always be fully contained within Dualitys content management system. This means:
-    * Don't load external data on construction or initialization of a Resource. Instead, this data should be contained within the Resource itself or another Resource that is referenced via ContentRef<T>.
+    * Don't load external data on construction or initialization of a Resource. Instead, this data should be contained within the Resource itself or another Resource that is referenced via `ContentRef<T>`.
     * Don't refer to external file or directory paths in general.
-    * Refer to other Resources only using ContentRef<T>. Don't refer to them using a string path.
+    * Refer to other Resources only using `ContentRef<T>`. Don't refer to them using a string path.
   * You shouldn't need to reference GameObjects, Components or anything else that is part of a Scene. If you do, think again.
-  * Flag non-persistent / temporary fields with the [NonSerialized] attribute.
+  * Flag non-persistent / temporary fields with the `[NonSerialized]` attribute.
