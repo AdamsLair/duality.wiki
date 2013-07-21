@@ -1,6 +1,6 @@
-  * [Downloads]
-  * [Requirements]
-  * [GettingStarted]
+  * [Downloads](Downloads)
+  * [Requirements](Requirements)
+  * [Getting Started](Getting Started)
     * [GettingStarted#Introduction Introduction]
     * [GettingStarted#Installing_Duality Installing Duality]
     * [GettingStarted#Setting_up_a_Project Project Setup]
@@ -8,14 +8,14 @@
     * [GettingStarted#Building_a_Scene Building a Scene]
     * [GettingStarted#Writing_Code Writing Code]
     * [GettingStarted#Run,_Debug_and_Publish Run, Debug and Publish]
-  * [Resource Working with Resources]
+  * [Working with Resources](Resource)
     * [Resource#Introduction Introduction]
     * [Resource#Overview Overview]
     * [Resource#Accessing_Resources Accessing Resources]
     * [Resource#Custom_Resources Custom Resources]
     * [Resource#Best_Practices Best Practices]
-  * [GameObject Working with GameObjects]
+  * [Working with GameObjects](GameObject)
     * [GameObject#Introduction Introduction]
     * [GameObject#Overview Overview]
-  * [PublicResources Public Game Content]
-  * [ProjectVersionHistory Version History]
+  * [Public Game Content](Public Resources)
+  * [Version History](Project Version History)
