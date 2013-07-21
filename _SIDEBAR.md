@@ -7,15 +7,15 @@
     * [Editor Layout](Getting Started#editor-layout)
     * [Building a Scene](Getting Started#building-a-scene)
     * [Writing Code](Getting Started#writing-code)
-    * [Run, Debug and Publish](Getting Started#run,-debug-and-publish)
+    * [Run, Debug and Publish](Getting Started#run-debug-and-publish)
   * [Working with Resources](Resource)
-    * [Resource#Introduction Introduction]
-    * [Resource#Overview Overview]
-    * [Resource#Accessing_Resources Accessing Resources]
-    * [Resource#Custom_Resources Custom Resources]
-    * [Resource#Best_Practices Best Practices]
+    * [Introduction](Resource#introduction)
+    * [Overview](Resource#overview)
+    * [Accessing Resources](Resource#accessing-resources)
+    * [Custom Resources](Resource#custom-resources)
+    * [Best Practices](Resource#best-practices)
   * [Working with GameObjects](GameObject)
-    * [GameObject#Introduction Introduction]
-    * [GameObject#Overview Overview]
+    * [Introduction](GameObject#introduction)
+    * [Overview](GameObject#overview)
   * [Public Game Content](Public Resources)
   * [Version History](Project Version History)
