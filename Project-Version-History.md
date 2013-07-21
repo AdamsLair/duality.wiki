@@ -61,10 +61,12 @@
 
   * **2012-04-29**: Ported Farseer Physics to OpenTK and (roughly) added it to the Duality framework. Created a small physics-driven [Tetris demo](https://duality.googlecode.com/svn/trunk/Other/TechDemos/Packages/Tetris.zip).
   * **2012-07-31**: Finished implementing physics and created a small [Physics demo](https://duality.googlecode.com/svn/trunk/Other/TechDemos/Packages/Physics.zip).
+
   [[/img/ProjectVersionHistory/Duality14.png|width=250px]][[/img/ProjectVersionHistory/Duality15.png|width=250px]][[/img/ProjectVersionHistory/Duality16.png|width=250px]][[/img/ProjectVersionHistory/Duality17.png|width=250px]][[/img/ProjectVersionHistory/Duality18.png|width=250px]][[/img/ProjectVersionHistory/Duality19.png|width=250px]]
 
   * **2012-08-13**: Video blog: [Physical Platformer](http://www.youtube.com/watch?v=3rAB2GRJfcc)
   * **2012-08-23**: General usability tweaking in the Duality editor.
+
   [[/img/ProjectVersionHistory/Duality20.jpg|width=150px]][[/img/ProjectVersionHistory/Duality21.jpg|width=150px]][[/img/ProjectVersionHistory/Duality22.jpg|width=150px]][[/img/ProjectVersionHistory/Duality23.jpg|width=150px]][[/img/ProjectVersionHistory/Duality24.jpg|width=150px]]
 
   * **2013-02-18**: Released a [bachelor thesis](https://duality.googlecode.com/svn/trunk/Other/Resources/Bachelorarbeit_PdfReader.pdf) dealing with the internals of Duality to the public.
