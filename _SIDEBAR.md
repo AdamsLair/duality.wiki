@@ -1,7 +1,7 @@
   * [Downloads](Downloads)
   * [Requirements](Requirements)
   * [Getting Started](Getting Started)
-    * [Introduction](Getting Started#introduction)
+    * [What is Duality?](Getting Started#what-is-duality)
     * [Installing Duality](Getting Started#installing-duality)
     * [GettingStarted#Setting_up_a_Project Project Setup]
     * [GettingStarted#Editor_Layout Editor Layout]
