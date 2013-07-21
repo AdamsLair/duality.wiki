@@ -24,24 +24,33 @@ Basically, there are three ways of accessing Resources:
 
   * Request it from the ContentProvider. This will also load the Resource and make it directly available: 
 
-    texRef = ContentProvider.RequestContent<Texture>(@"Data\Gfx\SomeObject.Texture.res");
+```csharp
+texRef = ContentProvider.RequestContent<Texture>(@"Data\Gfx\SomeObject.Texture.res");
+```
 
   * Reference it directly. This will load the Resource as soon as it is accessed:
 
-    texRef = new ContentRef<Texture>(null, @"Data\Gfx\SomeObject.Texture.res");
+```csharp
+texRef = new ContentRef<Texture>(null, @"Data\Gfx\SomeObject.Texture.res");
+```
 
   * Access it using the GameRes namespace. This is essentially a safe variant of #1 as invalid paths or wrong types will show up as compiler errors. When accessing specific Resources directly, this method is recommended:
 
-    texRef = GameRes.Data.Gfx.SomeObject_Texture;
+```csharp
+texRef = GameRes.Data.Gfx.SomeObject_Texture;
+```
 
   * Default Resources (i.e. the ones that are embedded directly in the Duality binaries) can be accessed using static methods on their respective class: 
 
-    texRef = Texture.Checkerboard256;
+```csharp
+texRef = Texture.Checkerboard256;
+```
 
 You will notice that the type you're dealing with isn't a Resource object but rather a ContentRef<Resource> or IContentRef. Its purpose is to reference Resources in an abstract way based on their actual path. It is an indirection layer that simplifies dealing with certain use cases: While actual Resources may be unavailable, not-yet-loaded, disposed or disposed-and-then-reloaded, their ContentRefs always remain comparable and reliable. You can think of it as a smart reference that knows what it _should_ contain and takes care of actually doing so. _Find more information about the design choices behind ContentRef<T>  [here](http://www.fetzenet.de/blog/?p=1037) if you're interested._
 
 A ContentRef is able to provide some basic information about its content without actually loading the associated Resource. Other than that, it does its best to assist without getting in the way. The following example is an overview of how to use them:
 
+```csharp
     // Access a Resource
     ContentRef<Pixmap> pixmapRef = GameRes.Data.Gfx.SomeObject_Pixmap;
     Pixmap pixmap = pixmapRef.Res;
@@ -94,11 +103,13 @@ A ContentRef is able to provide some basic information about its content without
     // Interface class
     IContentRef resRefInterface = resRef;
     // ... access properties, Is, As, etc.
+```
 
 #Custom Resources
 
 In some cases, you might want to have your own kind of static or global data: Game rules, blueprints, shared states, whatever your specific game needs to store in or read from files. Long story short, here's how it works:
 
+```csharp
     [Serializable]
     public class YourCustomResource : Resource
     {
@@ -113,6 +124,7 @@ In some cases, you might want to have your own kind of static or global data: Ga
             set { this.someFloatValue = value; }
         }
     }
+```
 
 It's quite easy. Just derive from the Resource base class and implement as needed. You will be able to create, configure and use your custom Resource type in the editor just like all the other Resources. For a quick test, right-click in the Project View and select New / YourProjectNamespace / YourCustomResource.
 
@@ -125,6 +137,7 @@ On referencing Resources:
   * Non-private Methods should always use ContentRef<T> instead of T in both parameters and return value.
   * You may safely hold direct references locally. However, do not store it anywhere except local variables.
 
+```csharp
     protected void SomeMethod(ContentRef<Pixmap> somePixmapRef)
     {
         Pixmap directRef = somePixmapRef.Res;
@@ -134,6 +147,7 @@ On referencing Resources:
         directRef.DoSomethingElse();
         directRef.DoSomethingReallyUseful();
     }
+```
 
   * Accessing ContentRef<T>.Res is very cheap - except when the Resource hasn't been loaded before and loading is triggered on-demand. To manually trigger loading, use ContentRef<T>.MakeAvailable(). You can trigger loading of certain data directories using GameRes.Data.MyDirectory.MakeAvailable().
   * Always assume that content may be unavailable and ContentRef<T>.Res might return null.
