@@ -12,7 +12,7 @@ Your first steps should be to check, whether your system meets all the requireme
 
   # Make sure that the *.Net Framework 4.0* (or higher) is installed on your system. It usually is, since it comes with Windows Update and is a requirement for a lot of modern applications. If you're not sure whether to get it or not, you may just [https://www.google.de/#hl=en&q=.net+framework+4.0 download it] and let the installer decide.
   # Next, you're going to need *Visual Studio*, which will be your main tool for writing source code. If you happen to have a professional version of it laying around, you can use that one. Otherwise, you can get a free version from Microsoft, just look for [https://www.google.de/#hl=en&q=Visual+Studio+C%23+Express Visual C# Express]. Download it and install it.
-  # Now get the [https://duality.googlecode.com/svn/trunk/Other/NightlyBuild/Package/Duality.zip latest binary package] of Duality. It should be a .zip file. Extract it and run *`DualityEditor.exe`*. You should see a splash screen followed by the Duality environment.
+  # Now get the [https://duality.googlecode.com/svn/trunk/Other/NightlyBuild/Package/Duality.zip latest binary package] of Duality. It should be a .zip file. Extract it and run *DualityEditor.exe*. You should see a splash screen followed by the Duality environment.
 
 That's it! You have successfully installed Duality.
 
@@ -25,12 +25,12 @@ Each application handles its files and projects differently, but most of them de
 
 While this approach may sound ridiculous at first, there is a practical reason for it: Duality is still under development and backwards compatibility can not always be guaranteed. Looking at long term development, it can't be entirely ruled out that there are updates that will break projects set up in previous versions of Duality. By carrying its own version of engine and editor, each project will remain safely play- end editable. Although you can still update them manually, old projects can live on without issues.
 
-A Duality project spans the folder in which editor and engine application are located, as well as all of its subfolders. Thus, the folder to which you've extracted the binary package during installation already *is* a Duality project! It hasn't been set up specifically, but still: Nothing prevents you from developing your game right there. While setting up a new project can be as easy as copying a folder, Duality also has a `New Project` dialog that allows you to do some more advanced setup. Select `File / New Project...` to create a new project:
+A Duality project spans the folder in which editor and engine application are located, as well as all of its subfolders. Thus, the folder to which you've extracted the binary package during installation already *is* a Duality project! It hasn't been set up specifically, but still: Nothing prevents you from developing your game right there. While setting up a new project can be as easy as copying a folder, Duality also has a New Project dialog that allows you to do some more advanced setup. Select File / New Project... to create a new project:
 
 <p align=center>
 <img src="https://duality.googlecode.com/svn/wiki/img/GettingStarted/NewProjectMenu.png" /></p>
 
-You will see the following dialog. Select `Empty Project` as project template, select a destination folder and enter a name for your new project. It will be used for several purposes such as the name of your project folder, the default namespace of source code, etc.
+You will see the following dialog. Select Empty Project as project template, select a destination folder and enter a name for your new project. It will be used for several purposes such as the name of your project folder, the default namespace of source code, etc.
 
 <p align=center>
 <img src="https://duality.googlecode.com/svn/wiki/img/GettingStarted/NewProjectDialog.png" /></p>
@@ -44,11 +44,11 @@ There you are, sitting in front of your computer screen and staring at some grey
 <p align=center>
 <img src="https://duality.googlecode.com/svn/wiki/img/GettingStarted/DualitorViews.png" /></p>
 
-  # *Project View*: This area is essentially a filtered file system browser rooted at your projects Data folder. In other words: This is where all your game content goes. It shows all the Resources your project has and the ones that are embedded in Duality itself. The latter ones are called `Default` and are always available.
+  # *Project View*: This area is essentially a filtered file system browser rooted at your projects Data folder. In other words: This is where all your game content goes. It shows all the Resources your project has and the ones that are embedded in Duality itself. The latter ones are called Default and are always available.
   # *Scene View*: While the Project View deals with Resources, the Scene View deals with Gameobjects and Components. It shows the contents of the currently active Scene as a hierarchial scene graph.
-  # *Camera View*: Shows the currently active Scene from a camera objects viewport. You can navigate by turning the Mouse Wheel or holding Middle or Right Mouse Button. Try it! If you don't quite get a feel for this kind of navigation, there is also an alternative set of camera controls: When holding the Space Bar, you can drag and turn the scene around using both Mouse Wheel and Left / Right Mouse Buttons. In the upper right of the Camera View, you can select a single Editing State and multiple View Layers. By default, the Scene Editor should be active, as well as the Grid Layer. Note that you can open as many Camera Views as you like, just select `View / Camera View`.
-  # *Object Inspector*: As in most other applications, you will occasionally select objects. The Object Inspectors job is to show their properties and allow you to edit them. If you open multiple Object Inspectors using `View / Object Inspector`, selection changes will be split among them.
-  # *Advisor*: Especially useful for beginners, the Advisors job is to provide helpful information about whatever your Mouse Cursor is currently hovering. If you want to know what a specific Button, Property or Object does, try hovering it and take a look at what the Advisor tells you. For more detailed information, press F1 while hovering something - it will open an external help file whenever such topic is available. If you accidently close the Advisor, you'll find it under `Help / Advisor`.
+  # *Camera View*: Shows the currently active Scene from a camera objects viewport. You can navigate by turning the Mouse Wheel or holding Middle or Right Mouse Button. Try it! If you don't quite get a feel for this kind of navigation, there is also an alternative set of camera controls: When holding the Space Bar, you can drag and turn the scene around using both Mouse Wheel and Left / Right Mouse Buttons. In the upper right of the Camera View, you can select a single Editing State and multiple View Layers. By default, the Scene Editor should be active, as well as the Grid Layer. Note that you can open as many Camera Views as you like, just select View / Camera View.
+  # *Object Inspector*: As in most other applications, you will occasionally select objects. The Object Inspectors job is to show their properties and allow you to edit them. If you open multiple Object Inspectors using View / Object Inspector, selection changes will be split among them.
+  # *Advisor*: Especially useful for beginners, the Advisors job is to provide helpful information about whatever your Mouse Cursor is currently hovering. If you want to know what a specific Button, Property or Object does, try hovering it and take a look at what the Advisor tells you. For more detailed information, press F1 while hovering something - it will open an external help file whenever such topic is available. If you accidently close the Advisor, you'll find it under Help / Advisor.
   # *Log View*: Logging is a powerful debugging device and the Log View provides a clean look at what your game, engine and editor are writing to their logs. If expected errors occur, they will be logged. If unexpected errors occur, they will be logged as well. Ideally, both shouldn't happen - but you know how it is. The Log View helps you keeping an eye on it.
 
 = Building a Scene =
@@ -84,7 +84,7 @@ Now take a look at the Gameobjects that have been created by your dragdrop actio
 
 These pieces are called Components and they are what all Gameobjects get their behavior and properties from. Each Component carries one single bit of functionality and cares for nothing else: *Transform* provides Position, Rotation and Scale properties to locate an object in space. *SpriteRenderer* displays an object as a sprite. A Gameobjects job is to take a group of distinct Components and pack them together to one entity, so the resulting objects are both located in space and rendered as a sprite. Since each Gameobject is composed dynamically, adding or removing functionality to existing objects is easy, as it purely depends on what Components it carries.
 
-If you navigate through the current Scene ([#Editor_Layout Remember]: Mouse Wheel / Right Mouse Button) you will notice that both ship and background are placed on the same layer: The background doesn't really seem far away and it might even show up in front of the ship! That's not how it should look like, so let's change it. Select the `SpaceBg` Gameobject and the Object Inspector will display its properties, tabbed by Component. Open the Transform tab by clicking the plus sign on its left. Set the *Position* property to (0, 0, 9500). These coordinates describe the objects location in X (left to right), Y (top to bottom) and Z (near to far).
+If you navigate through the current Scene ([#Editor_Layout Remember]: Mouse Wheel / Right Mouse Button) you will notice that both ship and background are placed on the same layer: The background doesn't really seem far away and it might even show up in front of the ship! That's not how it should look like, so let's change it. Select the SpaceBg Gameobject and the Object Inspector will display its properties, tabbed by Component. Open the Transform tab by clicking the plus sign on its left. Set the *Position* property to (0, 0, 9500). These coordinates describe the objects location in X (left to right), Y (top to bottom) and Z (near to far).
 
 <p align=center>
 <img src="https://duality.googlecode.com/svn/wiki/img/GettingStarted/MoveSpaceBg.png" /></p>
@@ -94,7 +94,7 @@ When moving the Camera View now, the background has the appropriate distance but
 <p align=center>
 <img src="https://duality.googlecode.com/svn/wiki/img/GettingStarted/ScaleSpaceBg.png" /></p>
 
-To prevent us from accidently selecting, moving or scaling the background object from now on, right-click on it in the Scene View and select `Lock / Hide` object. This is a pure editor setting that will have no effect on the actual game environment. Locked objects will appear greyed out in the Scene View and cannot be selected by hovering or clicking inside the Camera View.
+To prevent us from accidently selecting, moving or scaling the background object from now on, right-click on it in the Scene View and select Lock / Hide object. This is a pure editor setting that will have no effect on the actual game environment. Locked objects will appear greyed out in the Scene View and cannot be selected by hovering or clicking inside the Camera View.
 
 <p align=center>
 <img src="https://duality.googlecode.com/svn/wiki/img/GettingStarted/LockSpaceBg.png" /></p>
@@ -104,12 +104,12 @@ After configuring the background, we should do the same for the player ship. Rig
   # In the first approach, we might just listen for user input and directly interfere with the Transform properties Position and Rotation, which is very easy to handle and allows us direct control over all the math behind player movement. This is good if we don't require physically "correct" behavior and don't want physics to interfere with the game code.
   # On the other hand, there is the physics-driven approach. Instead of doing the math ourselfs, we can just define the objects physical shape and apply forces to it like a thruster would. The main advantage is flexibility towards physical object interaction and a believable collision response right from the beginning.
   
-For this tutorial, we'll use the second approach. Right-click on the player ship Gameobject and select `New / Physics / RigidBody`. A RigidBody defines an objects shape and other physical properties like mass, friction or restitution. Rigid bodies can collide and interact with each other. Note that Duality physics is purely two-dimensional. An objects Z value is simply ignored during simulation.
+For this tutorial, we'll use the second approach. Right-click on the player ship Gameobject and select New / Physics / RigidBody. A RigidBody defines an objects shape and other physical properties like mass, friction or restitution. Rigid bodies can collide and interact with each other. Note that Duality physics is purely two-dimensional. An objects Z value is simply ignored during simulation.
 
 <p align=center>
 <img src="https://duality.googlecode.com/svn/wiki/img/GettingStarted/AddRigidBody.png" /></p>
 
-By default, RigidBody Components assume a circular shape. Since our space ship isn't a ball, we should fix that. Click on the Camera View combobox that says `Scene Editor` and switch it to `RigidBody Editor`.
+By default, RigidBody Components assume a circular shape. Since our space ship isn't a ball, we should fix that. Click on the Camera View combobox that says Scene Editor and switch it to RigidBody Editor.
 
 <p align=center>
 <img src="https://duality.googlecode.com/svn/wiki/img/GettingStarted/SwitchToRigidBodyEditor.png" /></p>
@@ -124,19 +124,19 @@ However, there are two things to keep in mind:
 <p align=center>
 <img src="https://duality.googlecode.com/svn/wiki/img/GettingStarted/DefineShipShape.png" /></p>
 
-After defining the ships shape, be sure to switch back to the Scene Editor mode. Let's see what happens when we run the game. In Duality, you don't need to actually run the game to see that: The editing environment has a built-in testing mode called *Sandbox*, which allows you to see the game in action while at the same time being able to use full editing functionality. The current Scenes state is saved when entering the Sandbox and restored after exiting it. However, the current Scene has never been saved anywhere, so better do it now. Click on the `Save Scene` button in the Scene View and a new Scene Resource will appear in the Project View. Enter a suitable name and hit return to accept.
+After defining the ships shape, be sure to switch back to the Scene Editor mode. Let's see what happens when we run the game. In Duality, you don't need to actually run the game to see that: The editing environment has a built-in testing mode called *Sandbox*, which allows you to see the game in action while at the same time being able to use full editing functionality. The current Scenes state is saved when entering the Sandbox and restored after exiting it. However, the current Scene has never been saved anywhere, so better do it now. Click on the Save Scene button in the Scene View and a new Scene Resource will appear in the Project View. Enter a suitable name and hit return to accept.
 
 <p align=center>
 <img src="https://duality.googlecode.com/svn/wiki/img/GettingStarted/SaveScene.png" /></p>
 
-The current Scene is now safely stored in the Resource file that you've just named. A *Scene* Resource represents a single level or stage of your game. When double-clicking a Scene Resource in the Project View, it will be opened for editing. You don't need to do that now, because the Scene you just saved is still open. Let's see what happens when entering the Sandbox. Click `Enter Sandbox mode` in the toolbar and watch. _Here's a hint: Zoom out a little before you do it._
+The current Scene is now safely stored in the Resource file that you've just named. A *Scene* Resource represents a single level or stage of your game. When double-clicking a Scene Resource in the Project View, it will be opened for editing. You don't need to do that now, because the Scene you just saved is still open. Let's see what happens when entering the Sandbox. Click Enter Sandbox mode in the toolbar and watch. _Here's a hint: Zoom out a little before you do it._
 
 <p align=center>
 <img src="https://duality.googlecode.com/svn/wiki/img/GettingStarted/EnterSandboxMode.png" /></p>
 
 As you will notice, the ship falls down. Why? Because by default, Duality applies gravity to all physical objects. In space, however, there shouldn't be any gravity. To fix that, exit the Sandbox mode (This is important - otherwise, your changes will be reset after doing so later on), select the Scene Resource in the Project View and adjust its *GlobalGravity* property to (0, 0). When you hit Play again, the space ship will no longer fall down. 
 
-The Sandbox is a good way to test how certain things behave when running the game, and you can use all of Dualitors editing functionality during debug sessions. You can even go one step further and actually play the game inside the editor. The Camera View has a special mode for that. It's called `Game View` and can be selected the same way you selected the `RigidBody Editor` before. However, we don't want to lose the Scene Editor so it'll be best to open a second Camera View. Click on `View / Camera`. 
+The Sandbox is a good way to test how certain things behave when running the game, and you can use all of Dualitors editing functionality during debug sessions. You can even go one step further and actually play the game inside the editor. The Camera View has a special mode for that. It's called Game View and can be selected the same way you selected the RigidBody Editor before. However, we don't want to lose the Scene Editor so it'll be best to open a second Camera View. Click on View / Camera. 
 
 <p align=center>
 <img src="https://duality.googlecode.com/svn/wiki/img/GettingStarted/CreateCamView.png" /></p>
@@ -146,31 +146,31 @@ A new Camera View will open tabbed to the existing one. Grab the tab and and dra
 <p align=center>
 <img src="https://duality.googlecode.com/svn/wiki/img/GettingStarted/LayoutCamView.png" /></p>
 
-Now that we have both views aligned vertically, switch the new one from `Scene Editor` to `Game View`. It will now show you the current Scene viewn the same way it would when running the game. But why is it _all black?_ Did we miss something?
+Now that we have both views aligned vertically, switch the new one from Scene Editor to Game View. It will now show you the current Scene viewn the same way it would when running the game. But why is it _all black?_ Did we miss something?
 
-Yes, we actually did: While each Camera View provides its own internal Camera object to observe the Scene for editing purposes, we never created an actual Camera object for the game itself. When using the `Game View` mode, we see the Scene through the eyes of its observer - but there is none! Only the two Gameobjects for player ship and background, but neither of them carries a Camera Component. So let's create a Camera object for our Scene.
+Yes, we actually did: While each Camera View provides its own internal Camera object to observe the Scene for editing purposes, we never created an actual Camera object for the game itself. When using the Game View mode, we see the Scene through the eyes of its observer - but there is none! Only the two Gameobjects for player ship and background, but neither of them carries a Camera Component. So let's create a Camera object for our Scene.
 
 <p align=center>
 <img src="https://duality.googlecode.com/svn/wiki/img/GettingStarted/CreateCamera.png" /></p>
 
-Right-click on an empty spot in the Scene View and select `New / Graphics / Camera`. You will notice that the Game View now shows our background image, but not the space ship. That's because it is too near to be seen. Select the newly created Camera object and set its Position to (0, 0, -500). You should now see both background and space ship in the Game View. 
+Right-click on an empty spot in the Scene View and select New / Graphics / Camera. You will notice that the Game View now shows our background image, but not the space ship. That's because it is too near to be seen. Select the newly created Camera object and set its Position to (0, 0, -500). You should now see both background and space ship in the Game View. 
 
 <p align=center>
 <img src="https://duality.googlecode.com/svn/wiki/img/GettingStarted/GameViewWithCamera.png" /></p>
 
-To be complete, right-click on the Camera Gameobject in the Scene View and select `New / Sound / SoundListener`. This will allow our Camera object to not only receive visuals, but also audio of any kind. 
+To be complete, right-click on the Camera Gameobject in the Scene View and select New / Sound / SoundListener. This will allow our Camera object to not only receive visuals, but also audio of any kind. 
 
 <p align=center>
 <img src="https://duality.googlecode.com/svn/wiki/img/GettingStarted/CreateSoundListener.png" /></p>
 
 = Writing Code =
 
-Enough with all the preparations. Time to write some code! Click on the `Open Sourcecode` button in the upper left to bring up Visual Studio (or Visual C# Express) with the game plugin project open. While other game frameworks are referenced and used by your own code, Duality does the reverse: In a Duality game, not your code is using the engine - the engine is using your code! Every custom Component, each and every feature you implement is compiled to a Plugin .dll file, which Duality will load and use as it sees fit. The Visual Studio solution that is opened using that button contains a new project that is a fully configured Duality Plugin - ready to be filled with your code.
+Enough with all the preparations. Time to write some code! Click on the Open Sourcecode button in the upper left to bring up Visual Studio (or Visual C# Express) with the game plugin project open. While other game frameworks are referenced and used by your own code, Duality does the reverse: In a Duality game, not your code is using the engine - the engine is using your code! Every custom Component, each and every feature you implement is compiled to a Plugin .dll file, which Duality will load and use as it sees fit. The Visual Studio solution that is opened using that button contains a new project that is a fully configured Duality Plugin - ready to be filled with your code.
 
 <p align=center>
 <img src="https://duality.googlecode.com/svn/wiki/img/GettingStarted/OpenSourcecode.png" /></p>
 
-In the Solution Explorer you will see two code files are already part of the project: `CorePlugin.cs` and `YourCustomComponentType.cs`. The first one identifies your Duality plugin and provides an interface for global logic. For now, leave it alone. Instead, rename `YourCustomComponentType.cs` to `Player.cs` and do the same to the class that is defined within this file. Open it and you should see the following code:
+In the Solution Explorer you will see two code files are already part of the project: CorePlugin.cs and YourCustomComponentType.cs. The first one identifies your Duality plugin and provides an interface for global logic. For now, leave it alone. Instead, rename YourCustomComponentType.cs to Player.cs and do the same to the class that is defined within this file. Open it and you should see the following code:
 
 {{{
 using System;
@@ -192,15 +192,15 @@ namespace YourFirstProject
 
 It defines a class named Player that derives from the Component base class. This is the primary way to introduce new logic to Duality: By defining custom Components that can then be added to Gameobjects in the editor. Let's implement some basic player ship logic step by step:
 
-  # First add `using` directives for the namespaces `Duality.Components.Physics`, `OpenTK` and `OpenTK.Input`. That way we won't have to call all those classes we'll be using by their full name.
-  # Right after the `[Serializable]` attribute, add a new `[RequiredComponent(typeof(RigidBody))]` attribute. This will tell engine and editor that our player logic will always require its Gameobject to also have a RigidBody. We'll need it to apply user input forces to it.
-  # Let Player not only derive from `Component`, but also implement the `ICmpUpdatable` interface. It will allow us to do one update per frame cycle by providing a suitable method definition. Your class definition line should look like this: `public class Player : Component, ICmpUpdatable`.
-  # Click on `ICmpUpdatable` and a tiny blue square will appear to its left. When hovering it, a context menu will appear. Open it and select `Implement interface explicitly`. Visual Studio will add some lines of code for you. Remove `throw new NotImplementedException();` from its body so we can insert our own implementation.
-  # Before checking user input or applying forces, we'll need to retrieve the RigidBody Component to work on. The best way to obtain a reference to it is to ask our Gameobject: `RigidBody body = this.GameObj.RigidBody;`.
-  # Now that we are prepared, we can check for user input. `if (DualityApp.Keyboard[Key.Left])` (If the player presses the left key), `body.ApplyLocalForce(-0.0001f);` (apply a small counter-clockwise rotation force).
+  # First add using directives for the namespaces Duality.Components.Physics, OpenTK and OpenTK.Input. That way we won't have to call all those classes we'll be using by their full name.
+  # Right after the [Serializable] attribute, add a new [RequiredComponent(typeof(RigidBody))] attribute. This will tell engine and editor that our player logic will always require its Gameobject to also have a RigidBody. We'll need it to apply user input forces to it.
+  # Let Player not only derive from Component, but also implement the ICmpUpdatable interface. It will allow us to do one update per frame cycle by providing a suitable method definition. Your class definition line should look like this: public class Player : Component, ICmpUpdatable.
+  # Click on ICmpUpdatable and a tiny blue square will appear to its left. When hovering it, a context menu will appear. Open it and select Implement interface explicitly. Visual Studio will add some lines of code for you. Remove throw new NotImplementedException(); from its body so we can insert our own implementation.
+  # Before checking user input or applying forces, we'll need to retrieve the RigidBody Component to work on. The best way to obtain a reference to it is to ask our Gameobject: RigidBody body = this.GameObj.RigidBody;.
+  # Now that we are prepared, we can check for user input. if (DualityApp.Keyboard[Key.Left]) (If the player presses the left key), body.ApplyLocalForce(-0.0001f); (apply a small counter-clockwise rotation force).
   # Implement the same for the right key and a small clockwise rotation force.
-  # If neither the left nor the right key is pressed, we want the ongoing rotation to stop: `body.AngularVelocity -= body.AngularVelocity * 0.1f * Time.TimeMult;`. Each frame, a tenth of the current velocity is subtracted. We'll need to multiply that value by `Time.TimeMult` to account for Dualitys variable time step: Not all frames take the same amount of time. A game might run fast on one machine (many frames per second) an slow on the next (few frames per second). To be sure that the underlying logic always executes at the same speed, there is `Time.TimeMult` to compensate: At 60 FPS, it will equal exactly `1.0f`, leaving all calculations as they are. If we run at 120 FPS (i.e. twice as fast), it becomes `0.5f` so each frame is doing half the work and everything adds up roughly the same it does at 60 FPS. When running at 30 FPS (half as fast), it will be `2.0f` to compensate in the other direction. You get the idea.
-  # Check for more user input! `if (DualityApp.Keyboard[Key.Up])` (If the player presses the up key), `body.ApplyLocalForce(Vector2.UnitY * -0.2f * body.Mass);` (apply a small local upward force). By multiplying that force with the bodies mass, we prevent the movement from behaving different for differently weighted objects: For heavier object we simply apply more force, for lighter ones less.
+  # If neither the left nor the right key is pressed, we want the ongoing rotation to stop: body.AngularVelocity -= body.AngularVelocity * 0.1f * Time.TimeMult;. Each frame, a tenth of the current velocity is subtracted. We'll need to multiply that value by Time.TimeMult to account for Dualitys variable time step: Not all frames take the same amount of time. A game might run fast on one machine (many frames per second) an slow on the next (few frames per second). To be sure that the underlying logic always executes at the same speed, there is Time.TimeMult to compensate: At 60 FPS, it will equal exactly 1.0f, leaving all calculations as they are. If we run at 120 FPS (i.e. twice as fast), it becomes 0.5f so each frame is doing half the work and everything adds up roughly the same it does at 60 FPS. When running at 30 FPS (half as fast), it will be 2.0f to compensate in the other direction. You get the idea.
+  # Check for more user input! if (DualityApp.Keyboard[Key.Up]) (If the player presses the up key), body.ApplyLocalForce(Vector2.UnitY * -0.2f * body.Mass); (apply a small local upward force). By multiplying that force with the bodies mass, we prevent the movement from behaving different for differently weighted objects: For heavier object we simply apply more force, for lighter ones less.
   # Implement the same for the down key and a small local downward force.
   
 By now, your custom Player Component should look something like this:
@@ -243,23 +243,23 @@ namespace YourFirstProject
 }
 }}}
 
-That's all we need for now. Right-click on the `CorePlugin` project (not the .cs file) in the Solution Explorer and select `Build` to compile the Plugin. Now switch back to the Dualitor - it will notice that you recompiled and automatically reload the Plugin. Now right-click on the player ship Gameobject in the Scene View and select `New / YourFirstProject / Player`. Enter the Sandbox mode. Fly using the arrow keys.
+That's all we need for now. Right-click on the CorePlugin project (not the .cs file) in the Solution Explorer and select Build to compile the Plugin. Now switch back to the Dualitor - it will notice that you recompiled and automatically reload the Plugin. Now right-click on the player ship Gameobject in the Scene View and select New / YourFirstProject / Player. Enter the Sandbox mode. Fly using the arrow keys.
 
 = Run, Debug and Publish =
 
-Running your game in the editor is fine as a first test - but sooner or later, you'll want to publish your game, or run it as a standalone application. That application is called *`DualityLauncher.exe`* and is also available through the editor UI. Click on the `Run Game` button in the toolbar.
+Running your game in the editor is fine as a first test - but sooner or later, you'll want to publish your game, or run it as a standalone application. That application is called *DualityLauncher.exe* and is also available through the editor UI. Click on the Run Game button in the toolbar.
 
 <p align=center>
 <img src="https://duality.googlecode.com/svn/wiki/img/GettingStarted/RunGameButton.png" /></p>
 
-You will see a Console window popping up (this won't show up when running outside the editor), followed by your game (it runs windowed). After a few moments of tense anticipation, you will see.. nothing. Black emptiness. Why doesn't it show the Scene we just tested in the editor? Easy: Because we never told it to do so. In general, Duality applications can be configured in various ways: While `UserData` holds anything you'd expect to appear in a games Options or Setup menu, there is also the so called `AppData` which carries everything else: Version numbers, author names, universal constants - and the starting Scene. To assign our new Scene as starting Scene, click on `Settings / Application Data`.
+You will see a Console window popping up (this won't show up when running outside the editor), followed by your game (it runs windowed). After a few moments of tense anticipation, you will see.. nothing. Black emptiness. Why doesn't it show the Scene we just tested in the editor? Easy: Because we never told it to do so. In general, Duality applications can be configured in various ways: While UserData holds anything you'd expect to appear in a games Options or Setup menu, there is also the so called AppData which carries everything else: Version numbers, author names, universal constants - and the starting Scene. To assign our new Scene as starting Scene, click on Settings / Application Data.
 
 <p align=center>
 <img src="https://duality.googlecode.com/svn/wiki/img/GettingStarted/EditAppData.png" /></p>
 
-Then, grab our test Scene Resource from the Project View and drag it onto the `StartScene` property in the Object Inspector. When clicking `Run Game` again (or running `DualityLauncher.exe` manually), you should see the test Scene and be able to fly around using your space ship. In case you want to do it in fullscreen mode, click on `Settings / Default User Data` and set the `GfxMode` property to `Native`. _Beware: We didn't yet implement any way to end the game, so you'll probably need the task manager to shut down the game from fullscreen._
+Then, grab our test Scene Resource from the Project View and drag it onto the StartScene property in the Object Inspector. When clicking Run Game again (or running DualityLauncher.exe manually), you should see the test Scene and be able to fly around using your space ship. In case you want to do it in fullscreen mode, click on Settings / Default User Data and set the GfxMode property to Native. _Beware: We didn't yet implement any way to end the game, so you'll probably need the task manager to shut down the game from fullscreen._
 
-There is also a third way to run the game and it is especially useful for debugging: Switch to Visual Studio and click `Start Debugging` or press `F5`. Not only will it run the game as standalone application, it will also attach the debugger. Try it! Set a breakpoint in your custom Player Component code and step through it.
+There is also a third way to run the game and it is especially useful for debugging: Switch to Visual Studio and click Start Debugging or press F5. Not only will it run the game as standalone application, it will also attach the debugger. Try it! Set a breakpoint in your custom Player Component code and step through it.
 
 <p align=center>
 <img src="https://duality.googlecode.com/svn/wiki/img/GettingStarted/DebugGameBreak.png" /></p>
@@ -268,31 +268,31 @@ If you happen to use a professional version of Visual Studio, you can also attac
 
 Publishing your game is as easy as cloning your project folder and deleting a couple of unnecessary files, depending on what you want the end user to have access to. The following files can be safely deleted before packing a Release version of your game:
 
-  * `logfile.txt`: The launcher applications log file. Will be rewritten after each start.
-  * `logfile_editor.txt`: The editors log file. Will be rewritten after each start.
-  * `perflog.txt`: The launcher applications performance report file. Will be rewritten after each start.
-  * `perflog_editor.txt`: The editors performance report file. Will be rewritten after each start.
-  * `Backup`: An automatically generated backup folder while editing project Resources. Never accessed.
-  * `Source/Media`: Holds the source media files. Never accessed.
-  * `Source/Code`: Holds the projects source code. It's your choice whether you deliver it or not.
+  * logfile.txt: The launcher applications log file. Will be rewritten after each start.
+  * logfile_editor.txt: The editors log file. Will be rewritten after each start.
+  * perflog.txt: The launcher applications performance report file. Will be rewritten after each start.
+  * perflog_editor.txt: The editors performance report file. Will be rewritten after each start.
+  * Backup: An automatically generated backup folder while editing project Resources. Never accessed.
+  * Source/Media: Holds the source media files. Never accessed.
+  * Source/Code: Holds the projects source code. It's your choice whether you deliver it or not.
   
 In case you don't want to deliver the editor application with your game, you can also remove the following:
 
-  * `DualityEditor.exe`: The editor.
-  * `DualityEditor.exe.config`: Some runtime configuration for the editor app.
-  * `DualityEditor.pdb`: Debug symbols for the editor.
-  * `DualityEditor.xml`: XML documentation for Visual Studio Intellisense.
-  * `Duality.xml`: More XML documentation.
-  * `OpenTK.xml`: Even more XML documentation.
-  * `DDoc.chm`: API reference for Duality.
-  * `editoruserdata.xml`: Editor layout and settings.
-  * `designtimedata.dat`: Design-time data for GameObjects such as their locked / hidden state.
-  * `Aga.Controls.dll`: Some Editor user interface library.
-  * `CustomPropertyGrid.dll`: Some Editor user interface library.
-  * `VistaBridgeLibrary.dll`: Some Editor user interface library.
-  * `WeifenLuo.WinFormsUI.Docking.dll`: Some Editor user interface library.
-  * `Windows7.DesktopIntegration.dll`: Some Editor user interface library.
-  * `Plugins/*.editor.dll`: Duality editor plugins.
-  * `Plugins/*.xml`: XML documentation of Duality plugins.
+  * DualityEditor.exe: The editor.
+  * DualityEditor.exe.config: Some runtime configuration for the editor app.
+  * DualityEditor.pdb: Debug symbols for the editor.
+  * DualityEditor.xml: XML documentation for Visual Studio Intellisense.
+  * Duality.xml: More XML documentation.
+  * OpenTK.xml: Even more XML documentation.
+  * DDoc.chm: API reference for Duality.
+  * editoruserdata.xml: Editor layout and settings.
+  * designtimedata.dat: Design-time data for GameObjects such as their locked / hidden state.
+  * Aga.Controls.dll: Some Editor user interface library.
+  * CustomPropertyGrid.dll: Some Editor user interface library.
+  * VistaBridgeLibrary.dll: Some Editor user interface library.
+  * WeifenLuo.WinFormsUI.Docking.dll: Some Editor user interface library.
+  * Windows7.DesktopIntegration.dll: Some Editor user interface library.
+  * Plugins/*.editor.dll: Duality editor plugins.
+  * Plugins/*.xml: XML documentation of Duality plugins.
   
 Although it might be tempting to hide your precious source code and game Resources from public access, delivering both editor and source code is highly encouraged! Everyone who plays your game will be able to create mods using the same tools you had - which will be a great contribution to your games community.
