@@ -1,3 +1,4 @@
+  * [[Wiki Home Page|Home]]
   * [[Downloads]]
   * [[Requirements]]
   * [[Getting Started]]
