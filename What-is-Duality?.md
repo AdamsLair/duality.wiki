@@ -1,5 +1,7 @@
 <img class="alignright size-full wp-image-194" style="background-color: transparent; border: none;" title="Duality" alt="" src="http://www.fetzenet.de/blog/wp-content/uploads/DualityIcon256.png" width="256" height="256" />
 
+**Test**
+
 Developing games is a rewarding endeavour - but also a difficult one. It really takes time to do most of the programming, create lots of game content and finally stitch it all together. This holds true especially when there are no tools for content integration and testing - or you're the only one maintaining them.
 Duality is a flexible <span style="color: #99ccff;">2D game framework</span> written entirely in <span style="color: #99ccff;">C#</span> - and it's here to make things a little easier for you. It provides both an extensible game engine and a visual editor to match. There will be no need for a level editor, testing environment or content manager because Duality is all that by itself. And best of all: _<span style="color: #99ccff;">It's free</span>._
 
