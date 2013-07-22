@@ -5,7 +5,7 @@ Duality is a flexible 2D game framework written entirely in C# - and it's here t
 
 ##Game Engine
 
-<img class="alignleft size-medium wp-image-180" title="Duality Framework Design" alt="" src="http://www.fetzenet.de/blog/wp-content/uploads/DualityArchitecture-271x300.png" width="271" height="300" />
+[[http://www.fetzenet.de/blog/wp-content/uploads/DualityArchitecture.png|float|align=left|width=271px]]
 
 The main goal of Duality is to help you developing your game - not biasing it by limiting you to use predefined elements. Duality is not a game maker. Its an engine that delivers basics for you to expand.
 To allow you to do that, Duality is designed based on a plugin concept and able to load and reload plugins dynamically - even while the editor is still running! Notice some strange behavior? Just pause the game, tweak the source code, recompile and resume.
@@ -14,15 +14,19 @@ An **Editor Plugin** on the other hand is there to help you extend the user in
 
 ##Visual Editor
 
-<a href="http://www.fetzenet.de/blog/wp-content/uploads/dualitor4.jpg"><img class="alignright size-medium wp-image-596" title="Visual Editor" alt="" src="http://www.fetzenet.de/blog/wp-content/uploads/dualitor4-300x230.jpg" width="300" height="230" /></a>
+[[http://www.fetzenet.de/blog/wp-content/uploads/dualitor4.jpg|float|align=right|width=300px]]
+
 When using Duality's visual editor, what you see is what you get. It's not only some GUI that emulates what your game might look like - there is actually an instance of your game running inside the editor and you are directly manipulating its state. You can even switch to Game Mode and play it while being able to use full editing functionality at the same time! <del>Cheating</del> Playtesting has never been easier.
 Editor layout and composition are fully configurable and can easily be adjusted to fit your personal workflow and preferences - all based on an intuitive docking behavior similar to the one you might know from Visual Studio.
-<a href="http://www.fetzenet.de/blog/wp-content/uploads/dualitor3.jpg"><img class="alignleft size-thumbnail wp-image-595" title="Visual Editor" alt="" src="http://www.fetzenet.de/blog/wp-content/uploads/dualitor3-150x150.jpg" width="150" height="150" /></a>Duality's editor does its best to integrate itself into your development environment and is designed to interact with Visual Studio or [Visual C# Express](http://www.microsoft.com/visualstudio/en-us/products/2010-editions/visual-csharp-express). A single mouse click generates a suitable Visual Studio solution containing a new game- or editor-plugin ready to be extended by your own source code. The editor is able to detect each recompile and automatically reloads plugins whenever necessary. When modifying content files externally, Duality will reload all related resources, allowing you to directly see the result of your adjustments.
+
+[[http://www.fetzenet.de/blog/wp-content/uploads/dualitor3.jpg|float|align=left|width=150px]]
+
+Duality's editor does its best to integrate itself into your development environment and is designed to interact with Visual Studio or [Visual C# Express](http://www.microsoft.com/visualstudio/en-us/products/2010-editions/visual-csharp-express). A single mouse click generates a suitable Visual Studio solution containing a new game- or editor-plugin ready to be extended by your own source code. The editor is able to detect each recompile and automatically reloads plugins whenever necessary. When modifying content files externally, Duality will reload all related resources, allowing you to directly see the result of your adjustments.
 If some parts of the editor are insufficient for your needs, Duality won't be a roadblock. Just extend it via your own plugin or use your own external tool. Duality's visual editor is designed to contribute to your workflow - not prevent you from optimizing it.
 
 ##Key Features (Engine)
 
-<a href="http://www.fetzenet.de/blog/wp-content/uploads/Smooth_Anim.jpg"><img class="alignright size-medium wp-image-530" title="Smooth Animations" alt="" src="http://www.fetzenet.de/blog/wp-content/uploads/Smooth_Anim-300x234.jpg" width="300" height="234" /></a>
+[[http://www.fetzenet.de/blog/wp-content/uploads/Smooth_Anim.jpg|float|align=right|width=300px]]
 
 * Duality is based on [OpenGL / OpenAL](http://www.opentk.com/) and [C# / DotNet 4.0](http://www.microsoft.com/en-us/download/details.aspx?id=17851)
 * Its **plugin architecture** easily allows you to extend Duality - both engine and editor are designed to flexibly interact with whatever you might add.
@@ -34,7 +38,7 @@ If some parts of the editor are insufficient for your needs, Duality won't be a 
 
 ##Key Features (Editor)
 
-<a href="http://www.fetzenet.de/blog/wp-content/uploads/physics6.png"><img class="alignright size-medium wp-image-689" title="RigidBody Physics" alt="" src="http://www.fetzenet.de/blog/wp-content/uploads/physics6-300x230.png" width="300" height="230" /></a>
+[[http://www.fetzenet.de/blog/wp-content/uploads/physics6.png|float|align=right|width=300px]]
 
 * The Duality editor (or 'Dualitor') is based on [Winforms](http://en.wikipedia.org/wiki/Windows_Forms) and WeifenLuo's [DockPanel Suite](http://sourceforge.net/projects/dockpanelsuite/).
 * It is designed to realize the **WYSIWYG** concept: Edit anything you see and see everything you edit. You can even do your playtests inside the editor while still having full access to all its editing capabilities.
@@ -46,17 +50,24 @@ If some parts of the editor are insufficient for your needs, Duality won't be a 
 
 ##Can I use it?
 
+[[http://www.fetzenet.de/blog/wp-content/uploads/physics4.png|float|align=right|width=300px]]
+
 Yes! Absolutely.
-<a href="http://www.fetzenet.de/blog/wp-content/uploads/physics4.png"><img class="size-medium wp-image-687 alignright" title="Physics Landscape" alt="" src="http://www.fetzenet.de/blog/wp-content/uploads/physics4-300x232.png" width="300" height="232" /></a>A very good point to start is the [GitHub page](https://github.com/AdamsLair/duality) of Duality where you can find Wiki articles and Downloads like techdemos or the latest binary release. If you want to actually start developing your first Duality project, you're going to need a few simple things:
+
+A very good point to start is the [GitHub page](https://github.com/AdamsLair/duality) of Duality where you can find Wiki articles and Downloads like techdemos or the latest binary release. If you want to actually start developing your first Duality project, you're going to need a few simple things:
 
 1. Check whether you've already installed .Net 4.0. This is usually the case, so you could just skip this and come back here if you're getting funny error messages. Otherwise, [install it](https://www.google.com/search?btnG=1&amp;pws=0&amp;q=dotnet+4.0).</li>
 2. You're going to need some version of Visual Studio. If you have access to a professional version of Visual Studio, install it and assure the C#-Checkbox is checked when the respective dialog pops up. If you do not have access to a professional version, you can get an [express version for free](https://www.google.com/search?btnG=1&amp;pws=0&amp;q=visual+c%23+2010+express).</li>
 3. That's it! Now grab the [latest Binary Package](http://dualitybin.fetzenet.de/) and start developing! In case you'd like to access the engines source code, you can check out the [latest source revision](https://github.com/AdamsLair/duality) and build the framework yourself - but that's purely optional. For a more detailed guide on how to get started with Duality as well as more documentation, you might want to visit the google code project page as mentioned above.</li>
-	
-<a href="http://www.fetzenet.de/blog/wp-content/uploads/physics5.png"><img class=" wp-image-688 alignleft" title="Physics Joints" alt="" src="http://www.fetzenet.de/blog/wp-content/uploads/physics5-300x232.png" width="300" height="232" /></a>
+
+[[http://www.fetzenet.de/blog/wp-content/uploads/physics5.png|float|align=left|width=300px]]
+
 Please keep in mind that Duality is still in development. Many things aren't perfect yet - and many things may still change. You are encouraged to actively participate in the process of making Duality a reliable, comfortable game development framework. There are a lot of ways you can contribute - even if only by exploring Duality and giving feedback. Probably the best place to do that are the [Community Forums](http://forum.fetzenet.de). See you there! And have fun :)
 
 ##How can I help?
 
 First of all: Keep your eye open for bugs and [report them](https://github.com/AdamsLair/duality/issues). In a project of this size, it's simply unlikely that I will find all the bugs by myself - there'll always be some slipping through my test cases, but you can help me track them down. If you have any feature requests, the issue tracker will gladly accept them too! Even if you just want to note that something is counter-intuitive or is less-than-optimal regarding your workflow, just file an issue and I'll take a look at that.
-<a href="http://www.fetzenet.de/blog/wp-content/uploads/nullpunkt_screenshot_1.jpg"><img class="alignright size-medium wp-image-39" title="Nullpunkt Screenshot 1" alt="" src="http://www.fetzenet.de/blog/wp-content/uploads/nullpunkt_screenshot_1-300x225.jpg" width="300" height="225" /></a>If you decide to build and release a game, I'm always glad to be credited for contributing Duality to your development progress. In case you want to do it the fancy way, here are [some](http://www.fetzenet.de/blog/wp-content/uploads/DualityLogo3_large.png) [logo](http://www.fetzenet.de/blog/wp-content/uploads/DualityLogo3_medium.png) [images](http://www.fetzenet.de/blog/wp-content/uploads/DualityLogo3_small.png) [you](http://www.fetzenet.de/blog/wp-content/uploads/DualityLogo3_tiny.png) [can](http://www.fetzenet.de/blog/wp-content/uploads/DualityLogo3_ultratiny.png) [use](http://www.fetzenet.de/blog/wp-content/uploads/DualityIcon256.png).
+
+[[http://www.fetzenet.de/blog/wp-content/uploads/nullpunkt_screenshot_1.jpg|float|align=right|width=300px]]
+
+If you decide to build and release a game, I'm always glad to be credited for contributing Duality to your development progress. In case you want to do it the fancy way, here are [some](http://www.fetzenet.de/blog/wp-content/uploads/DualityLogo3_large.png) [logo](http://www.fetzenet.de/blog/wp-content/uploads/DualityLogo3_medium.png) [images](http://www.fetzenet.de/blog/wp-content/uploads/DualityLogo3_small.png) [you](http://www.fetzenet.de/blog/wp-content/uploads/DualityLogo3_tiny.png) [can](http://www.fetzenet.de/blog/wp-content/uploads/DualityLogo3_ultratiny.png) [use](http://www.fetzenet.de/blog/wp-content/uploads/DualityIcon256.png).
