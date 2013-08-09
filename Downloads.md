@@ -15,7 +15,7 @@ To take a quick look at what's possible with Duality, you might want to check ou
 
 # Bachelor Thesis
 
-There is a Bachelor Thesis that deals with the inner workings of Duality. Read it [here](https://www.dropbox.com/s/uglh7er8tfj2mlf/Bachelorarbeit_PdfReader.pdf). Only available in german, though.
+There is a Bachelor Thesis that deals with the inner workings of Duality. Read it [here](https://www.dropbox.com/s/k2no9iypn05vepi/BachelorThesis.pdf). Only available in german, though.
 
 # Game Resources
 
