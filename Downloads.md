@@ -12,7 +12,7 @@ To take a quick look at what's possible with Duality, you might want to check ou
   * [Tetris](https://www.dropbox.com/s/crxbwquvaojdjcd/Tetris.zip): A physics-based Tetris game, _2012-04-29_
   * [Physics](https://www.dropbox.com/s/z79cc2v32gw8w8x/Physics.zip): A rigid body physics simulation sandbox, _2012-07-31_
   * [Platformer](https://www.dropbox.com/s/skjvrs8iifrr2r2/Platformer.zip): Demonstrates how to implement a physical platformer using Duality, _2012-08-13_
-  * [Text Rendering](https://www.dropbox.com/s/25phcj1jizbh1bn/TextRendering.zip): Demonstrates sharp text rendering using a special threshold shader.
+  * [Text Rendering](https://www.dropbox.com/s/25phcj1jizbh1bn/TextRendering.zip): Demonstrates sharp text rendering using a special threshold shader, _2013-08-09_
 
 # Bachelor Thesis
 
