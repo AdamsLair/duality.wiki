@@ -18,5 +18,4 @@
   * [[Working with GameObjects|GameObject]]
     * [[Introduction|GameObject#introduction]]
     * [[Overview|GameObject#overview]]
-  * [[Public Game Content|Public Resources]]
   * [[Version History|Project Version History]]
