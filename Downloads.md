@@ -17,7 +17,3 @@ To take a quick look at what's possible with Duality, you might want to check ou
 # Bachelor Thesis
 
 There is a Bachelor Thesis that deals with the inner workings of Duality. Read it [here](http://bachelorthesis.fetzenet.de/). Only available in german, though.
-
-# Game Resources
-
-Some public game content is available [here](Public Resources).
