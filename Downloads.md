@@ -1,6 +1,6 @@
 # Latest Binary Package
 
-If you don't want to check out the projects source code and build it yourself, you can always find the latest binary package [here](http://dualitybin.fetzenet.de/). It is updated regularly via source repository.
+If you don't want to check out the projects source code and build it yourself, you can always find the latest binary package [here](http://dualitybin.adamslair.net/). It is updated regularly via source repository.
 
 # Techdemos
 
@@ -16,4 +16,4 @@ To take a quick look at what's possible with Duality, you might want to check ou
 
 # Bachelor Thesis
 
-There is a Bachelor Thesis that deals with the inner workings of Duality. Read it [here](http://bachelorthesis.fetzenet.de/). Only available in german, though.
+There is a Bachelor Thesis that deals with the inner workings of Duality. Read it [here](http://bachelorthesis.adamslair.net/). Only available in german, though.
