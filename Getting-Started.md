@@ -2,7 +2,7 @@ All beginnings are difficult. Taking first steps in the realms of a new software
 
 #What is Duality?
 
-Answering this question extensively isn't really in the scope of this tutorial - but you probably should know what we're dealing with. You can read all about it on the [project home page](http://duality.fetzenet.de/), here's a short version however:
+Answering this question extensively isn't really in the scope of this tutorial - but you probably should know what we're dealing with. You can read all about it on the [project home page](http://duality.adamslair.net/), here's a short version however:
 
 * It's an extensible 2D game engine.
 * It comes with a visual editor.
@@ -19,7 +19,7 @@ Your first steps should be to check whether your system meets all the requiremen
 
 1. Make sure that the **.Net Framework 4.0** (or higher) is installed on your system. It usually is, since it comes with Windows Update and is a requirement for a lot of modern applications. If you're not sure whether to get it or not, you may just [download it](https://www.google.de/#hl=en&q=.net+framework+4.0) and let the installer decide.
 2. Next, you're going to need **Visual Studio**, which will be your main tool for writing source code. If you happen to have a professional version of it laying around, you can use that one. Otherwise, you can get a free version from Microsoft, just look for [Visual C# Express](https://www.google.de/#hl=en&q=Visual+Studio+C%23+Express). Download it and install it.
-3. Now get the [latest binary package](http://dualitybin.fetzenet.de/) of Duality. It should be a .zip file. Extract it and run **`DualityEditor.exe`**. You should see a splash screen followed by the Duality environment.
+3. Now get the [latest binary package](http://dualitybin.adamslair.net/) of Duality. It should be a .zip file. Extract it and run **`DualityEditor.exe`**. You should see a splash screen followed by the Duality environment.
 
 That's it! You have successfully installed Duality.
 
@@ -286,6 +286,6 @@ Although it might be tempting to hide your precious source code and game Resourc
 
 #What next?
 
-If you're reading this, you've probably completed this tutorial. So far so good - but what you've got is hardly a game. There may be a lot of open questions, more than a quick intro article like this can cover. How to proceed? First of all, there is the integrated help system (called "Advisor", as you may recall) and the API reference you can invoke via F1 or by opening `DDoc.chm` from the Duality installation package. It explains a lot of vital concepts and may prove to be a helpful source of information. When encountering problems that you can't seem to solve by yourself or just want to ask some questions, a visit to the [Duality forums](http://forum.fetzenet.de/) might pay off, especially the [tutorial section](http://forum.fetzenet.de/viewforum.php?f=17) where you can find a lot of other sources for learning.
+If you're reading this, you've probably completed this tutorial. So far so good - but what you've got is hardly a game. There may be a lot of open questions, more than a quick intro article like this can cover. How to proceed? First of all, there is the integrated help system (called "Advisor", as you may recall) and the API reference you can invoke via F1 or by opening `DDoc.chm` from the Duality installation package. It explains a lot of vital concepts and may prove to be a helpful source of information. When encountering problems that you can't seem to solve by yourself or just want to ask some questions, a visit to the [Duality forums](http://forum.adamslair.net/) might pay off, especially the [tutorial section](http://forum.adamslair.net/viewforum.php?f=17) where you can find a lot of other sources for learning.
 
 Other than that - learning by doing is a really powerful concept and Duality does its best to nudge you in the right direction. Explore the possibilities. Click all the buttons and use all the API methods. Create a game prototype. Even better: Create a lot of game prototypes. And most importantly: Have fun! :)
