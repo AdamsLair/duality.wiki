@@ -32,7 +32,7 @@ The most important tools of the trade are [Duality itself](http://duality.adamsl
 
 This might look like a whole lot of work, but really, if you're even starting to do one of the things, you are already a great help. Be friendly, honest and humble. Let's build a community together.
 
-## Develop the Core
+## Develop the Framework
 
 Congratulations! You have picked the hardest part of them all, but nonetheless one with the highest potential to have a huge impact on all Duality developers, be it good or bad. What you are doing is introducing new features, fixes and concepts to the framework that powers it all. It is a very sensible work, and you'll probably have to talk to [Adam](https://github.com/AdamsLair) a lot, and maybe curse him for being such a perfectionist idiot who keeps rejecting and editing your Pull Requests. I'm sorry. But here comes the good part: It will be worth it when it actually works out.
 
