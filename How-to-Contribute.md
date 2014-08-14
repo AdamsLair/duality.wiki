@@ -26,7 +26,7 @@ As cool as Duality might be, let's not deceive ourselves here: It's still the ne
 The most important tools of the trade are [Duality itself](http://duality.adamslair.net), the [Forum](http://forum.adamslair.net) and any means you're personally using to publish things on the internet, say, a blog or similar. Let's see what you can do:
 
 1. **Learn how to use Duality** and ask clever questions. You may be still new, but you can nevertheless be inspiring to others by showing them what's important to you, or difficult to grasp at first.
-2. **Develop some games** with Duality. Take part in Game Jams. Use it to create awesome stuff. Or silly stuff. Most importantly: Stuff that is just fun to make, nice to look at or even awesome in its own way.
+2. **Develop some games** with Duality. Take part in Game Jams. Use it to create awesome stuff. Or silly stuff. Stuff that is just fun to make, nice to look at or even awesome in its own way.
 3. **Help others** who are new to Duality or try to do something that you have already done. Answer their clever questions. Show them the way things are done, and ask what they're trying to do instead of telling them what they shouldn't. Be inspiring to them.
 4. **Write tutorials**. Do a making of for YouTube. Blog about it. Enrich the community with inspiration and knowledge.
 
