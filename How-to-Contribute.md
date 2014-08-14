@@ -55,3 +55,5 @@ Now, what do you actually do? Here's how to start:
 5. **Submit** a Pull Request and hope for the best.
 
 Let's call this sudden acronym FEBIS to hammer it in a little. Fork, Evaluate, Branch, Implement, Submit. Actually, when doing this the second time, it will be EBIS, because you already _have_ a fork and just need a new branch. 
+
+All in all, developing the Duality Core is the hardest part, but only because it is the most integral one. It will require a lot of effort to get into how everything works, but that doesn't mean you can't start small. Pick something really easy at first, ideally a bugfix or micro-feature. You'll learn, and you're going to need practice and acquire some hands-on experience with Duality before moving on to something bigger. It's also a great idea to build some games with Duality first, in order to understand the workflow that comes with it, and the challenges that arise from it.
