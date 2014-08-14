@@ -34,7 +34,7 @@ This might look like a whole lot of work, but really, if you're even starting to
 
 ## Develop the Framework
 
-Congratulations! You have picked the hardest part of them all, but nonetheless one with the highest potential to have a huge impact on all Duality developers, be it good or bad. What you are doing is introducing new features, fixes and concepts to the framework that powers it all. It is a very sensible work, and you'll probably have to talk to [Adam](https://github.com/AdamsLair) a lot, and maybe curse him for being such a perfectionist idiot who keeps rejecting and editing your Pull Requests. I'm sorry. But here comes the good part: It will be worth it when it actually works out.
+Congratulations! You have picked the hardest part of them all, but nonetheless one with the highest potential to have a huge impact on all Duality developers, be it good or bad. What you are doing is introducing new features, fixes and concepts to the framework that powers it all. It is a very cautious work, and you'll probably have to talk to [Adam](https://github.com/AdamsLair) a lot, and maybe curse him for being such a perfectionist idiot who keeps rejecting and editing your Pull Requests. I'm sorry. But here comes the good part: It will be worth it when it actually works out.
 
 Now, what do you actually do? Here's how to start:
 
@@ -56,4 +56,4 @@ Now, what do you actually do? Here's how to start:
 
 Let's call this sudden acronym FEBIS to hammer it in a little. Fork, Evaluate, Branch, Implement, Submit. Actually, when doing this the second time, it will be EBIS, because you already _have_ a fork and just need a new branch. 
 
-All in all, developing the Duality Core is the hardest part, but only because it is the most integral one. It will require a lot of effort to get into how everything works, but that doesn't mean you can't start small. Pick something really easy at first, ideally a bugfix or micro-feature. You'll learn, and you're going to need practice and acquire some hands-on experience with Duality before moving on to something bigger. It's also a great idea to build some games with Duality first, in order to understand the workflow that comes with it, and the challenges that arise from it.
+All in all, developing the Duality Core may be the hardest part, mainly because it is the most integral one. It will require a lot of effort to get into how everything works, but that doesn't mean you can't start small. Pick something really easy at first, ideally a bugfix or micro-feature. You'll learn, and you're going to need practice and acquire some hands-on experience with Duality before moving on to something bigger. It's also a great idea to build some games with Duality first, in order to understand the workflow that comes with it, and the challenges that arise from it.
