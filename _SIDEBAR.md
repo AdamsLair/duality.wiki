@@ -18,4 +18,5 @@
   * [[Working with GameObjects|GameObject]]
     * [[Introduction|GameObject#introduction]]
     * [[Overview|GameObject#overview]]
+  * [[How to Contribute]]
   * [[Version History|Project Version History]]
