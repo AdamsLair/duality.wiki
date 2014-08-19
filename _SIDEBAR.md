@@ -19,4 +19,5 @@
     * [[Introduction|GameObject#introduction]]
     * [[Overview|GameObject#overview]]
   * [[How to Contribute]]
+  * [[Package Management]]
   * [[Version History|Project Version History]]
