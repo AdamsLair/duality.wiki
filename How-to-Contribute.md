@@ -8,18 +8,9 @@ That said, external contributions are always a double-edged sword, as they intro
 
 There are many ways to contribute, some of them disjoint and others heavily integrated into the project. Here's a quick overview on what you can do.
 
-## Be a Plugin Developer
+## Step One: Be a Community Wizard
 
-This is the easiest and most independent way to help. Compared to big players like Unity, the Duality framework hasn't seen nearly as much "man hours" of work and thus lacks certain functionality that you might require or wish for. But thankfully, Duality is a very modular framework as well! There's nothing that stops you from implementing the functionality you need in a distinct Core- or EditorPlugin and then distributing that plugin for others to use. It might feel more like a side-project to Duality instead of actually contributing, but rest assured that this is a task just as vital and helpful as any other, and a lot of Duality's core functionality is implemented in plugins as well!
-
-So, how do you proceed? Well, this is mostly your own choice, because you're working in a distinct module that you can shape exactly the way you like. Here are some pointers, though:
-
-1. Set up a GitHub repository for your module.
-2. Set up a Duality plugin project / solution and push it. In case you need examples on how to do this, you might want to take a look at some minimal examples from the main repository. It's quite easy - just add a reference to the appropriate Duality Assembly and provide an implementation of the matching Plugin class.
-3. Implement a first prototype.
-4. Publish its binaries and [let others know](http://forum.adamslair.net).
-
-## Be a Community Wizard
+This task is probably the one best fitted for new users: If you didn't do anything with Duality, or just recently discovered it but still want to contribute, this is for you.
 
 As cool as Duality might be, let's not deceive ourselves here: It's still the new guy in gamedev town and a lot of older inhabitants prefer to curiously look at it from a distance rather than walk over and say hello. Those brave souls who jump right in and use it for their projects are rare, but maybe the most important contributors there are right now. If you're reading this, you are probably one of them, and let me tell you this: Duality needs you.
 
@@ -32,7 +23,18 @@ The most important tools of the trade are [Duality itself](http://duality.adamsl
 
 This might look like a whole lot of work, but really, if you're even starting to do one of the things, you are already a great help. Be friendly, honest and humble. Let's build a community together.
 
-## Develop the Framework
+## Step Two: Be a Plugin Developer
+
+This one of the easier ways to help, and certainly a very independent one. Compared to big players like Unity, the Duality framework hasn't seen nearly as much "man hours" of work and thus lacks certain functionality that you might require or wish for. But thankfully, Duality is a very modular framework as well! There's nothing that stops you from implementing the functionality you need in a distinct Core- or EditorPlugin and then distributing that plugin for others to use. It might feel more like a side-project to Duality instead of actually contributing, but rest assured that this is a task just as vital and helpful as any other, and a lot of Duality's core functionality is implemented in plugins as well! 
+
+So, how do you proceed? Well, this is mostly your own choice, because you're working in a distinct module that you can shape exactly the way you like. Here are some pointers, though:
+
+1. Set up a GitHub repository for your module.
+2. Set up a Duality plugin project / solution and push it. In case you need examples on how to do this, you might want to take a look at some minimal examples from the main repository. It's quite easy - just add a reference to the appropriate Duality Assembly and provide an implementation of the matching Plugin class.
+3. Implement a first prototype.
+4. Publish its binaries and [let others know](http://forum.adamslair.net).
+
+## Step Three: Develop the Framework
 
 Congratulations! You have picked the hardest part of them all, but nonetheless one with the highest potential to have a huge impact on all Duality developers, be it good or bad. What you are doing is introducing new features, fixes and concepts to the framework that powers it all. It is a very cautious work, and you'll probably have to talk to [Adam](https://github.com/AdamsLair) a lot, and maybe curse him for being such a perfectionist idiot who keeps rejecting and editing your Pull Requests. I'm sorry. But here comes the good part: It will be worth it when it actually works out.
 
