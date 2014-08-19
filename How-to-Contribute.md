@@ -6,7 +6,7 @@ That said, external contributions are always a double-edged sword, as they intro
 
 # Ways to contribute
 
-There are many ways to contribute, some of them disjoint and others heavily integrated into the project. Here's a quick overview on what you can do.
+There are many ways to contribute, some of them disjoint and others heavily integrated into the project. Here's a quick overview on what you can do, sorted by their difficulty level and the amount of required experience with the project.
 
 ## Step One: Be a Community Wizard
 
