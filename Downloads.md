@@ -6,13 +6,13 @@ If you don't want to check out the projects source code and build it yourself, y
 
 To take a quick look at what's possible with Duality, you might want to check out some techdemos. Some of them may be old, but you get the idea.
 
-  * [AnimDemo](https://www.dropbox.com/s/ylrj8iopmpul1ff/AnimDemo.zip): Shows the concept of smooth sprite animation, _2012-03-06_
-  * [Asteroids](https://www.dropbox.com/s/acfvtnsvw9450f6/Asteroids.zip): A simple Asteroids game, _2012-03-22_
-  * [DynamicLighting](https://www.dropbox.com/s/b77rcjfnz3j2c9f/DynamicLighting.zip): Demonstrates a dynamic per-pixel lighting technique in a 2D world, _2012-03-21_
-  * [Tetris](https://www.dropbox.com/s/crxbwquvaojdjcd/Tetris.zip): A physics-based Tetris game, _2012-04-29_
-  * [Physics](https://www.dropbox.com/s/z79cc2v32gw8w8x/Physics.zip): A rigid body physics simulation sandbox, _2012-07-31_
-  * [Platformer](https://www.dropbox.com/s/skjvrs8iifrr2r2/Platformer.zip): Demonstrates how to implement a physical platformer using Duality, _2012-08-13_
-  * [Text Rendering](https://www.dropbox.com/s/25phcj1jizbh1bn/TextRendering.zip): Demonstrates sharp text rendering using a special threshold shader, _2013-08-09_
+  * [AnimDemo](http://www.adamslair.net/dualitybin/TechDemos/AnimDemo.zip): Shows the concept of smooth sprite animation, _2012-03-06_
+  * [Asteroids](http://www.adamslair.net/dualitybin/TechDemos/Asteroids.zip): A simple Asteroids game, _2012-03-22_
+  * [DynamicLighting](http://www.adamslair.net/dualitybin/TechDemos/DynamicLighting.zip): Demonstrates a dynamic per-pixel lighting technique in a 2D world, _2012-03-21_
+  * [Tetris](http://www.adamslair.net/dualitybin/TechDemos/Tetris.zip): A physics-based Tetris game, _2012-04-29_
+  * [Physics](http://www.adamslair.net/dualitybin/TechDemos/Physics.zip): A rigid body physics simulation sandbox, _2012-07-31_
+  * [Platformer](http://www.adamslair.net/dualitybin/TechDemos/Platformer.zip): Demonstrates how to implement a physical platformer using Duality, _2012-08-13_
+  * [Text Rendering](http://www.adamslair.net/dualitybin/TechDemos/TextRendering.zip): Demonstrates sharp text rendering using a special threshold shader, _2013-08-09_
 
 # Bachelor Thesis
 
