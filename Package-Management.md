@@ -30,8 +30,8 @@ Depending on the kind of changes that have been introduced with a Package update
 
 Yes. Duality is fully functional without any kind of Package Management and doesn't require it in any way. Removing it entirely from Duality requires a few steps:
 
-1. To make the Package dialog go away permanently, open the Package dialog and uninstall the `Package Manager Frontend` Package. (Yes, it can actually uninstall itself.)
-2. Close the editor and delete `PackageConfig.xml` from your Duality folder.
+1. To make the Package dialog go away permanently, open the Package dialog and uninstall the `Package Manager Frontend` Package. (Yes, it can actually uninstall itself.) Restart the editor to apply the uninstall.
+2. Close the editor again and delete `PackageConfig.xml` from your Duality folder.
 3. If you want to save some disk space, delete `Source/packages` as well. 
 
 If you're proficient with NuGet, you can also use a custom Package repository instead of the default one. Open 
