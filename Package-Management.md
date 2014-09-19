@@ -46,7 +46,7 @@ Another cool thing about Package Management is, that everyone is free to introdu
 3. Get a [NuGet account](https://www.nuget.org/) and read about [how to publish Nuget Packages](http://docs.nuget.org/docs/creating-packages/creating-and-publishing-a-package).
 4. Create a `.nuspec` file for your new Duality Package. There is also an [official specification](http://docs.nuget.org/docs/reference/nuspec-reference) of these, in case you need it.
   - Your Package `id` should be structured like this: `YourName.Duality.Plugins.PluginName` for Core plugins or `YourName.Duality.Editor.Plugins.PluginName` for Editor plugins.
-  - In order for your Package to be identified as Duality Package, `tags` should contain both `Duality` and `Plugin`. it is also a useful guideline to include `Core`, `Editor` or `Sample`, depending on what your Package contains.
+  - In order for your Package to be identified as Duality Package, `tags` should contain both `Duality` and `Plugin`. it is also a useful guideline to include `Core`, `Editor` or `Sample`, depending on what your Package contains. Do not combine them, but instead publish distinct packages for Core, Editor and Samples.
   - You need to explicitly specify the version of your Package. It is strongly recommended to use the above guidelines on Major, Minor and Patch numbers. Don't specify a Build number.
   - The Package `title` and `summary` is what will be displayed to the user in the list of available Packages.
   - The `description` is what they will see after selecting it. it may be much larger and more thorough than the summary.
