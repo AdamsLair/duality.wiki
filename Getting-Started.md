@@ -18,7 +18,7 @@ Enough with the feature circus. Let's begin.
 Your first steps should be to check whether your system meets all the requirements for developing using Duality. Don't worry. There aren't many:
 
 1. Make sure that the **.Net Framework 4.0** (or higher) is installed on your system. It usually is, since it comes with Windows Update and is a requirement for a lot of modern applications. If you're not sure whether to get it or not, you may just [download it](https://www.google.de/#hl=en&q=.net+framework+4.0) and let the installer decide.
-2. Next, you're going to need **Visual Studio**, which will be your main tool for writing source code. If you happen to have a professional version of it laying around, you can use that one. Otherwise, you can get a free version from Microsoft, just look for [Visual C# Express](https://www.google.de/#hl=en&q=Visual+Studio+C%23+Express). Download it and install it.
+2. Next, you're going to need **Visual Studio**, which will be your main tool for writing source code. If you happen to have a professional version of it laying around, you can use that one. Otherwise, you can get a free version from Microsoft, just look for [Visual Studio Community Edition](http://www.visualstudio.com/). Download it and install it.
 3. Now get the [latest binary package](http://dualitybin.adamslair.net/) of Duality. It should be a .zip file. Extract it and run **`DualityEditor.exe`**. You should see a splash screen followed by the Duality environment.
 
 That's it! You have successfully installed Duality.
