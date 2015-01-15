@@ -48,6 +48,7 @@ Now, what do you actually do? Here's how to start:
   * Refactoring: Please don't, unless you've talked to Adam.
 3. **Branch** your fork for this exact task, and nothing else.
 4. **Implement** it and test it thoroughly.
+  * Read this: [10 Tips For Better Pull Requests](http://blog.ploeh.dk/2015/01/15/10-tips-for-better-pull-requests/)
   * If you're working on user interfaces, do usability testing.
   * Make sure it doesn't crash and always behaves non-destructive.
   * Make sure to obey the coding standards that are present throughout Duality. Just look through some code files and make sure your code looks exactly like everything else. You'll get a feel for it.
@@ -56,7 +57,7 @@ Now, what do you actually do? Here's how to start:
   * When in doubt, ask.
 5. **Submit** a Pull Request and hope for the best.
 
-Let's call this sudden acronym FEBIS to hammer it in a little. Fork, Evaluate, Branch, Implement, Submit. Actually, when doing this the second time, it will be EBIS, because you already _have_ a fork and just need a new branch. 
+Fork, Evaluate, Branch, Implement, Submit. Though, when doing this the second time, you already _have_ a fork and just need a new branch. 
 
 All in all, developing the Duality Core may be the hardest part, mainly because it is the most integral one. It will require a lot of effort to get into how everything works, but that doesn't mean you can't start small. Pick something really easy at first, ideally a bugfix or micro-feature. You'll learn, and you're going to need practice and acquire some hands-on experience with Duality before moving on to something bigger. It's also a good idea to build some games with Duality first, in order to understand the workflow that comes with it, and the challenges that arise from it. 
 
