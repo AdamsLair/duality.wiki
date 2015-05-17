@@ -3,6 +3,7 @@
 Very few games are made that don't need animations. Duality supports animations through a dedicated Component that quickly allows the creation of animations through spritesheets.
 
 #Overview
+
 So, what is needed for an animation?
 A spritesheet. A spritesheet is nothing more than a sequence of images that when shown in sequence form an animation.
 So, let's just use this one (Downloaded from OpenGameArt, character created by Bevouliin):
