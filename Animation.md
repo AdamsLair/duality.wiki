@@ -31,3 +31,6 @@ You will Duality's logo appearing. That's ok. Drag Billy's Pixmap over AnimSprit
 Pressing play, you will see the full animation running, slowly.
 
 By tweaking the values in AnimSpriteRenderer, you can control the animation speed, when it starts, when it ends, if it starts automatically, etc.
+
+#Controlling Animations
+Next, this page will be updated with various ways to control an animation.
