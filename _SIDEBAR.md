@@ -19,5 +19,8 @@
     * [[Introduction|GameObject#introduction]]
     * [[Overview|GameObject#overview]]
   * [[How to Contribute]]
+ * [[Working with Animations|Animation]]
+    *[[Introduction|Animation#introduction]]
+    *[[Overview|Animation#overview]]
   * [[Package Management]]
   * [[Version History|Project Version History]]
