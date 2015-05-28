@@ -33,4 +33,73 @@ Pressing play, you will see the full animation running, slowly.
 By tweaking the values in AnimSpriteRenderer, you can control the animation speed, when it starts, when it ends, if it starts automatically, etc.
 
 #Controlling Animations
-Next, this page will be updated with various ways to control an animation.
+So, knowing now how to create an animated character, we need to slice the spritesheet into the various segments, like walking, jumping, running, etc.
+
+Our example has two segments that we must define so that our character doesn't just loop through every frame in the animation nonstop.
+
+Now, let's bring Billy to life. Look closely at Billy's spritesheet and notice that the first 4 frames are of him running, and 2 are of him idle. It's important.
+
+Now, we need to code a bit. Just open Visual Studio, rename YourCustomComponentType to BillyAnimation (for example, entirely optional).
+
+I always implement ICmpInitializable and ICmpUpdatable in my components and then proceed to rearrange the methods, first OnInit(), then OnUpdate() and finally, OnShutdown().
+
+Remove the "throw not Implemented Exception" line wherever you find it.
+
+Then, write this on your OnInit() method:
+```
+if (context == InitContext.Activate)
+{
+     DualityApp.Keyboard.KeyUp+=Keyboard_KeyUp;
+     PlayAnimation(4, 2);
+}
+```
+So, what is going on here?
+This
+
+```
+if (context == InitContext.Activate)
+```
+just makes this particular block of code run when the game object is loaded, and only once.
+
+```
+DualityApp.Keyboard.KeyUp+=Keyboard_KeyUp;
+```
+Is an EventHandler we will implement so that when there is no key pressed, something will happen.
+
+```
+PlayAnimation(4, 2);
+```
+Is a method we will implement that will simply play the animation with the values we provide.
+
+Here is the method:
+```
+private void PlayAnimation(int firstFrame, int frameCount)
+{
+     var animation = this.GameObj.GetComponent<AnimSpriteRenderer>();
+     animation.AnimFirstFrame = firstFrame;
+     animation.AnimFrameCount = frameCount;
+
+}
+```
+
+As you can see, he have a very simple routine to play an animation as we please. Because we defined this on on startup if you build your solution and add the component to Billy and run your game, you'll see Billy, animated, ready to go.
+
+Add this to the rest of your class:
+```
+public void OnUpdate()
+{
+    if (DualityApp.Keyboard[Key.Right])
+    {
+        PlayAnimation(0, 4);
+    }
+}
+
+void Keyboard_KeyUp(object sender, KeyboardKeyEventArgs e)
+{
+     PlayAnimation(4, 2);
+}
+```
+
+Build, and when pressing Right arrow key on your keyboard, you'll see Billy running. By releasing the key, he'll just stay in the idle position.
+
+This is just an example of going about this.
