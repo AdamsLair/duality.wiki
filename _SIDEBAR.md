@@ -18,7 +18,7 @@
   * [[Working with GameObjects|GameObject]]
     * [[Introduction|GameObject#introduction]]
     * [[Overview|GameObject#overview]]
-  * [[Working with Animations|Animation]]
+  * [[Working with Animations|Working With Animations]]
     * [[Introduction|Animation#introduction]]
     * [[Overview|Animation#overview]]
   * [[How to Contribute]]
