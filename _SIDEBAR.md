@@ -21,6 +21,7 @@
   * [[Working with Animations|Working With Animations]]
     * [[Introduction|Working With Animations#introduction]]
     * [[Overview|Working With Animations#overview]]
+    * [[Controlling Animations|Working With Animations#controlling-animations]]
   * [[How to Contribute]]
   * [[Package Management]]
   * [[Version History|Project Version History]]
