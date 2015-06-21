@@ -46,7 +46,7 @@ I always implement ICmpInitializable and ICmpUpdatable in my components and then
 Remove the "throw not Implemented Exception" line wherever you find it.
 
 Then, write this on your OnInit() method:
-```
+```csharp
 if (context == InitContext.Activate)
 {
      DualityApp.Keyboard.KeyUp+=Keyboard_KeyUp;
@@ -56,23 +56,23 @@ if (context == InitContext.Activate)
 So, what is going on here?
 This
 
-```
+```csharp
 if (context == InitContext.Activate)
 ```
 just makes this particular block of code run when the game object is loaded, and only once.
 
-```
+```csharp
 DualityApp.Keyboard.KeyUp+=Keyboard_KeyUp;
 ```
 Is an EventHandler we will implement so that when there is no key pressed, something will happen.
 
-```
+```csharp
 PlayAnimation(4, 2);
 ```
 Is a method we will implement that will simply play the animation with the values we provide.
 
 Here is the method:
-```
+```csharp
 private void PlayAnimation(int firstFrame, int frameCount)
 {
      var animation = this.GameObj.GetComponent<AnimSpriteRenderer>();
@@ -85,7 +85,7 @@ private void PlayAnimation(int firstFrame, int frameCount)
 As you can see, he have a very simple routine to play an animation as we please. Because we defined this on on startup if you build your solution and add the component to Billy and run your game, you'll see Billy, animated, ready to go.
 
 Add this to the rest of your class:
-```
+```csharp
 public void OnUpdate()
 {
     if (DualityApp.Keyboard[Key.Right])
