@@ -38,4 +38,4 @@ As you can see, right below **Build Engine**, there is an option that says "Use 
  - Steering
  - DualityUpdater
  - DualStickSpaceShooter
-* If you've checked out the **[pcl_wip](https://github.com/AdamsLair/duality/tree/pcl_wip)** branch, you'll have to enable it in the **Configuration Mappings** menu.
+* If you've checked out the **[pcl_wip](https://github.com/AdamsLair/duality/tree/pcl_wip)** branch, you'll have to enable the Duality_PCL_WiP project in the **Configuration Mappings** menu.
