@@ -34,12 +34,6 @@ texRef = ContentProvider.RequestContent<Texture>(@"Data\Gfx\SomeObject.Texture.r
 texRef = new ContentRef<Texture>(null, @"Data\Gfx\SomeObject.Texture.res");
 ```
 
-  * Access it using the GameRes namespace. This is essentially a safe variant of #1 as invalid paths or wrong types will show up as compiler errors. When accessing specific Resources directly, this method is recommended:
-
-```csharp
-texRef = GameRes.Data.Gfx.SomeObject_Texture;
-```
-
   * Default Resources (i.e. the ones that are embedded directly in the Duality binaries) can be accessed using static methods on their respective class: 
 
 ```csharp
