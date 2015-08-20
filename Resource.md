@@ -34,6 +34,17 @@ texRef = ContentProvider.RequestContent<Texture>(@"Data\Gfx\SomeObject.Texture.r
 texRef = new ContentRef<Texture>(null, @"Data\Gfx\SomeObject.Texture.res");
 ```
 
+  * Provide a public ContentRef property in your custom Component or Resource. When selecting an object of the appropriate type in the editor, you can dragdrop a matching Resource into the property editor to establish a reference.
+
+```csharp
+private ContentRef<Texture> myTex = null;
+public ContentRef<Texture> MyTexture
+{
+    get { return this.myTex; }
+    set { this.myTex = value; }
+}
+```
+
   * Default Resources (i.e. the ones that are embedded directly in the Duality binaries) can be accessed using static methods on their respective class: 
 
 ```csharp
