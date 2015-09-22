@@ -31,7 +31,7 @@ Each application handles its files and projects differently, but most of them de
 
 While this approach may sound ridiculous at first, there is a practical reason for it: Duality is still under development and backwards compatibility can not always be guaranteed. Looking at long term development, it can't be entirely ruled out that there are updates that will break projects set up in previous versions of Duality. By carrying its own version of engine and editor, each project will remain safely play- end editable. Although you can still update them manually, old projects can live on without issues.
 
-<p>A Duality project spans the folder in which editor and engine application are located, as well as all of its subfolders. Thus, the folder to which you've extracted the binary package during installation already **is** a Duality project! It hasn't been set up specifically, but still: Nothing prevents you from developing your game right there. While setting up a new project can be as easy as copying a folder, Duality also has a `New Project` dialog that allows you to do some more advanced setup. Select `File / New Project...` to create a new project:</p>
+<A Duality project spans the folder in which editor and engine application are located, as well as all of its subfolders. Thus, the folder to which you've extracted the binary package during installation already _is_ a Duality project! It hasn't been set up specifically, but still: Nothing prevents you from developing your game right there. While setting up a new project can be as easy as copying a folder, Duality also has a `New Project` dialog that allows you to do some more advanced setup. Select `File / New Project...` to create a new project:
 
 [[/img/GettingStarted/NewProjectMenu.png|align=center]]
 
@@ -166,13 +166,11 @@ In the Solution Explorer you will see two code files are already part of the pro
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using System.Text;
 
 using Duality;
 
 namespace YourFirstProject
 {
-    [Serializable]
     public class Player : Component
     {
 
@@ -182,8 +180,8 @@ namespace YourFirstProject
 
 It defines a class named Player that derives from the Component base class. This is the primary way to introduce new logic to Duality: By defining custom Components that can then be added to Gameobjects in the editor. Let's implement some basic player ship logic step by step:
 
-1. First add `using` directives for the namespaces `Duality.Components.Physics`, `OpenTK` and `OpenTK.Input`. That way we won't have to call all those classes we'll be using by their full name.
-2. Right after the `[Serializable]` attribute, add a new `[RequiredComponent(typeof(RigidBody))]` attribute. This will tell engine and editor that our player logic will always require its Gameobject to also have a RigidBody. We'll need it to apply user input forces to it.
+1. First add `using` directives for the namespaces `Duality.Components.Physics` and `Duality.Input`. That way we won't have to call all those classes we'll be using by their full name.
+2. Right before the `Player` class definition, add a new `[RequiredComponent(typeof(RigidBody))]` attribute. This will tell engine and editor that our player logic will always require its Gameobject to also have a RigidBody. We'll need it to apply user input forces to it.
 3. Let Player not only derive from `Component`, but also implement the `ICmpUpdatable` interface. It will allow us to do one update per frame cycle by providing a suitable method definition. Your class definition line should look like this: `public class Player : Component, ICmpUpdatable`.
 4. Click on `ICmpUpdatable` and a tiny blue square will appear to its left. When hovering over it, a context menu will appear. Open it and select `Implement interface explicitly`. Visual Studio will add some lines of code for you. Remove `throw new NotImplementedException();` from its body so we can insert our own implementation.
 5. Before checking user input or applying forces, we'll need to retrieve the RigidBody Component to work on. The best way to obtain a reference to it is to ask our Gameobject: `RigidBody body = this.GameObj.RigidBody;`.
@@ -199,17 +197,13 @@ By now, your custom Player Component should look something like this:
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using System.Text;
 
 using Duality;
 using Duality.Components.Physics;
-
-using OpenTK;
-using OpenTK.Input;
+using Duality.Input;
 
 namespace YourFirstProject
 {
-    [Serializable]
     [RequiredComponent(typeof(RigidBody))]
     public class Player : Component, ICmpUpdatable
     {
