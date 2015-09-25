@@ -178,6 +178,11 @@ namespace YourFirstProject
 }
 ```
 
+> _Note:_ This tutorial deals with *Duality v2.0*, which hasn't been released as a binary download yet. If you're > working in a v1.x version, your source code will be a little different:
+> 
+> * Add using directives for `OpenTK` and `OpenTK.Input` instead of `Duality.Input`.
+> * Add a `[Serializable]` attribute to your custom Component class, if it doesn't have one already.
+
 It defines a class named Player that derives from the Component base class. This is the primary way to introduce new logic to Duality: By defining custom Components that can then be added to Gameobjects in the editor. Let's implement some basic player ship logic step by step:
 
 1. First add `using` directives for the namespaces `Duality.Components.Physics` and `Duality.Input`. That way we won't have to call all those classes we'll be using by their full name.
