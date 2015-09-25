@@ -1,5 +1,7 @@
 All beginnings are difficult. Taking first steps in the realms of a new software library can be pretty rough, especially when you're new to programming or your development environment. This tutorial is here to make things a little bit easier and guide you through your first project setup using the Duality framework.
 
+> _Note:_ This tutorial deals with *Duality v2.0*, which hasn't been released as a binary download yet. If you're working in a v1.x version, you can find the old version of this tutorial [here](https://github.com/AdamsLair/duality/wiki/Getting-Started/247bca73085155e7ddda1452b6164a08ed4ccdf6).
+
 #What is Duality?
 
 Answering this question extensively isn't really in the scope of this tutorial - but you probably should know what we're dealing with. You can read all about it on the [project home page](http://duality.adamslair.net/), here's a short version however:
@@ -179,11 +181,6 @@ namespace YourFirstProject
 ```
 
 It defines a class named Player that derives from the Component base class. This is the primary way to introduce new logic to Duality: By defining custom Components that can then be added to Gameobjects in the editor. Let's implement some basic player ship logic step by step:
-
-> _Note:_ This tutorial deals with *Duality v2.0*, which hasn't been released as a binary download yet. If you're working in a v1.x version, your source code will be a little different:
-> 
-> * Add using directives for `OpenTK` and `OpenTK.Input` instead of `Duality.Input`.
-> * Add a `[Serializable]` attribute to your custom Component class, if it doesn't have one already.
 
 1. First add `using` directives for the namespaces `Duality.Components.Physics` and `Duality.Input`. That way we won't have to call all those classes we'll be using by their full name.
 2. Right before the `Player` class definition, add a new `[RequiredComponent(typeof(RigidBody))]` attribute. This will tell engine and editor that our player logic will always require its Gameobject to also have a RigidBody. We'll need it to apply user input forces to it.
