@@ -33,15 +33,7 @@ Each application handles its files and projects differently, but most of them de
 
 While this approach may sound ridiculous at first, there is a practical reason for it: Duality is still under development and backwards compatibility can not always be guaranteed. Looking at long term development, it can't be entirely ruled out that there are updates that will break projects set up in previous versions of Duality. By carrying its own version of engine and editor, each project will remain safely play- end editable. Although you can still update them manually, old projects can live on without issues.
 
-<A Duality project spans the folder in which editor and engine application are located, as well as all of its subfolders. Thus, the folder to which you've extracted the binary package during installation already _is_ a Duality project! It hasn't been set up specifically, but still: Nothing prevents you from developing your game right there. While setting up a new project can be as easy as copying a folder, Duality also has a `New Project` dialog that allows you to do some more advanced setup. Select `File / New Project...` to create a new project:
-
-[[/img/GettingStarted/NewProjectMenu.png|align=center]]
-
-You will see the following dialog. Select `Empty Project` as project template, select a destination folder and enter a name for your new project. It will be used for several purposes such as the name of your project folder, the default namespace of source code, etc.
-
-[[/img/GettingStarted/NewProjectDialog.png|align=center]]
-
-After clicking the Ok button, Duality will configure the new project and launch the project-local editor application.
+A Duality project spans the folder in which editor and engine application are located, as well as all of its subfolders. Thus, the folder to which you've extracted the binary package during installation already _is_ a Duality project! It hasn't been set up specifically, but still: Nothing prevents you from developing your game right there. Duality also has a `File / New Project...` dialog that allows you to do some more advanced setup, but let's skip that for now.
 
 #Editor Layout
 
