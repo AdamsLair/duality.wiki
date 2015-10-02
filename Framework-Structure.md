@@ -26,7 +26,7 @@ Here's an overview image:
 
 [[/img/FrameworkStructure/PortabilityOverview.png|align=center]]
 
-To give you an idea on how much work this is: Last time Visual Studio calculated the code metrics for all the default Backend Plugins and Launcher, they amounted to a total of around 1800 lines of code, for all of them. Lines of code may not be the greatest metric for something like this, but look at it like this: Would you rather deal with 2000-something lines of self-contained, modular code you can write from scratch, bit by bit? Or with porting a big existing framework by someone else with at least ten times the amount of code and plenty of opportunities to break in the process? Here's the deal you get with Backend Plugins and a custom Launcher:
+Here's the deal you get with Backend Plugins and a custom Launcher:
 
 * You get a well-defined, modular interface API by the Duality Core. Your job is to implement it.
 * You get an implementation sample by taking a look at the default backend and launcher.
