@@ -1,5 +1,5 @@
 # Introduction
-**DISCLAIMER:** *this tutorial was written by the members of the Duality community.*
+**DISCLAIMER:** *this tutorial was written by the members of the Duality community using an early pre-release version of Duality v2.0. Some of the described steps and conditions may have changed since then.*
 
 Compiling Duality on MonoDevelop is entirely possible. However, you just need to do a few tweaks to the solution, and some of its projects, in order to compile the source.
 
