@@ -22,8 +22,6 @@ In order to achieve this level of portability, all platform-dependent backend co
 * Implement a Launcher on your target platform.
 * Implement a Backend Plugins on your target platform.
 
-Here's an overview image:
-
 [[/img/FrameworkStructure/PortabilityOverview.png|align=center]]
 
 Here's the deal you get with Backend Plugins and a custom Launcher:
