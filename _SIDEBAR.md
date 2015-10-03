@@ -29,5 +29,6 @@
     * [[Compiling|Compiling with MonoDevelop#compiling]]
     * [[Disable the MSBuild build engine|Compiling with MonoDevelop#disabling-the-msbuild-build-engine-for-specific-projects]]
     * [[Notes|Compiling with MonoDevelop#notes]]
+  * [[Branch Descriptions]]
   * [[How to Contribute]]
   * [[Version History|Project Version History]]
