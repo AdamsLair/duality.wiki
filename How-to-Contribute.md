@@ -53,7 +53,7 @@ Now, what do you actually do? Here's how to start:
   * Make sure it doesn't crash and always behaves non-destructive.
   * Make sure to obey the coding standards that are present throughout Duality. Just look through some code files and make sure your code looks exactly like everything else. You'll get a feel for it.
   * In case of new features, check how you addition feels in the overall framework, both regarding code design and usability. If it feels "tacked on", something is wrong.
-  * Tabs. Not Spaces. Tabs.
+  * Always use Tabs for indentation, but Spaces for alignment.
   * When in doubt, ask.
 5. **Submit** a Pull Request and hope for the best.
 
