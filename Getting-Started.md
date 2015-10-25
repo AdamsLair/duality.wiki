@@ -1,7 +1,5 @@
 All beginnings are difficult. Taking first steps in the realms of a new software library can be pretty rough, especially when you're new to programming or your development environment. This tutorial is here to make things a little bit easier and guide you through your first project setup using the Duality framework.
 
-> _Note:_ This tutorial deals with *Duality v2.0*, which hasn't been released as a binary download yet. If you're working in a v1.x version, you can find the old version of this tutorial [here](https://github.com/AdamsLair/duality/wiki/Getting-Started/247bca73085155e7ddda1452b6164a08ed4ccdf6).
-
 #What is Duality?
 
 Answering this question extensively isn't really in the scope of this tutorial - but you probably should know what we're dealing with. You can read all about it on the [project home page](http://duality.adamslair.net/), here's a short version however:
