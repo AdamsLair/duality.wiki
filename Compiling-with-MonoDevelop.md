@@ -1,26 +1,15 @@
 # Introduction
 **DISCLAIMER:** *this tutorial was written by the members of the Duality community using an early pre-release version of Duality v2.0. Some of the described steps and conditions may have changed since then.*
 
-Compiling Duality on MonoDevelop is entirely possible. However, you just need to do a few tweaks to the solution, and some of its projects, in order to compile the source.
+Compiling Duality on MonoDevelop is entirely possible. However, you just need to do a few tweaks here and there, in order to compile the source.
 
 ## Compiling
-Before you start compiling Duality, you have to choose which projects you're going to compile. Failing to do so will result in a cyclic dependency not supported error. This is the most important step, so, read carefully and pay attention.
+To avoid any errors while compiling, edit the **DualityPrimitives.csproj** and change the `ToolsVersion` property to `14.0` or any other supported version.
 
-After you've opened **Duality.sln**, right-click on it and click **Options**.
-This window should pop-up shortly after you've clicked the button:
+Compiling Duality in MonoDevelop on Windows should work perfectly, with no errors. Just hit **F8** or right-click on the solution and click **Build Duality**.
 
-![](https://imgrush.com/uOw1Llqxy2I5.png)
-
-In the **Build** tab, click **Configurations**, and then **Configuration Mappings**.
-
-![](https://imgrush.com/E4M90TkcrB3Q.png)
-
-Scroll down until you find **DynamicLighting**. Disable the entry that is underneath the **DaulStickSpaceShooter** entry.
-
-![](https://imgrush.com/9WdCfUVHBe7y.png)
-
-After you've done all the steps above, you can build the solution by pressing **F8**, or by right-clicking the solution and clicking **Build Duality**.
-Probably you'll get 2 or 3 errors like this: `The OutputPath property is not set for project 'DualStickSpaceShooter.csproj'.` This is an error caused by the MSBuild build engine. Luckily for us, MonoDevelop has an option to disable the MSBuild build engine to build specific projects.
+In case you get an error like: `The OutputPath property is not set for project 'DualStickSpaceShooter.csproj'.`, check below.
+This is an error caused by the MSBuild build engine. Luckily for us, MonoDevelop has an option to disable the MSBuild build engine to build specific projects.
 
 ## Disabling the MSBuild build engine for specific projects
 Find the project you want to disable the MSBuild engine. In this case, we're going to use the **Steering** project.
