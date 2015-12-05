@@ -22,6 +22,7 @@
     * [[Introduction|Working With Animations#introduction]]
     * [[Overview|Working With Animations#overview]]
     * [[Controlling Animations|Working With Animations#controlling-animations]]
+  * [[Best Practices]]
   * [[Package Management]]
   * [[Framework Structure]]
   * [[Compiling with MonoDevelop|Compiling with MonoDevelop]]
