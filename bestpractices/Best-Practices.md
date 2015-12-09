@@ -2,6 +2,14 @@ Ways to keep your code and workflow as clean, error-free and forward-compatible 
 
 # Coding
 
+### Use `Time.TimeMult` where appropriate
+
+Depending on how its configured, Duality might run your game at different frame rates. They may be fixed, or change dynamically. Since your game logic is updated once a frame, but a frame may represent different amounts of passed time, your code will need to account for this.
+
+As a shortcut, Duality provides the static `Time.TimeMult` property, which will tell you how fast the game is currently running. At the expected framerate of 60 FPS, `TimeMult` will be exactly `1.0f`. At 30 FPS, it will be `2.0f`, which essentially means "because the game is running at half speed, each update step needs to account for a time slice of twice the duration".
+
+If anything in your simulation moves, ticks, charges, or is otherwise dependent on the passage of time, you will need to somehow include `Time.TimeMult` into the equation. So, if you call `transform.MoveBy` to move `speed` units to the left each frame, instead let it move `speed * Time.TimeMult` units each frame.
+
 ### Getting references to other objects
 
 Say, you're developing the `FooComponent` and need to access a `GameObject` that is not its parent. But how do you get a reference to your target object? Here are some basic options; know their merits and flaws and use them wisely:
