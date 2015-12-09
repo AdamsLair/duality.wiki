@@ -1,37 +1,27 @@
-  * [[Wiki Home Page|Home]]
-  * [[Downloads]]
+**Introduction**
+
+  * [[Home]]
   * [[Requirements]]
+
+**Tutorials**
+
   * [[Getting Started]]
-    * [[What is Duality?|Getting Started#what-is-duality]]
-    * [[Installing Duality|Getting Started#installing-duality]]
-    * [[Project Setup|Getting Started#setting-up-a-project]]
-    * [[Editor Layout|Getting Started#editor-layout]]
-    * [[Building a Scene|Getting Started#building-a-scene]]
-    * [[Writing Code|Getting Started#writing-code]]
-    * [[Run, Debug and Publish|Getting Started#run-debug-and-publish]]
   * [[Working with Resources|Resource]]
-    * [[Introduction|Resource#introduction]]
-    * [[Overview|Resource#overview]]
-    * [[Accessing Resources|Resource#accessing-resources]]
-    * [[Custom Resources|Resource#custom-resources]]
-    * [[Best Practices|Resource#best-practices]]
   * [[Working with GameObjects|GameObject]]
-    * [[Introduction|GameObject#introduction]]
-    * [[Overview|GameObject#overview]]
   * [[Working with Animations|Working With Animations]]
-    * [[Introduction|Working With Animations#introduction]]
-    * [[Overview|Working With Animations#overview]]
-    * [[Controlling Animations|Working With Animations#controlling-animations]]
-  * [[Development Tips]]
-    * [[Best Practices|Development Tips#best-practices]]
-    * [[Common Pitfalls|Development Tips#common-pitfalls]]
+
+**Developer Guide**
+  * [[Best Practices|Development Tips#best-practices]]
+  * [[Common Pitfalls|Development Tips#common-pitfalls]]
   * [[Package Management]]
   * [[Framework Structure]]
+
+**Advanced Topics**
+
   * [[Compiling with MonoDevelop|Compiling with MonoDevelop]]
-    * [[Introduction|Compiling with MonoDevelop#introduction]]
-    * [[Compiling|Compiling with MonoDevelop#compiling]]
-    * [[Disable the MSBuild build engine|Compiling with MonoDevelop#disabling-the-msbuild-build-engine-for-specific-projects]]
-    * [[Notes|Compiling with MonoDevelop#notes]]
-  * [[Branch Descriptions]]
+
+**Contributing***
+
   * [[How to Contribute]]
+  * [[Branch Descriptions]]
   * [[Version History|Project Version History]]
