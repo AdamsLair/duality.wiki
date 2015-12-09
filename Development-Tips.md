@@ -1,18 +1,18 @@
 The following is a list of best practices and common pitfalls for working with Duality. New users are advised to read this, advanced users are invited to edit and extend it.
 
-## Best Practices
+# Best Practices
 
 Ways to keep your code and workflow as clean, error-free and forward-compatible as possible.
 
-### Coding
+## Coding
 
-#### Use `ContentRef<T>` properly
+### Use `ContentRef<T>` properly
 
 This is already described [[in the article about Resources|Resource]], but it's mirrored here because it's so important.
 
-### Workflow
+## Workflow
 
-#### Learn to use your Debugger
+### Learn to use your Debugger
 
 This might be obvious for some of you, but if you are new to programming and learn it with Duality, this might be the single most important lesson to learn when trying to figure out why something isn't working as expected: Use your debugger. This section can only provide a very limited introduction, but you'll quickly figure out the rest by yourself once you've passed that initial threshold.
 
@@ -23,19 +23,19 @@ This might be obvious for some of you, but if you are new to programming and lea
 
 Of course there's a lot more to is, but this will hopefully get you started.
 
-## Common Pitfalls
+# Common Pitfalls
 
 Typical errors that can be easily avoided.
 
-### Coding
+## Coding
 
-#### Not checking `InitContext` in `OnInit`
+### Not checking `InitContext` in `OnInit`
 
 The `ICmpInitializable` interface defines an `OnInit` method, which you can override to equip your `Component` with custom initialization behavior. However, many users forget to check for the `context` parameter that is provided! `OnInit` being called tells you nothing about _what_ kind of initialization is happening: Is the Component being activated? Loaded? Has it just been added to its GameObject for the first time? If you're doing something regardless of context, you will react to **all** of these contexts, which is almost certainly now what you wanted. In most cases reacting to `InitContext.Activate` is what's actually needed.
 
-### Workflow
+## Workflow
 
-#### Ignoring Logged Errors
+### Ignoring Logged Errors
 
 Duality has a logging system that knows three basic types of logs: Infos, Warnings and Errors. While developing and testing games with Duality, you should always keep an eye on the **Log View** in the editor, or the console window in your test runs.
 
