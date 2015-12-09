@@ -80,6 +80,15 @@ This is already described [[in the article about Resources|Resource]], but it's 
 
 When retrieving other GameObjects, external or non-required Components, Resources and object instances in general, always assume that they may be `null` and deal with the case gracefully. Letting a null reference Exception occur may be a viable option when a value being `null` is actually considered a fault! However, simply failing to address a viable case of a value genuinely being `null` is something to look out for and fix.
 
+### Keep an eye on Serialization
+
+When you define a custom Component or Resource in Duality, you should ask yourself what kind of information needs to be saved with its Scene or Prefab, or copied with its parent object when cloning it. In many cases, all information is viable for serialization and you don't have to worry about it. However, there are cases where you might want to exclude a field from serialization:
+
+* The field contains temporary information that will be recalculated anyway.
+* The field refers to a static / shared object instance that shouldn't be saved alongside the object referring it.
+
+In these cases, simply add a `[DontSerialize]` attribute before the field in question.
+
 # Workflow
 
 ### Learn to use your Debugger
