@@ -84,7 +84,7 @@ When retrieving other GameObjects, external or non-required Components, Resource
 
 When you define a custom Component or Resource in Duality, you should ask yourself what kind of information needs to be saved with its Scene or Prefab, or copied with its parent object when cloning it. In many cases, all information is viable for serialization and you don't have to worry about it. However, there are cases where you might want to exclude a field from serialization:
 
-* The field contains **temporary** information that will be recalculated anyway, such as buffers or minor timer values.
+* The field contains **temporary** information that will be recalculated anyway, such as buffers or timer values.
 * The field contains a value that is only **established at runtime**, but shouldn't be carried into persistent state. Some event handlers belong to this category, as they expect other objects to resubscribe upon loading and thus won't serialize their subscriber list.
 * The field has a Type that **cannot be serialized** (such as `IntPtr`).
 
