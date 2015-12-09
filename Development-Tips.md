@@ -6,6 +6,76 @@ Ways to keep your code and workflow as clean, error-free and forward-compatible 
 
 ## Coding
 
+### Getting references to other objects
+
+Say, you're developing the `FooComponent` and need to access a `GameObject` that is not its parent. But how do you get a reference to your target object? Here are some basic options; know their merits and flaws and use them wisely:
+
+##### Finding objects by name
+
+An easy, but fragile way that **should be avoided** in almost all cases. 
+
+```C# 
+GameObject obj = this.GameObj.ParentScene.FindGameObject("TheObjectImLookingFor");
+obj.DoSomething();
+```
+
+* :x: Breaks when the object is renamed.
+* :x: Tight coupling between source and target object.
+* :x: Not reusable. You will need to change your code on a case-by-case basis.
+* :x: Object is searched for in each call, which may or may not affect performance.
+
+##### Finding objects using hierarchical relations
+
+Asking for the current object's parent's second child's child. This approach **should be avoided** unless you know exactly what you're doing and why you're doing it. Not recommended in general.
+
+```C# 
+GameObject obj = this.GameObj.Parent.ChildAtIndex(1).ChildAtIndex(0);
+obj.DoSomething();
+```
+
+* :x: Breaks when the Component is used in a different context than originally intended.
+* :x: Tight coupling between the source object and the hierarchy surrounding it.
+* :x: Not reusable, unless the same hierarchy is recreated.
+* :x: Object graph is queried in each call, which may or may not affect performance.
+
+##### Finding objects by Component
+
+Find an object based on the Components that are attached to it. Either use a semantically matching existing Component, or create a new, empty "tag" Component you can attach to the object(s) in question.
+
+```C# 
+GameObject obj = this.GameObj.ParentScene.FindGameObject<BarComponent>();
+obj.DoSomething();
+```
+
+* :four_leaf_clover: Dynamically retrieves objects based on their traits and behavior.
+* :four_leaf_clover: No direct coupling between source and target object.
+* :four_leaf_clover: Limited reusability, depending on the context.
+* :four_leaf_clover: Works great for groups of Components, or even just Components implementing a certain interface.
+* :x: Doesn't really work for a single, specific object.
+* :x: Object is searched for in each call, which may or may not affect performance.
+
+##### Assigning objects in the editor
+
+Defining a public property in your source Component, which can be assigned by the user in the editor.
+
+```C# 
+public class FooComponent
+{
+    // Also works fine with Components of any type, or lists of objects.
+    private GameObject target;
+    public GameObject TargetObject
+    {
+        get { return this.target; }
+        set { this.target= value; }
+    }
+}
+```
+
+* :four_leaf_clover: The reference is already there - no need to search objects at all. Fast!
+* :four_leaf_clover: No direct (source code) coupling between source and target object.
+* :four_leaf_clover: Really good reusability, the user can assign what is needed and adapt.
+* :x: Not a good match in dynamic situations where the target object(s) isn't known until the game runs.
+
 ### Use `ContentRef<T>` properly
 
 This is already described [[in the article about Resources|Resource]], but it's mirrored here because it's so important.
