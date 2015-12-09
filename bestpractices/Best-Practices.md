@@ -78,7 +78,7 @@ This is already described [[in the article about Resources|Resource]], but it's 
 
 ### Deal with null
 
-When retrieving other GameObjects, external or non-required Components, Resources and object instances in general, always assume that they may be `null` and deal with the case gracefully. Letting a null reference Exception occur may be a viable option under certain circumstances, but doing so inadvertently may have a negative impact on your workflow in the editor, where this may lead to unexpected behavior.
+When retrieving other GameObjects, external or non-required Components, Resources and object instances in general, always assume that they may be `null` and deal with the case gracefully. Letting a null reference Exception occur may be a viable option when a value being `null` is actually considered a fault! However, simply failing to address a viable case of a value genuinely being `null` is something to look out for and fix.
 
 # Workflow
 
