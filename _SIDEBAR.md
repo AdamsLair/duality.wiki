@@ -11,8 +11,8 @@
   * [[Working with Animations|Working With Animations]]
 
 **Developer Guide**
-  * [[Best Practices|Development Tips#best-practices]]
-  * [[Common Pitfalls|Development Tips#common-pitfalls]]
+  * [[Best Practices]]
+  * [[Common Pitfalls]]
   * [[Package Management]]
   * [[Framework Structure]]
 
