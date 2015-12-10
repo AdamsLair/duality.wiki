@@ -10,7 +10,7 @@ As a shortcut, Duality provides the static `Time.TimeMult` property, which will 
 
 If anything in your simulation moves, ticks, charges, or is otherwise dependent on the passage of time, you will need to somehow include `Time.TimeMult` into the equation. So, if you call `transform.MoveBy` to move `speed` units to the left each frame, instead let it move `speed * Time.TimeMult` units each frame, and so on - you get the idea.
 
-As a bonus, you'll get to control the overall game simulation speed by setting `Time.TimeScale` easily.
+When properly accounting for variable time steps, your game will be able to run at a constant speed regardless of its current framerate. As a bonus for sticking to this rule, you'll get to control the overall game simulation speed by setting `Time.TimeScale` easily, or pause the game using `Time.Freeze()`
 
 ### Getting references to other objects
 
