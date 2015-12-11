@@ -20,7 +20,7 @@
 
   * [[Compiling with MonoDevelop|Compiling with MonoDevelop]]
 
-**Contributing***
+**Contributing**
 
   * [[How to Contribute]]
   * [[Branch Descriptions]]
