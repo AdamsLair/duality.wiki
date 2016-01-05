@@ -12,7 +12,7 @@ First, lets get a sprite into Duality to use for our bullet:
 [[/img/CreatingBullets/bulletOne.png|align=center]]
 
 Save this image and then drag it onto the project view in the Duality editor:
-[[/img/CreatingBullets/BulletOneDrag.png|align=center]]
+[[/img/CreatingBullets/BulletOneDrag.PNG|align=center]]
 
 Now drag the Pixmap created in the project view into the scene editor to automatically create a GameObject in the scene. This GameObject will automatically have a SpriteRenderer and Transform component:
 [[/img/CreatingBullets/BulletOneInitialComponents.png|align=center]]
