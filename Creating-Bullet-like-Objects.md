@@ -345,6 +345,10 @@ public void OnCollisionBegin(Component sender, CollisionEventArgs args)
     //Do not collide with whatever created the bullet
     if (args.CollideWith == Creator) return;
 
+    //We cast to RigidBodyCollisionEventArgs to get access to the info about the shapes involved.
+    var rigidBodyArgs = args as RigidBodyCollisionEventArgs;
+    if (rigidBodyArgs != null && rigidBodyArgs.OtherShape.IsSensor) return;
+
     //Spawn Prefab as needed
     if (OnCollisionPrefab != null)
     {
