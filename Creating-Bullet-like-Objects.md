@@ -175,6 +175,13 @@ void ICmpUpdatable.OnUpdate()
 
 We check to see if the Spacebar is pressed. If it is, we instantiate the BulletPrefab at the Player position and angle, and then add it to the scene. If you are wondering about the ContentRef<> property, just think of it as a safe way to hold references to game resources. For more information see the [Working with Resources](https://github.com/AdamsLair/duality/wiki/Resource) tutorial.
 
+Notice that we are looking for a Transform component, but we have no guarantee that it is there. So, edit the Player class declaration to appear as follows:
+
+```csharp
+[RequiredComponent(typeof(RigidBody)), RequiredComponent(typeof(Transform))]
+public class Player : Component, ICmpUpdatable
+```
+
 Now rebuild the solution, return to the Duality editor, and enter Sandbox mode. If you press space, you should see a stream of bullets created. Woohoo! But, we need to slow down this shooting. So, much like we did with the Bullet to manage it's lifetime, lets add in a counter to the Player Component OnUpdate method:
 
 ```csharp
@@ -253,13 +260,17 @@ void ICmpUpdatable.OnUpdate()
 }
 ```
 
-And in the BulletController Component, jump out of the OnCollisionBegin method if the bullet is colliding with it's Creator. While were here, let's delete the bullet if there is a valid collision
+Now in the OnCollisionBegin method of the BulletController component we need to make sure that the collision is not with the Bullet's creator. Furthermore, we don't want to respond to the collision if the collision is with a shape of a Rigidbody marked "IsSensor". Once these issues are taken care of, we can remove the Bullet from the scene.
 
 ```csharp
 public void OnCollisionBegin(Component sender, CollisionEventArgs args)
 {
     //Do not collide with whatever created the bullet
     if (args.CollideWith == Creator) return;
+
+    //We cast to RigidBodyCollisionEventArgs to get access to the info about the shapes involved.
+    var rigidBodyArgs = args as RigidBodyCollisionEventArgs;
+    if (rigidBodyArgs != null && rigidBodyArgs.OtherShape.IsSensor) return;
 
     Scene.Current.RemoveObject(GameObj);
 }
@@ -289,7 +300,7 @@ void ICmpUpdatable.OnUpdate()
 }
 ```
 
-FiringOffset is a vector relative to the Player itself, so we call transform.GetWorldVector to account for scale and rotation of the Player's Transform.
+FiringOffset is a vector relative to the Player itself, so we call transform.GetWorldVector to account for scale and rotation of the Player's Transform. This offset can be used to move the bullet out of the shooters rigidbody to prevent bullets colliding with the shooter. Although that works, it can look weird to have bullets spawn in front of the shooter, rather than coming out of the gun/ship/whatever. So, we really are using this to have the bullet spawn at a certain location for visual purposes, but just know that it can handle the collision issue we are addressing.
 
 If you were to rebuild and go to the Sandbox now, your bullets would kind of work. Sometimes they collide, sometimes they don't. This is due to issue (2) from above. To fix this, go to the Bullet GameObject in the Scene View and check the "ContinuousCollision" checkbox on it's RigidBody, as circled in blue:
 
