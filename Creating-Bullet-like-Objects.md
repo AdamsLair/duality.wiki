@@ -194,7 +194,8 @@ public float FiringDelay { get; set; } = 10f;
 void ICmpUpdatable.OnUpdate()
 {
     m_FiringDelayCounter += Time.TimeMult;
-    if (DualityApp.Keyboard[Key.Space] && BulletPrefab != null)
+    if (DualityApp.Keyboard[Key.Space] && BulletPrefab != null 
+            && m_FiringDelayCounter > FiringDelay)
     {
         m_FiringDelayCounter = 0;
         Transform transform = GameObj.GetComponent<Transform>();
@@ -245,7 +246,8 @@ And in the Player Component, after instantiating the bullet, get a reference to 
 void ICmpUpdatable.OnUpdate()
 {
     m_FiringDelayCounter += Time.TimeMult;
-    if (DualityApp.Keyboard[Key.Space] && m_FiringDelayCounter > FiringDelay)
+    if (DualityApp.Keyboard[Key.Space] && BulletPrefab != null 
+            && m_FiringDelayCounter > FiringDelay)
     {
         m_FiringDelayCounter = 0;
         Transform transform = GameObj.GetComponent<Transform>();
@@ -284,7 +286,8 @@ public Vector2 FiringOffset { get; set; } = new Vector3(0, -40, 0);
 void ICmpUpdatable.OnUpdate()
 {
     m_FiringDelayCounter += Time.TimeMult;
-    if (DualityApp.Keyboard[Key.Space] && m_FiringDelayCounter > FiringDelay)
+    if (DualityApp.Keyboard[Key.Space] && BulletPrefab != null 
+            && m_FiringDelayCounter > FiringDelay)
     {
         m_FiringDelayCounter = 0;
         Transform transform = GameObj.GetComponent<Transform>();
