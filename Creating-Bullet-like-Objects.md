@@ -92,7 +92,7 @@ public class BulletController : Component, ICmpUpdatable, ICmpInitializable, ICm
 Now to get the bullet moving we just need to set it's velocity in the OnUpdate method and add a "Speed" property:
 
 ```csharp
-public float Speed { get; set; } = 100f;
+public float Speed { get; set; } = 30f;
 
 public void OnUpdate()
 {
@@ -217,8 +217,7 @@ Rebuild, go to Dualitor, enter Sandbox, and test. Play with the FiringDelay unti
 We've made it pretty far. The last major feature we need is bullet collisions. Before we start, here are some common problems people run in to when implementing bullets:
 
 1. Bullets are spawned inside of their Player, colliding with the player.
-2. Bullets move so fast that in one frame they are on one side of an object, and on the next frame they are on the other side, never causing a collision.
-3. How do we spawn visual effects or play sound effects? I won't go indepth on these issues, but I will show you how to do it briefly.
+2. How do we spawn visual effects or play sound effects? I won't go indepth on these issues, but I will show you how to do it briefly.
 
 Before we can implement collisions, we need something for our bullets to collide with. If you're using the project from the Getting Started tutorial just right click on the player ship in the Scene View and hit clone. Rename the clone to "Enemy" and delete the Player Component. Edit the Enemy's Transform until it is a good distance from the Player ship. Your Scene View should look something like this:
 
@@ -236,7 +235,7 @@ public class BulletController : Component, ICmpUpdatable, ICmpInitializable, ICm
     private float m_LifetimeCounter;
 
     public float LifeTime { get; set; } = 100f;
-    public float Speed { get; set; } = 100f;
+    public float Speed { get; set; } = 30f;
     public GameObject Creator { get; set; }
 ```
 
@@ -304,12 +303,6 @@ void ICmpUpdatable.OnUpdate()
 ```
 
 FiringOffset is a vector relative to the Player itself, so we call transform.GetWorldVector to account for scale and rotation of the Player's Transform. This offset can be used to move the bullet out of the shooters rigidbody to prevent bullets colliding with the shooter. Although that works, it can look weird to have bullets spawn in front of the shooter, rather than coming out of the gun/ship/whatever. So, we really are using this to have the bullet spawn at a certain location for visual purposes, but just know that it can handle the collision issue we are addressing.
-
-If you were to rebuild and go to the Sandbox now, your bullets would kind of work. Sometimes they collide, sometimes they don't. This is due to issue (2) from above. To fix this, go to the Bullet GameObject in the Scene View and check the "ContinuousCollision" checkbox on it's RigidBody, as circled in blue:
-
-[[https://github.com/deanljohnson/duality-CreatingBullets-Tutorial/blob/master/ContinuousCollisionCheck.PNG|align=center]]
-
-Don't forget to click the Apply button circled in red so that your changes are applied to the Bullet Prefab.
 
 If you rebuild and go to the sandbox.... you'll still have collision issues. Don't worry. This is an issue with the accuracy of the Physics when ran from the Duality Editor. If you run the Game from Visual Studio with Ctrl+F5, you will have no issues.
 
