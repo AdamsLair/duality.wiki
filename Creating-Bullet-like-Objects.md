@@ -173,7 +173,9 @@ void ICmpUpdatable.OnUpdate()
 }
 ```
 
-We check to see if the Spacebar is pressed. If it is, we instantiate the BulletPrefab at the Player position and angle, and then add it to the scene. If you are wondering about the ContentRef<> property, just think of it as a safe way to hold references to game resources. For more information see the [Working with Resources](https://github.com/AdamsLair/duality/wiki/Resource) tutorial.
+We check to see if the Spacebar is pressed. If it is, we instantiate the BulletPrefab at the Player position and angle, and then add it to the scene. If you are wondering about the `ContentRef<>` property, just think of it as a safe way to hold references to game resources: It's just a variable that points to the Resource you want to use. By default, it doesn't point anywhere and will return `null` when accessed. However, as soon as you recompile your game plugin, the property you defined will show up in the Object Inspector tab of your object, allowing you to assign a Resource of your choice in a simple dragdrop operation from the `Project View` into the property in the `Object Inspector`. 
+
+_For more information on `ContentRef<>` and Resource management, see the [Working with Resources](https://github.com/AdamsLair/duality/wiki/Resource) tutorial._
 
 Notice that we are looking for a Transform component, but we have no guarantee that it is there. So, edit the Player class declaration to appear as follows:
 
