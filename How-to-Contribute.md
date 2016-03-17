@@ -1,6 +1,6 @@
 # Introduction
 
-First of all: Thanks for your willingness to contribute to Duality. It has grown to be a big project and one developer alone can't possible handle all the issues at once. 
+First of all: Thanks for your willingness to contribute to Duality. It has grown to be a big project and one developer alone can't possibly handle all the issues at once. 
 
 That said, external contributions are always a double-edged sword, as they introduce a little extra work due to their necessity to be reviewed and potentially edited or merged to fit within the existing framework of the project. This guide aims to help you minimize this extra effort and make your contributions as helpful as possible.
 
