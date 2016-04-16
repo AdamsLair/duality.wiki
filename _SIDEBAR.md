@@ -23,7 +23,7 @@
 
 **Contributing**
 
-  * [[List of Community Plugins]]
+  * [[List of Community Projects]]
   * [[How to Contribute]]
   * [[Branch Descriptions]]
   * [[Version History|Project Version History]]
