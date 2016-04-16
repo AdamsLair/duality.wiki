@@ -19,8 +19,6 @@
 
 **Advanced Topics**
 
-  * [[Compiling with MonoDevelop|Compiling with MonoDevelop]]
-
 **Contributing**
 
   * [[List of Community Projects]]
