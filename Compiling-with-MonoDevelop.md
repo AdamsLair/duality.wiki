@@ -1,5 +1,6 @@
 # Introduction
 **DISCLAIMER:** *this tutorial was written by the members of the Duality community using an early pre-release version of Duality v2.0. Some of the described steps and conditions may have changed since then.*
+
 *Seems like there isn't MonoDevelop for Windows anymore, since Xamarin was acquired by Microsoft.*
 
 Compiling Duality on MonoDevelop is entirely possible. However, you just need to do a few tweaks here and there, in order to compile the source.
