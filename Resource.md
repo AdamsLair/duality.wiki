@@ -114,8 +114,7 @@ A ContentRef is able to provide some basic information about its content without
 
 In some cases, you might want to have your own kind of static or global data: Game rules, blueprints, shared states, whatever your specific game needs to store in or read from files. Long story short, here's how it works:
 
-```csharp
-    [Serializable]
+```csharp    
     public class YourCustomResource : Resource
     {
         private float someFloatValue = 1.0f;
@@ -164,4 +163,4 @@ On other topics:
     * Don't refer to external file or directory paths in general.
     * Refer to other Resources only using `ContentRef<T>`. Don't refer to them using a string path.
   * You shouldn't need to reference GameObjects, Components or anything else that is part of a Scene. If you do, think again.
-  * Flag non-persistent / temporary fields with the `[NonSerialized]` attribute.
+  * Flag non-persistent / temporary fields with the `[DontSerialize]` attribute.
