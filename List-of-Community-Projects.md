@@ -6,3 +6,5 @@ Extended Audio Importer | Allows importing `.aiff`, `.mp3`, `.flac` and `.wav` a
 SnowyPeak's Data Plugin | Allows importing plain text and XML files into Duality. | Yes / Yes | [GitHub](https://github.com/SirePi/duality-data) / [Forum](http://forum.adamslair.net/viewtopic.php?f=18&t=292) | 2016-04-16
 SnowyPeak's Frozen Plugin | Collection of various Duality plugins with utility, effects, procedural generation and UI functionality. | Yes / Yes | [GitHub](https://github.com/SirePi/duality-frozen) / [Forum](http://forum.adamslair.net/viewtopic.php?f=18&t=319) | 2016-04-16
 RockyTV's Git Plugin | (WiP) Editor plugin that integrates the Duality editor with Git. | Yes / Yes | [GitHub](https://github.com/RockyTV/duality-git) / [Forum](http://forum.adamslair.net/viewtopic.php?f=18&t=450) | 2016-04-16
+BMFont Importer | (WiP) Editor plugin that allows to import bitmap fonts using the BMFont format. | No / Yes | [GitHub](https://github.com/mika76/duality-bitmapfont-importer) | 2016-05-04
+
