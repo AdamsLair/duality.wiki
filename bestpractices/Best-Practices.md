@@ -8,7 +8,7 @@ Depending on how its configured, Duality might run your game at different frame 
 
 As a shortcut, Duality provides the static `Time.TimeMult` property, which will tell you how fast the game is currently running. At the expected framerate of 60 FPS, `TimeMult` will be exactly `1.0f`. At 30 FPS, it will be `2.0f`, which essentially means "because the game is running at half speed, each update step needs to account for a time slice of twice the duration".
 
-If anything in your simulation moves, ticks, charges, or is otherwise dependent on the passage of time, you will need to somehow include `Time.TimeMult` into the equation. So, if you call `transform.MoveBy` to move `speed` units to the left each frame, instead let it move `speed * Time.TimeMult` units each frame, and so on - you get the idea.
+If anything in your simulation moves, ticks, charges, or is otherwise dependent on the passing of time, you will need to somehow include `Time.TimeMult` into the equation. So, if you call `transform.MoveBy` to move `speed` units to the left each frame, instead let it move `speed * Time.TimeMult` units each frame, and so on - you get the idea.
 
 When properly accounting for variable time steps, your game will be able to run at a constant speed regardless of its current framerate. As a bonus for sticking to this rule, you'll get to control the overall game simulation speed by setting `Time.TimeScale` easily, or pause the game using `Time.Freeze()`
 
