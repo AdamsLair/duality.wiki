@@ -23,5 +23,6 @@
 
   * [[List of Community Projects]]
   * [[How to Contribute]]
+  * [[Development Cycle]]
   * [[Branch Descriptions]]
   * [[Version History|Project Version History]]
