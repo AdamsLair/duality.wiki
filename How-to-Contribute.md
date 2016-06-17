@@ -36,7 +36,7 @@ So, how do you proceed? Well, this is mostly your own choice, because you're wor
 
 ## Step Three: Develop the Framework
 
-Congratulations! You have picked the hardest part of them all, but nonetheless one with the highest potential to have a huge impact on all Duality developers, be it good or bad. What you are doing is introducing new features, fixes and concepts to the framework that powers it all. It is a very cautious work, and you'll probably have to talk to [Adam](https://github.com/AdamsLair) a lot, and maybe curse him for being such a perfectionist idiot who keeps rejecting and editing your Pull Requests. I'm sorry. But here comes the good part: It will be worth it when it actually works out.
+Congratulations! You have picked the hardest part of them all, but nonetheless one with the highest potential to have a huge impact on all Duality developers, be it good or bad. What you are doing is introducing new features, fixes and concepts to the framework that powers it all. It is a very cautious work, and you'll probably have to talk to [Adam](https://github.com/ilexp) a lot, and maybe curse him for being such a perfectionist idiot who keeps rejecting and editing your Pull Requests. I'm sorry. But here comes the good part: It will be worth it when it actually works out.
 
 Now, what do you actually do? Here's how to start:
 
