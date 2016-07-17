@@ -35,7 +35,7 @@ Okay, so you're all set and ready to go. Let's do this!
 
 Before we do the more complex layered tilemap setup, you should get an idea of what will be happening behind the scenes. 
 
-In the previous step, you imported the tileset that we will use as a Pixmap resource. As you know, a Pixmap is a way of storing and managing pixel data, and it can serve as the backing data for Texture and Material resources, which will then show up in the world when - for example - a SpriteRenderer uses them. If you dragdrop the Pixmap into your Scene View or Scene Editor, this is exactly what happens: The editor will create a Texture and Material resource, as well as a SpriteRenderer, and you will see it floating in space.
+In the previous step, you imported the source image that we will use as a Pixmap resource. As you know, a Pixmap is a way of storing and managing pixel data, and it can serve as the backing data for Texture and Material resources, which will then show up in the world when - for example - a SpriteRenderer uses them. If you dragdrop the Pixmap into your Scene View or Scene Editor, this is exactly what happens: The editor will create a Texture and Material resource, as well as a SpriteRenderer, and you will see it floating in space.
 
 [[[/img/Tilemaps/TilesetSpriteThumb.png]]](/AdamsLair/duality/wiki/img/Tilemaps/TilesetSprite.png)
 
