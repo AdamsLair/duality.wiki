@@ -12,7 +12,7 @@ This is certainly the easiest way and recommended for basically everyone. Open u
 
 [[/img/Tilemaps/ManagePackages.png]]
 
-You might have noticed that there is also a `Tilemaps Sample` package. Feel free to install it and take a look to get a preview on one of the potential tilemap setups! If you are a new user, please make sure to uninstall the sample again before proceeding with this tutorial so we have a clean slate to start with.
+You might have noticed that **there is also a `Tilemaps Sample` package**. Feel free to install it and take a look to get a preview on one of the potential tilemap setups! If you are a new user, please make sure to uninstall the sample again before proceeding with this tutorial so we have a clean slate to start with.
 
 ## Via source code
 
