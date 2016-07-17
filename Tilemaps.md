@@ -23,7 +23,7 @@ DualityPlugins/Tilemaps/bin/TheBuildConfigYouSelected/
 DualityEditorPlugins/Tilemaps/bin/TheBuildConfigYouSelected/
 ```
 
-# Quickstart
+# Tilemap Setup
 
 For our tutorial, we first need a tileset to start with. Our goal will be to set up a layered tilemap with [Oblique Projection](https://en.wikipedia.org/wiki/Axonometric_projection), i.e. the one you know from retro RPGs and the typical "Rpg Maker" game. Here's a [CC0 tileset from OpenGameArt](http://opengameart.org/content/mage-city-arcanos) (© Hyptosis, 2012) that we will use as an example for this tutorial. Just download the PNG file and import it as a Pixmap:
 
@@ -47,14 +47,38 @@ For now, just dragdrop the Tileset resource into the Scene View or Scene Editor,
 
 [[[/img/Tilemaps/CreateSingleLayerTilemapThumb.png]]](/AdamsLair/duality/wiki/img/Tilemaps/CreateSingleLayerTilemap.png)
 
-The editor created a simple tilemap object for you, complete with Transform, Tilemap and TilemapRenderer components. While the Tilemap component itself is merely a data container for your map, the Transform component anchors it inside the game world and the TilemapRenderer will use that as a base position for rendering whatever the Tilemap component stores.
+The editor created a simple tilemap object for you, complete with Transform, Tilemap and TilemapRenderer components. While the Tilemap component itself is merely a data container for your map, the Transform component anchors it inside the game world and the TilemapRenderer will use that as a base position for rendering whatever the Tilemap component stores. What you see is a rendering of a default size tilemap that was filled with the first non-empty tile the editor was able to discern.
+
+You could now start to edit this, but bear with me for a moment: We're not quite there yet. Before continuing, delete the TilemapRenderer object again, so we won't confuse it with what follows.
 
 ## Creating a layered Tilemap setup
 
+A single tilemap is a nice start, but usually won't be sufficient. The grass surface you're seeing is a nice background, but what if you wanted to put a lamp post on top of that? A single tile can only be filled with one chunk from the tileset, so it could be grass, stone, a wall, or something else - but not a barrel _on top of_ grass, since that would imply two chunks of the tileset being used at once. To counter this, we will set up multiple tilemap layers on top of each other, so the lowermost could be grass and the one on top of that could be a barrel.
+
+The Scene Editor and Scene View only operate on a very general premise, which is that you're working with GameObjects and Components. When you drag a Tileset resource in there, they will try their best to create such an object from it, while doing minimal work in the process. For the more advanced stuff, switch your Camera View state from `Scene Editor` to `Tilemap Editor`. Unlike the Scene Editor, it knows that you're in for some serious tilemap editing and will provide you with the tools you need.
+
+[[[/img/Tilemaps/TilemapEditorThumb.png]]](/AdamsLair/duality/wiki/img/Tilemaps/TilemapEditor.png)
+
+After the switch, two things will have appeared: A new toolbar at the top of the Camera View (which contains all the editing tools for tilemaps) and the Tile Palette module (which you can dock somewhere that fits your screen size and layout). We'll get to them in a second, but let's create some layered tilemaps first. Drag the Tileset resource (or Pixmap resource, actually) from your Project View into the Tilemap Editor. The following dialog should appear:
+
+[[/img/Tilemaps/CreateMultiLayerTilemap.png]]
+
+Hovering over each parameter will display an explanation in the Advisor module. For now, leave all the values as the are and click `Ok`. The editor will now create a layered tilemap setup that should look like this:
+
+[[/img/Tilemaps/MultiLayerTilemapStructure.png]]
+
+The root object `Map` acts as a passive parent object, which you can use (in the Scene Editor) to move around the map as a whole. Among its child objects, there is one tilemap / renderer combo per layer you specified (`BaseLayer`, `UpperLayer` and `TopLayer`), as well as one shared `WorldGeometry` object that contains a RigidBody and TilemapCollider component. Those last two are responsible for physical interaction with other objects: While the RigidBody just behaves like any other (static) RigidBody, the TilemapCollider uses the information from all the tilemap layers to automatically supply the RigidBody with the shapes you'd otherwise have to create manually. It also keeps track of which shapes were auto-generated, so you can actually add your own shapes to the RigidBody and they will be kept around as usual.
+
 # Editing Tilemaps
+
+ToDo
 
 # Intermission: A basic custom ActorRenderer
 
+ToDo
+
 # Editing Tilesets
+
+ToDo
 
 [[/img/Misc/Dummy256.png]]
