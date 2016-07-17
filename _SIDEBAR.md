@@ -10,6 +10,7 @@
   * [[Working with GameObjects|GameObject]]
   * [[Working with Animations|Working With Animations]]
   * [[Creating Bullet like Objects|Creating Bullet like Objects]]
+  * [[Using Tilemaps|Tilemaps]]
 
 **Developer Guide**
   * [[Best Practices]]
