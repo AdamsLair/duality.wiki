@@ -89,9 +89,26 @@ If you want to copy an existing region from the map to a different spot, hold th
 
 Speaking of other tools, there is also `Draw Rect`, `Draw Oval` and `Flood Fill`, but they work in a pretty obvious way and likely require no further explanation. For an optimal workflow, keep in mind that any of those tools has a keyboard shortcut that you can use while editing tilemaps.
 
-# Intermission: A basic custom ActorRenderer
+# Intermission: Deep Tilemaps and a very basic ActorRenderer
 
-ToDo
+Now that you've set up layered tilemaps and are ready to edit them, there is one thing that you should know about what's going on behind the scenes, or more specifically: How depth is handled when rendering tilemaps.
+
+When you set up the multi-layered tilemaps earlier using the dialog, one of the options let you choose between creating flat or deep tilemaps. The first ones, flat tilemaps, are really straight-forward: A sprite (or any renderer, really) can either be in front of or behind the tilemap and that's it. These tilemaps are ideal for games with a side or top-down perspective where each tilemap represents a flat area and it's really the easiest situation to deal with. It gets more complicated when you do an Oblique / Retro RPG like perspective, where the player character can walk either in front of or behind the same tree - and that's what deep tilemaps are there for.
+
+Unlike flat tilemaps, where every tile shares the same depth value as all the other tiles, a deep tilemap will assign a custom depth value to each tile edge. Tiles at the top now have higher depth values than tiles at the bottom and there also is a difference between flat tiles (where the depth gradually increases from bottom to top) and vertical tiles (where the entire tile uses its bottoms depth value). On top of that, each tile can now have a distinct height value to indicate whether a tile is at the ground or at a higher level.
+
+By default, all tiles in a deep tilemap are considered flat (i.e. non-vertical) and without height offset. When you drop in a regular SpriteRenderer, it will look like this:
+
+[[/img/Tilemaps/DeepTilemapSpriteRenderer.png]]
+
+Since the tilemap now essentially starts "in the distance" at the top and gradually "comes nearer" towards the bottom, it is neither in front of nor behind the SpriteRenderer, which, as you move it around in XY, _appears_ to change its X position and "height above ground" while being fixed at the same distance. Also note how you can adjust its `ZOffset` value to change the spot at which it intersects the tilemap - it now represents the spot where the sprite is "standing on" the tilemap.
+
+If you want a character to walk around on a deep tilemap, there are two ways to deal with this:
+
+1. **Create a custom updater** Component that will adjust the sprites depth offset value according to its Y value.
+2. **Implement a custom renderer** Component that does the same thing internally, so you don't have to bother anymore and can treat it as a blackbox.
+
+Option #2 is the one that I'd advise for projects using deep tilemaps if you're planning for them to be bigger than a game jam entry or similar. To get a good idea on how to implement one, take a look at the [ActorRenderer](/AdamsLair/duality/blob/master/DualityPlugins/Tilemaps/Sample/RpgLike/ActorRenderer.cs) from the Tilemaps Sample package. You can also use it directly, though you might need or want to adjust the code to fit your project.
 
 # Editing Tilesets
 
