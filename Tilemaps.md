@@ -75,7 +75,7 @@ Time for some tilemap editing. In the Tile Palette, click-drag to select a recta
 
 [[/img/Tilemaps/TilePaletteSelect.png]]
 
-And then just use your mouse to paint some tiles in the Tilemap Editor. The default tool is the Tile Brush, which will serve just fine for this. If you haven't selected a Tilemap, you might need to click twice - the first click will select the hovered tilemap and the second one will actually start editing.
+And then just use your mouse to paint some tiles in the Tilemap Editor. The default tool is the Tile Brush, which will serve just fine for this. If you haven't selected a Tilemap, you might need to click twice - the first click will select the hovered tilemap and the second one will actually start editing. If you want to switch the tilemap you're editing later, you can either select it in the Scene View, or use the `Up` and `Down` arrow keys directly in the Tilemap Editor.
 
 [[/img/Tilemaps/TilemapEditingBrush.png]]
 
