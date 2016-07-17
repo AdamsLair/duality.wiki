@@ -63,7 +63,7 @@ After the switch, two things will have appeared: A new toolbar at the top of the
 
 [[/img/Tilemaps/CreateMultiLayerTilemap.png]]
 
-Hovering over each parameter will display an explanation in the Advisor module. For now, leave all the values as the are and click `Ok`. The editor will now create a layered tilemap setup that should look like this:
+Hovering over each parameter will display an explanation in the Advisor module. For now, leave all the values as they are and click `Ok`. The editor will now create a layered tilemap setup that should look like this:
 
 [[/img/Tilemaps/MultiLayerTilemapStructure.png]]
 
@@ -87,7 +87,7 @@ If you want to copy an existing region from the map to a different spot, hold th
 
 [[/img/Tilemaps/TilemapEditingBrush3.png]]
 
-Speaking of other tools, there is also `Draw Rect`, `Draw Oval` and `Flood Fill`, but they work in a pretty obvious way and likely require no further explanation. For an optimal workflow, keep in mind that any of those tools has a keyboard shortcut that you can use while editing tilemaps.
+Speaking of other tools, there is also `Draw Rect`, `Draw Oval` and `Flood Fill`, but they work in a pretty obvious way and likely require no further explanation. For an optimal workflow, keep in mind that all of those tools have a keyboard shortcut which you can use while editing tilemaps.
 
 # Intermission: Deep Tilemaps and a very basic ActorRenderer
 
@@ -95,7 +95,7 @@ Now that you've set up layered tilemaps and are ready to edit them, there is one
 
 When you set up the multi-layered tilemaps earlier using the dialog, one of the options let you choose between creating flat or deep tilemaps. The first ones, **flat tilemaps**, are really straight-forward: A sprite (or any renderer, really) can either be in front of or behind the tilemap and that's it. These tilemaps are ideal for games with a side or top-down perspective where each tilemap represents a flat area and it's really the easiest situation to deal with. It gets more complicated when you do an Oblique / Retro RPG like perspective, where the player character can walk either in front of or behind the same tree - and that's what deep tilemaps are there for.
 
-Unlike flat tilemaps, where every tile shares the same depth value as all the other tiles, a **deep tilemap** will assign a custom depth value to each tile edge. Tiles at the top now have higher depth values than tiles at the bottom and there also is a difference between flat tiles (where the depth gradually increases from bottom to top) and vertical tiles (where the entire tile uses its bottoms depth value). On top of that, each tile can now have a distinct height value to indicate whether a tile is at the ground or at a higher level.
+Unlike flat tilemaps, where every tile shares the same depth value as all the other tiles, a **deep tilemap** will assign a custom depth value to each tile vertex. Tiles at the top now have higher depth values than tiles at the bottom and there also is a difference between flat tiles (where the depth gradually increases from bottom to top) and vertical tiles (where the entire tile uses its lower depth value). On top of that, each tile can now have a distinct height value to indicate whether a tile is at the ground or at a higher level.
 
 By default, all tiles in a deep tilemap are considered flat (i.e. non-vertical) and without height offset. When you drop in a regular SpriteRenderer, it will look like this:
 
@@ -112,7 +112,7 @@ Option #2 is the one that I'd advise for projects using deep tilemaps if you're 
 
 # Editing Tilesets
 
-When it comes to actually using tilemaps rather than just displaying it, there is no way around specifying some additional info in the Tileset Editor. Double-click the Tileset resource you've created in order to open it. In the new editor module, you will find three things you can adjust divided into three tabs:
+When it comes to actually using tilemaps rather than just displaying them, there is no way around specifying some additional info in the Tileset Editor. Double-click the Tileset resource you've created in order to open it. In the new editor module, you will find three things you can adjust, divided into three tabs:
 
 * **Visual Layers** are where you specify how the source image from your Pixmap resource is interpreted and what transformation steps will be performed when initializing the tileset from it. When you're using a tileset with a different size than 32x32 for example, you will need to adjust the source tile size here, as well as the TileSize property of the Tileset resource itself. A single tileset can have multiple visual layers and each of them will be available to the renderer in a distinct texture channel. For a plain standard tileset, you don't usually need to bother with this.
 
