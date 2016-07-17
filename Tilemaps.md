@@ -93,9 +93,9 @@ Speaking of other tools, there is also `Draw Rect`, `Draw Oval` and `Flood Fill`
 
 Now that you've set up layered tilemaps and are ready to edit them, there is one thing that you should know about what's going on behind the scenes, or more specifically: How depth is handled when rendering tilemaps.
 
-When you set up the multi-layered tilemaps earlier using the dialog, one of the options let you choose between creating flat or deep tilemaps. The first ones, flat tilemaps, are really straight-forward: A sprite (or any renderer, really) can either be in front of or behind the tilemap and that's it. These tilemaps are ideal for games with a side or top-down perspective where each tilemap represents a flat area and it's really the easiest situation to deal with. It gets more complicated when you do an Oblique / Retro RPG like perspective, where the player character can walk either in front of or behind the same tree - and that's what deep tilemaps are there for.
+When you set up the multi-layered tilemaps earlier using the dialog, one of the options let you choose between creating flat or deep tilemaps. The first ones, **flat tilemaps**, are really straight-forward: A sprite (or any renderer, really) can either be in front of or behind the tilemap and that's it. These tilemaps are ideal for games with a side or top-down perspective where each tilemap represents a flat area and it's really the easiest situation to deal with. It gets more complicated when you do an Oblique / Retro RPG like perspective, where the player character can walk either in front of or behind the same tree - and that's what deep tilemaps are there for.
 
-Unlike flat tilemaps, where every tile shares the same depth value as all the other tiles, a deep tilemap will assign a custom depth value to each tile edge. Tiles at the top now have higher depth values than tiles at the bottom and there also is a difference between flat tiles (where the depth gradually increases from bottom to top) and vertical tiles (where the entire tile uses its bottoms depth value). On top of that, each tile can now have a distinct height value to indicate whether a tile is at the ground or at a higher level.
+Unlike flat tilemaps, where every tile shares the same depth value as all the other tiles, a **deep tilemap** will assign a custom depth value to each tile edge. Tiles at the top now have higher depth values than tiles at the bottom and there also is a difference between flat tiles (where the depth gradually increases from bottom to top) and vertical tiles (where the entire tile uses its bottoms depth value). On top of that, each tile can now have a distinct height value to indicate whether a tile is at the ground or at a higher level.
 
 By default, all tiles in a deep tilemap are considered flat (i.e. non-vertical) and without height offset. When you drop in a regular SpriteRenderer, it will look like this:
 
@@ -112,7 +112,21 @@ Option #2 is the one that I'd advise for projects using deep tilemaps if you're 
 
 # Editing Tilesets
 
-ToDo
+When it comes to actually using tilemaps rather than just displaying it, there is no way around specifying some additional info in the Tileset Editor. Double-click the Tileset resource you've created in order to open it. In the new editor module, you will find three things you can adjust divided into three tabs:
+
+* **Visual Layers** are where you specify how the source image from your Pixmap resource is interpreted and what transformation steps will be performed when initializing the tileset from it. When you're using a tileset with a different size than 32x32 for example, you will need to adjust the source tile size here, as well as the TileSize property of the Tileset resource itself. A single tileset can have multiple visual layers and each of them will be available to the renderer in a distinct texture channel. For a plain standard tileset, you don't usually need to bother with this.
+
+[[/img/Tilemaps/TilesetEditorVisualLayers.png]]
+
+* **Collision Info** is where you specify which tiles are blocking movement and which are passable. There are multiple collision layers that can provide different values, which can be useful when you want to specify different collision behavior for walking, swimming and flying things. As long as you don't need this, you can just ignore the additional layers though - the default TilemapCollider configuration will only evaluate the first collision layer.
+
+[[/img/Tilemaps/TilesetEditorCollisionInfo.png]]
+
+* **Depth Info** allows you to specify a height offset for each tile, as well as whether a tile should be considered vertical (wall) or flat (ground). If you're not using a deep tilemap, you can safely ignore this tab altogether.
+
+[[/img/Tilemaps/TilesetEditorDepthInfo.png]]
+
+Note that editing a Tileset will require it to recompile in order to apply all the changes. Don't forget to hit the `Apply` button after editing!
 
 # Advanced: Custom Tools, Actions, Tilemap Renderers
 
