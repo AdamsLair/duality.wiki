@@ -71,7 +71,7 @@ The root object `Map` acts as a passive parent object, which you can use (in the
 
 # Editing Tilemaps
 
-Time for some editing action. In the Tile Palette, click-drag to select a rectangular region of tiles for painting, or just a single tile like so:
+Time for some tilemap editing. In the Tile Palette, click-drag to select a rectangular region of tiles for painting, or just a single tile like so:
 
 [[/img/Tilemaps/TilePaletteSelect.png]]
 
