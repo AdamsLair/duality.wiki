@@ -87,7 +87,7 @@ If you want to copy an existing region from the map to a different spot, hold th
 
 [[/img/Tilemaps/TilemapEditingBrush3.png]]
 
-Speaking of other tools, there is also `Draw Rect`, `Draw Oval` and `Flood Fill`, but they work in a pretty obvious way and likely require no further explanation. For an optimal workflow, keep in mind that all of those tools have a keyboard shortcut which you can use while editing tilemaps.
+Speaking of other tools, you will also find `Draw Rect`, `Draw Oval` and `Flood Fill` in the toolbar, but they likely require no further explanation. For an optimal workflow, keep in mind that all of those tools have a keyboard shortcut which you can use while editing tilemaps.
 
 # Intermission: Deep Tilemaps and a very basic ActorRenderer
 
