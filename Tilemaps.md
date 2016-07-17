@@ -16,7 +16,9 @@ You might have noticed that **there is also a `Tilemaps Sample` package**. Feel 
 
 ## Via source code
 
-Of course, you can also clone the Duality repository and build everything yourself. This tutorial does not cover how to do a full Duality build, but it's really just opening up `Duality.sln` and hitting `Rebuild Solution` in Visual Studio. Afterwards, just copy the resulting `.dll` and `.xml` files into your game projects `Plugins` folder before firing up the editor. You should find the files in question here:
+Of course, you can also clone the Duality repository and build everything yourself. This tutorial does not cover how to do a full Duality build, but it's really just opening up `Duality.sln` and hitting `Rebuild Solution` in Visual Studio. If you do not have an existing project somewhere and just want to do a quick test session, you can now select the `DualityEditor` project as a startup project in Visual Studio, and then select "Start without Debugging" from the menu  - or hit `Ctrl+F5`. 
+
+If you do have a separate project you want to test the plugin with, instead just copy the resulting `.dll` and `.xml` files into your game projects `Plugins` folder before firing up the editor. You should find the files in question here:
 
 ```
 DualityPlugins/Tilemaps/bin/TheBuildConfigYouSelected/
