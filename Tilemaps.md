@@ -71,7 +71,21 @@ The root object `Map` acts as a passive parent object, which you can use (in the
 
 # Editing Tilemaps
 
-ToDo
+Time for some editing action. In the Tile Palette, click-drag to select a rectangular region of tiles for painting, or just a single tile like so:
+
+[[/img/Tilemaps/TilePaletteSelect.png]]
+
+And then just use your mouse to paint some tiles in the Tilemap Editor. The default tool is the Tile Brush, which will serve just fine for this. If you haven't selected a Tilemap, you might need to click twice - the first click will select the hovered tilemap and the second one will actually start editing.
+
+[[/img/Tilemaps/TilemapEditingBrush.png]]
+
+If you select more than a 1x1 region in the Tile Palette, the brush will mimic the pattern that is selected. This also works for all the other tools.
+
+[[/img/Tilemaps/TilemapEditingBrush2.png]]
+
+If you want to copy an existing region from the map to a different spot, hold the `Alt` key and (click-drag) select a rectangular region to copy from. As with the patterns, this works for all the other tools as well.
+
+[[/img/Tilemaps/TilemapEditingBrush3.png]]
 
 # Intermission: A basic custom ActorRenderer
 
