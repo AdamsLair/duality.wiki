@@ -33,6 +33,22 @@ Okay, so you're all set and ready to go. Let's do this!
 
 ## Creating a single Tilemap
 
+Before we do the more complex layered tilemap setup, you should get an idea of what will be happening behind the scenes. 
+
+In the previous step, you imported the tileset that we will use as a Pixmap resource. As you know, a Pixmap is a way of storing and managing pixel data, and it can serve as the backing data for Texture and Material resources, which will then show up in the world when - for example - a SpriteRenderer uses them. If you dragdrop the Pixmap into your Scene View or Scene Editor, this is exactly what happens: The editor will create a Texture and Material resource, as well as a SpriteRenderer, and you will see it floating in space.
+
+[[[/img/Tilemaps/TilesetSpriteThumb.png]]](/AdamsLair/duality/wiki/img/Tilemaps/TilesetSprite.png)
+
+That's not what we want though, is it? So let's delete the automatically created SpriteRenderer object, Texture and Material resources again. They will not be required for this. Instead, right-click the Pixmap resource and select `Create Tileset` from the context menu. You can double-click the newly created Tileset resource to open up the Tileset Editor, but we'll get to that later. 
+
+[[/img/Tilemaps/CreateTilesetMenu.png]]
+
+For now, just dragdrop the Tileset resource into the Scene View or Scene Editor, just like you did before with the Pixmap resource. What you will see if you zoom out a little should be something like this:
+
+[[[/img/Tilemaps/CreateSingleLayerTilemapThumb.png]]](/AdamsLair/duality/wiki/img/Tilemaps/CreateSingleLayerTilemap.png)
+
+The editor created a simple tilemap object for you, complete with Transform, Tilemap and TilemapRenderer components. While the Tilemap component itself is merely a data container for your map, the Transform component anchors it inside the game world and the TilemapRenderer will use that as a base position for rendering whatever the Tilemap component stores.
+
 ## Creating a layered Tilemap setup
 
 # Editing Tilemaps
