@@ -105,7 +105,7 @@ By default, all tiles in a deep tilemap are considered flat (i.e. non-vertical) 
 
 Since the tilemap now essentially starts "in the distance" at the top and gradually "comes nearer" towards the bottom, it is neither in front of nor behind the SpriteRenderer, which, as you move it around in XY, _appears_ to change its X position and "height above ground" while being fixed at the same distance. Also note how you can adjust its `ZOffset` value to change the spot at which it intersects the tilemap - it now represents the spot where the sprite is "standing on" the tilemap.
 
-If you want a character to walk around on a deep tilemap, there are two ways to deal with this:
+If you want a character to walk around on a deep tilemap, this way of depth interaction is exactly what we need, as we can now adjust how "far away" the character currently is with regard to a tree or wall or building roof that you painted on the tilemap. There are two ways to make full use of this behavior:
 
 1. **Create a custom updater** Component that will adjust the sprites depth offset value according to its Y value.
 2. **Implement a custom renderer** Component that does the same thing internally, so you don't have to bother anymore and can treat it as a blackbox.
