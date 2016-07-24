@@ -95,9 +95,9 @@ Now that you've set up layered tilemaps and are ready to edit them, there is one
 
 When you set up the multi-layered tilemaps earlier using the dialog, one of the options let you choose between creating flat or deep tilemaps. The first ones, **flat tilemaps**, are really straight-forward: A sprite (or any renderer, really) can either be in front of or behind the tilemap and that's it. These tilemaps are ideal for games with a side or top-down perspective where each tilemap represents a flat area and it's really the easiest situation to deal with. It gets more complicated when you do an Oblique / Retro RPG like perspective, where the player character can walk either in front of or behind the same tree - and that's what deep tilemaps are there for.
 
-Unlike flat tilemaps, where every tile shares the same depth value as all the other tiles, a **deep tilemap** will assign a custom depth value to each tile vertex. Tiles at the top now have higher depth values than tiles at the bottom and there also is a difference between flat tiles (where the depth gradually increases from bottom to top) and vertical tiles (where the entire tile uses its lower depth value). On top of that, each tile can now have a distinct height value to indicate whether a tile is at the ground or at a higher level.
+Unlike flat tilemaps, where every tile shares the same depth value as all the other tiles, a **deep tilemap** will assign a custom depth value to each tile vertex. Tiles at the top now have higher depth values than tiles at the bottom and there also is a difference between floor tiles (where the depth gradually increases from bottom to top) and vertical / wall tiles (where the entire tile uses its lower depth value). On top of that, each tile can now have a distinct height value to indicate whether a tile is at the ground level, below or above it.
 
-By default, all tiles in a deep tilemap are considered flat (i.e. non-vertical) and without height offset. When you drop in a regular SpriteRenderer, it will look like this:
+By default, all tiles in a deep tilemap are considered floor tiles (i.e. non-vertical) and without height offset. When you drop in a regular SpriteRenderer, it will look like this:
 
 [[/img/Tilemaps/DeepTilemapSpriteRenderer.png]]
 
