@@ -6,8 +6,6 @@ Tilemaps are great for a lot of reasons, but as neat as they are, not every game
 
 ## Via Package Manager
 
-_**Note:** This option will only be available after the official release of the Tilemaps plugin. Until this has happened, you will need to take the "Via source code" route._
-
 This is certainly the easiest way and recommended for basically everyone. Open up the Package Manager by clicking the `File / Manage Packages...` menu item, switch the View to `Online Repository` and select the `Tilemaps (Editor)` package, which will install `Tilemaps (Core)` as a dependency as well. Click the `Install` button in the lower right of the dialog, wait for the progress bar to finish and hit `Apply` afterwards. The editor will restart and you will now have tilemaps at your disposal.
 
 [[/img/Tilemaps/ManagePackages.png]]
