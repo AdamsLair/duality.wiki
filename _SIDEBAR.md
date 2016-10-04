@@ -15,9 +15,9 @@
   * [[Common Pitfalls]]
   * [[Package Management]]
   * [[Framework Structure]]
+  * [[Components and Basic ICmpInterfaces]]
 
 **Advanced Topics**
-  * [[Components and Basic ICmpInterfaces]]
 
 **Contributing**
   * [[List of Community Projects]]
