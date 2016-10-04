@@ -1,10 +1,8 @@
 **Introduction**
-
   * [[Home]]
   * [[Requirements]]
 
 **Tutorials**
-
   * [[Getting Started]]
   * [[Working with Resources|Resource]]
   * [[Working with GameObjects|GameObject]]
@@ -22,7 +20,6 @@
   * [[Components and Basic ICmpInterfaces]]
 
 **Contributing**
-
   * [[List of Community Projects]]
   * [[How to Contribute]]
   * [[Development Cycle]]
