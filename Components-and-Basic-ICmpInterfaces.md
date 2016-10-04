@@ -117,4 +117,5 @@ Again, not a very useful example, but see? It's even easier to implement than IC
 
 # The End
 A Component is the basic building block of logic in your Duality-powered game, and it's criminally trivial to add functionality to it.  
-Composition over inheritance is a principle that is supported by Duality's Component system (though by no means are you locked into it), and it can be used to great effect to power GameObjects in your game. For example, make any GameObject able to take damage with a `Damageable` component, or make it a damage dealer with a `Damager` component. The only limit is your imagination (also CPU clock cycles and memory).
+Composition over inheritance is a principle that is supported by Duality's Component system (though by no means are you locked into it), and it can be used to great effect to power GameObjects in your game. For example, make any GameObject able to take damage with a `Damageable` component, or make it a damage dealer with a `Damager` component.  
+The only limit is your imagination (also CPU clock cycles and memory).
