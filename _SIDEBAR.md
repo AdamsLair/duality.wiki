@@ -19,7 +19,7 @@
   * [[Framework Structure]]
 
 **Advanced Topics**
-  * [[Components and ICmpInterfaces]]
+  * [[Components and Basic ICmpInterfaces]]
 
 **Contributing**
 
