@@ -1,5 +1,5 @@
 # The Beginning
-A `Component` is how one would primarily drive logic in a Duality-based game. But what is a Component, really? Just some magical black box you derive from in order to be able to attach your custom code to a GameObject? Or something more?
+A **`Component`** is how one would primarily drive logic in a Duality-based game. But what is a Component, really? Just some magical black box you derive from in order to be able to attach your custom code to a GameObject? Or something more?
 
 # Magical Black Box
 Okay, so maybe it is a kind of a black box.
