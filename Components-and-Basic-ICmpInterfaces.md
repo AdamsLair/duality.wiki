@@ -23,16 +23,16 @@ There! Now we have a shiny new custom component, ready for action!
 A Component has a few properties and functions that you might find handy when writing a game in Duality:
 
 ##### Properties:
-* `bool` `Component.Active`: Whether the component and its parent GameObject is currently active in the scene.
-* `bool` `Component.Disposed`: Whether the component has been disposed (deleted/removed). Disposed components should be treated as effectively null references.
-* `bool` `Component.ActiveSingle`: Whether the component is currently active in the scene; ignores the parent GameObject's activation status.
-* `GameObject` `Component.GameObj`: The GameObject this Component belongs to; its parent.
+* `bool` `Active`: Whether the component and its parent GameObject is currently active in the scene.
+* `bool` `Disposed`: Whether the component has been disposed (deleted/removed). Disposed components should be treated as effectively null references.
+* `bool` `ActiveSingle`: Whether the component is currently active in the scene; ignores the parent GameObject's activation status.
+* `GameObject` `GameObj`: The GameObject this Component belongs to; its parent.
 
 ##### Functions:
-* `void` `Component.DisposeLater()`: Schedule the Component for disposal (deletion/removal) at the end of the current update cycle.
-* `Component` `Component.Clone()`: Create a deep copy of the Component.
+* `void` `DisposeLater()`: Schedule the Component for disposal (deletion/removal) at the end of the current update cycle. To reiterate: this function will only dispose of the Component itself, not its parent GameObject or any other sibling Components.
+* `Component` `Clone()`: Create a deep copy of the Component. *Note: You probably won't really be using this frequently, though. It doesn't really come up much in a regular workflow.*
 
-Note that these aren't *all* the members of Component, just the ones you're most likely to be working with.
+Note that these aren't *all* the members of Component, just the ones you're most likely to find interesting.
 
 # Ready for Action
 ...and how do we get Components to "act", exactly?
@@ -55,13 +55,13 @@ namespace MyNamespace
 {
 	public class MyCustomComponent : Component, ICmpInitializable
 	{
-        private int _magicNumber = 0;
+        private int magicNumber = 0;
 
         void ICmpInitializable.OnInit(Component.InitContext context)
         {
             if (context == InitContext.Activate)
             {
-                this._magicNumber = 42;
+                this.magicNumber = 42;
             }
         }
 
@@ -69,29 +69,29 @@ namespace MyNamespace
         {
             if (context == ShutdownContext.Deactivate)
             {
-                this._magicNumber = 0;
+                this.magicNumber = 0;
             }
         }
 	}
 }
 ```
 I admit, not the best example. So, what did we just add?  
-Anything implementing ICmpInitializable interface must implement two functions, `ICmpInitializable.OnInit(Component.InitContext)` and `ICmpInitializable.OnShutdown(Component.ShutdownContext)`. The context provided to each function will be different based on where and when it is called by Duality. Let's look at these contexts and what they mean:
+Anything implementing ICmpInitializable interface must implement two functions, `OnInit(InitContext)` and `OnShutdown(ShutdownContext)`. The context provided to each function will be different based on where and when it is called by Duality. Let's look at these contexts and what they mean:
 
 #### InitContexts
-* `InitContext.Activate`: The Component is being activated, which can be the result of activating it, its parent GameObject, or adding it or its parent GameObject to the current Scene, *or* entering a Scene where this Component is registered.
-* `InitContext.AddToGameObject`: The Component has just been added to a GameObject.
-* `InitContext.Loaded`: The Component has been fully loaded.
-* `InitContext.Saved`: The saving process for this Component has finished.
+* `Activate`: The Component is being activated, which can be the result of activating it, its parent GameObject, or adding it or its parent GameObject to the current Scene, *or* entering a Scene where this Component is registered.
+* `AddToGameObject`: The Component has just been added to a GameObject.
+* `Loaded`: The Component has been fully loaded.
+* `Saved`: The saving process for this Component has finished.
 
-Out of these, the one you are most likely to be using most frequently is `InitContext.Activate`, since it is where most initialization logic makes sense to be in.
+Out of these, the one you are most likely to be using most frequently is `Activate`, since it is where most initialization logic makes sense to be in.
 
 #### ShutdownContexts
-* `ShutdownContext.Deactivate`: The flip side of `InitContext.Activate`. The Component is being deactivated, which can be a result of deactivating it, its parent GameObject, or removing it or its parent GameObject from the current Scene, *or* leaving a Scene where this Component is registered.
-* `ShutdownContext.RemovingFromGameObject`: The Component is being removed from its parent GameObject.
-* `ShutdownContext.Saving`: The saving process for this Component is about to start.
+* `Deactivate`: The flip side of `Activate`. The Component is being deactivated, which can be a result of deactivating it, its parent GameObject, or removing it or its parent GameObject from the current Scene, *or* leaving a Scene where this Component is registered.
+* `RemovingFromGameObject`: The Component is being removed from its parent GameObject.
+* `Saving`: The saving process for this Component is about to start.
 
-Again, the context you are most likely to be using most frequently is `ShutdownContext.Deactivate`, since that's where most shutdown logic would probably go.
+Again, the context you are most likely to be using most frequently is `Deactivate`, since that's where most shutdown logic would probably go.
 
 So, with that out of the way, the earlier example hopefully makes sense. We change the value of `_magicNumber` to `42` whenever the Component is initialized, and we change it back to `0` whenever the Component is shut down.
 
@@ -104,11 +104,11 @@ namespace MyNamespace
 {
     public class MyCustomComponent : Component, ICmpUpdatable
     {
-        private int _magicNumber = 0;
+        private int frameCounter = 0;
 
         void ICmpUpdatable.OnUpdate()
         {
-            this._magicNumber++;
+            this.frameCounter++;
         }
     }
 }
