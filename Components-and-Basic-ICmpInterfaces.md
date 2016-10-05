@@ -4,7 +4,7 @@ A **`Component`** is how one would primarily drive logic in a Duality-based game
 # Magical Black Box
 Okay, so maybe it is a kind of a black box.
 
-A Component provides the basic facilities that you'd expect from something of the moniker; it can be attached to a GameObject, it can run code (more on how later), you can get a reference to it from a Scene, and so on. It is not possible to add more than one Component of the same type to a GameObject, in order to avoid ambiguity, and a single Component may not belong to multiple GameObjects.
+A Component provides the basic facilities that you'd expect from something of the moniker; it can be attached to a GameObject, it can run code (more on how later), you can get a reference to it from a Scene, and so on. It is not possible to add more than one Component of the same type to a GameObject, in order to avoid ambiguity, and a single Component may not belong to multiple GameObjects. Components can also require that another Component of a specified type to be present in its parent GameObject (though this is mostly useful in-editor).
 
 To make a custom component, you must derive (inherit) from it:
 ```cs
@@ -50,18 +50,18 @@ There are a few "contexts" in which a Duality component can be initialized or sh
 Let's extend our earlier example:
 ```cs
 using Duality;
+using Duality.Resources;
 
 namespace MyNamespace
 {
-	public class MyCustomComponent : Component, ICmpInitializable
-	{
-        private int magicNumber = 0;
-
+    public class MyCustomComponent : Component, ICmpInitializable
+    {
         void ICmpInitializable.OnInit(Component.InitContext context)
         {
             if (context == InitContext.Activate)
             {
-                this.magicNumber = 42;
+                DualityApp.Sound.PlaySound(Sound.Beep);
+                Log.Game.Write("...and so it begins.");
             }
         }
 
@@ -69,10 +69,11 @@ namespace MyNamespace
         {
             if (context == ShutdownContext.Deactivate)
             {
-                this.magicNumber = 0;
+                DualityApp.Sound.PlaySound(Sound.Beep);
+                Log.Game.Write("...and so it ends.");
             }
         }
-	}
+    }
 }
 ```
 I admit, not the best example. So, what did we just add?  
@@ -93,7 +94,7 @@ Out of these, the one you are most likely to be using most frequently is `Activa
 
 Again, the context you are most likely to be using most frequently is `Deactivate`, since that's where most shutdown logic would probably go.
 
-So, with that out of the way, the earlier example hopefully makes sense. We change the value of `_magicNumber` to `42` whenever the Component is initialized, and we change it back to `0` whenever the Component is shut down.
+So, with that out of the way, the earlier example hopefully makes a little bit more sense. On initialization, we play a sound and  write a message to the log. On shutdown, we do the same.
 
 # ICmpUpdatable
 This is probably the interface you will be seeing the most of when working with Duality. Any Component implementing this interface will be able to run its own per-frame logic. This is also probably the easiest one to implement; no checking for context, no bureaucracy. Just a function and its code:
@@ -114,6 +115,48 @@ namespace MyNamespace
 }
 ```
 Again, not a very useful example, but see? It's even easier to implement than ICmpInitializable!
+
+# RequiredComponent
+We've gotten this far, and we've seen some of the niftiness of Component: but there's more! Just as formerly mentioned, a Component can require that another Component of a specified type be present in its parent GameObject. The Duality editor will then enforce this requirement by adding all required Components when adding this Component.  
+Phew. Talk about semantic satiation.
+
+You can accomplish the above by adding the `RequiredComponent` attribute to your Component class:
+```cs
+using Duality;
+using Duality.Components.Renderers;
+
+namespace MyNamespace
+{
+    [RequiredComponent(typeof(SpriteRenderer))]
+    public class MyCustomComponent : Component, ICmpInitializable
+    {
+        private SpriteRenderer spriteRenderer;
+
+        void ICmpInitializable.OnInit(Component.InitContext context)
+        {
+            if (context == InitContext.Activate)
+            {
+                this.spriteRenderer = this.GameObj.GetComponent<SpriteRenderer>();
+            }
+        }
+
+        void ICmpInitializable.OnShutdown(Component.ShutdownContext context)
+        {
+            if (context == ShutdownContext.Deactivate)
+            {
+                // It's not really required to nullify references.
+                // But this *is* where you clean up, so might as well
+                // do some cleaning up.
+                this.spriteRenderer = null;
+            }
+        }
+    }
+}
+```
+
+This might actually be the only example that actually *makes sense*. We get a reference to the `SpriteRenderer` attached to the parent GameObject on initialization and assign it to `spriteRenderer`.
+
+An important note: `RequiredComponent` is only an *editor-enforced* feature. It exists to make it easier to set up different kinds of GameObjects easier within the editor. It's not a required attribute to be able to use the `GetComponent<T>()` function.
 
 # The End
 A Component is the basic building block of logic in your Duality-powered game, and it's criminally trivial to add functionality to it.  
