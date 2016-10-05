@@ -30,7 +30,7 @@ A Component has a few properties and functions that you might find handy when wr
 
 ##### Functions:
 * `void` `DisposeLater()`: Schedule the Component for disposal (deletion/removal) at the end of the current update cycle. To reiterate: this function will only dispose of the Component itself, not its parent GameObject or any other sibling Components.
-* `Component` `Clone()`: Create a deep copy of the Component. *Note: You probably won't really be using this frequently, though. It doesn't really come up much in a regular workflow.*
+* `Component` `Clone()`: Create a deep copy of the Component. *Note: you probably won't really be using this frequently, though. It doesn't really come up much in a regular workflow.*
 
 Note that these aren't *all* the members of Component, just the ones you're most likely to find interesting.
 
