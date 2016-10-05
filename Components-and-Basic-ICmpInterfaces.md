@@ -156,7 +156,7 @@ namespace MyNamespace
 
 This might actually be the only example that actually *makes sense*. We get a reference to the `SpriteRenderer` attached to the parent GameObject on initialization and assign it to `spriteRenderer`.
 
-An important note: `RequiredComponent` is only an *editor-enforced* feature. It exists to make it easier to set up different kinds of GameObjects within the editor. It's not a required attribute to be able to use the `GetComponent<T>()` function.
+An important note: `RequiredComponent` is only an *editor-enforced* feature. It exists to make it easier to set up different kinds of GameObjects within the editor. It's not required to be able to use the `GetComponent<T>()` function.
 
 # The End
 A Component is the basic building block of logic in your Duality-powered game, and it's criminally trivial to add functionality to it.  
