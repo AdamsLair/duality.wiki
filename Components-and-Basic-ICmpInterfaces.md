@@ -117,7 +117,7 @@ namespace MyNamespace
 Again, not a very useful example, but see? It's even easier to implement than ICmpInitializable!
 
 # RequiredComponent
-We've gotten this far, and we've seen some of the niftiness of Component: but there's more! Just as formerly mentioned, a Component can require that another Component of a specified type be present in its parent GameObject. The Duality editor will then enforce this requirement by adding all required Components when adding this Component.  
+We've gotten this far, and we've seen some of the nifty-ness of Component: but there's more! Just as formerly mentioned, a Component can require that another Component of a specified type be present in its parent GameObject. The Duality editor will then enforce this requirement by adding all required Components when adding this Component.  
 Phew. Talk about semantic satiation.
 
 You can accomplish the above by adding the `RequiredComponent` attribute to your Component class:
@@ -154,7 +154,7 @@ namespace MyNamespace
 }
 ```
 
-This might actually be the only example that actually *makes sense*. We get a reference to the `SpriteRenderer` attached to the parent GameObject on initialization and assign it to `spriteRenderer`.
+This might actually be the only example that actually *makes sense*. We get a reference to the `SpriteRenderer` attached to the parent GameObject on initialization and assign it to `spriteRenderer`. Quite a common occurrence when writing code for Duality games. We nullify the reference on shutdown (just as the code says, it's not actually required).
 
 An important note: `RequiredComponent` is only an *editor-enforced* feature. It exists to make it easier to set up different kinds of GameObjects within the editor. It's not required to be able to use the `GetComponent<T>()` function.
 
