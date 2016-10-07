@@ -4,18 +4,18 @@
 
 **Tutorials**
   * [[Getting Started]]
-  * [[Working with Resources|Resource]]
-  * [[Working with GameObjects|GameObject]]
   * [[Working with Animations|Working With Animations]]
   * [[Creating Bullet like Objects|Creating Bullet like Objects]]
   * [[Using Tilemaps|Tilemaps]]
 
 **Developer Guide**
+  * [[Components |Components and Basic ICmpInterfaces]]
+  * [[GameObjects|GameObject]]
+  * [[Resources|Resource]]
   * [[Best Practices]]
   * [[Common Pitfalls]]
   * [[Package Management]]
   * [[Framework Structure]]
-  * [[Components and Basic ICmpInterfaces]]
 
 **Advanced Topics**
 
