@@ -23,14 +23,14 @@ There! Now we have a shiny new custom component, ready for action!
 A Component has a few properties and functions that you might find handy when writing a game in Duality:
 
 ##### Properties:
-* `bool` `Active`: Whether the component and its parent GameObject is currently active in the scene.
-* `bool` `Disposed`: Whether the component has been disposed (deleted/removed). Disposed components should be treated as effectively null references.
-* `bool` `ActiveSingle`: Whether the component is currently active in the scene; ignores the parent GameObject's activation status.
-* `GameObject` `GameObj`: The GameObject this Component belongs to; its parent.
+* `bool Active`: Whether the component and all of its ancestors / parent objects are currently active in the scene.
+* `bool Disposed`: Whether the component has been "deleted" or removed. It's not something you usually have to be aware of, but when you store a reference to some component, this is how you know whether it's still around. If this is false, you can treat it the same as a `null` reference.
+* `bool ActiveSingle`: Whether the component is currently active in the scene; ignores the parent GameObject's activation status.
+* `GameObject GameObj`: The GameObject this Component belongs to; its parent.
 
 ##### Functions:
-* `void` `DisposeLater()`: Schedule the Component for disposal (deletion/removal) at the end of the current update cycle. To reiterate: this function will only dispose of the Component itself, not its parent GameObject or any other sibling Components.
-* `Component` `Clone()`: Create a deep copy of the Component. *Note: you probably won't really be using this frequently, though. It doesn't really come up much in a regular workflow.*
+* `void DisposeLater()`: Schedule the Component for disposal (deletion/removal) at the end of the current update cycle. To reiterate: this function will only dispose of the Component itself, not its parent GameObject or any other sibling Components.
+* `Component Clone()`: Create a deep copy of the Component. *Note: you probably won't really be using this frequently, though. It doesn't really come up much in a regular workflow.*
 
 Note that these aren't *all* the members of Component, just the ones you're most likely to find interesting.
 
@@ -38,12 +38,12 @@ Note that these aren't *all* the members of Component, just the ones you're most
 ...and how do we get Components to "act", exactly?
 
 Components in Duality do not have any basic initialization, shutdown, or update functions associated with them. Actually, the custom component in the example above won't even be considered as a Component that *can* initialize, shut down, or update!  
-Why is this, you ask? This is because Duality classifies and gives functionality to components based on what ***interfaces*** they implement.
+Why is this, you ask? This is because Duality classifies and gives functionality to components based on which interfaces they implement. Duality will consider a Component to be passive by default. If you want it to do something each frame, or react to certain events, you would implement an interface that represents this.
 
 There are two basic interfaces you should be aware of: `ICmpInitializable` and `ICmpUpdatable`.
 
 # ICmpInitializable
-As the name suggests, ICmpInitializable is the interface to implement if you want your custom component to initialize, **and/or** shut down.
+As the name suggests, ICmpInitializable is the interface to implement if you want your custom component to initialize, and / or shut down.
 
 There are a few "contexts" in which a Duality component can be initialized or shut down in. Your code must check for the context and act accordingly.
 
@@ -76,8 +76,9 @@ namespace MyNamespace
     }
 }
 ```
-I admit, not the best example. So, what did we just add?  
-Anything implementing ICmpInitializable interface must implement two functions, `OnInit(InitContext)` and `OnShutdown(ShutdownContext)`. The context provided to each function will be different based on where and when it is called by Duality. Let's look at these contexts and what they mean:
+So, what did we just change? If you add this component to an object and run the game in the editor sandbox, you will hear a beep sound when pressing the play button, and another one when hitting stop - each of them accompanied by a console log. The activate and deactivate handlers above wrap the active lifetime of its component.
+
+In general, anything implementing ICmpInitializable interface must implement two functions, `OnInit(InitContext)` and `OnShutdown(ShutdownContext)`. The context provided to each function will be different based on where and when it is called by Duality. Let's look at these contexts and what they mean:
 
 #### InitContexts
 * `Activate`: The Component is being activated, which can be the result of activating it, its parent GameObject, or adding it or its parent GameObject to the current Scene, *or* entering a Scene where this Component is registered.
@@ -94,7 +95,7 @@ Out of these, the one you are most likely to be using most frequently is `Activa
 
 Again, the context you are most likely to be using most frequently is `Deactivate`, since that's where most shutdown logic would probably go.
 
-So, with that out of the way, the earlier example hopefully makes a little bit more sense. On initialization, we play a sound and  write a message to the log. On shutdown, we do the same.
+So, with that out of the way, the earlier example hopefully makes a little bit more sense. On initialization, we play a sound and write a message to the log. On shutdown, we do the same.
 
 # ICmpUpdatable
 This is probably the interface you will be seeing the most of when working with Duality. Any Component implementing this interface will be able to run its own per-frame logic. This is also probably the easiest one to implement; no checking for context, no bureaucracy. Just a function and its code:
@@ -114,11 +115,10 @@ namespace MyNamespace
     }
 }
 ```
-Again, not a very useful example, but see? It's even easier to implement than ICmpInitializable!
+Again, not a real-world example, but that's the gist of `ICmpUpdatable`. It's even easier to implement than `ICmpInitializable`!
 
 # RequiredComponent
-We've gotten this far, and we've seen some of the nifty-ness of Component: but there's more! Just as formerly mentioned, a Component can require that another Component of a specified type be present in its parent GameObject. The Duality editor will then enforce this requirement by adding all required Components when adding this Component.  
-Phew. Talk about semantic satiation.
+Just as formerly mentioned, a Component can require that another Component of a specified type has to be present in the same GameObject. The Duality editor will then enforce this requirement by adding all required Components when adding this Component. Think of a sprite that can only render itself if there is also a `Transform` providing a location in space - or an actor that can only animate if there is a `SpriteRenderer` that displays the current frame.
 
 You can accomplish the above by adding the `RequiredComponent` attribute to your Component class:
 ```cs
@@ -154,7 +154,7 @@ namespace MyNamespace
 }
 ```
 
-This might actually be the only example that actually *makes sense*. We get a reference to the `SpriteRenderer` attached to the parent GameObject on initialization and assign it to `spriteRenderer`. Quite a common occurrence when writing code for Duality games. We nullify the reference on shutdown (just as the code says, it's not actually required).
+In this example, we get a reference to the `SpriteRenderer` attached to the parent GameObject on initialization and assign it to `spriteRenderer`. Quite a common occurrence when writing code for Duality games. We nullify the reference on shutdown (just as the code says, it's not actually required).
 
 An important note: `RequiredComponent` is only an *editor-enforced* feature. It exists to make it easier to set up different kinds of GameObjects within the editor. It's not required to be able to use the `GetComponent<T>()` function.
 
