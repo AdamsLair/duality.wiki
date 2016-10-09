@@ -161,4 +161,5 @@ An important note: `RequiredComponent` is only an *editor-enforced* feature. It 
 
 # Conclusion
 A Component is the basic building block of logic in your Duality-powered game, and it's quite easy to add functionality to it. How you structure it is up to you - nothing prevents you from putting all the logic into a single Component and there are situations where this can actually be useful. In other cases, you may want to move some common functionality to its own Component and re-use it in various places.
+
 Even though you are by no means locked into it, "composition over inheritance" is a principle that's at the core of Duality's Component system, and it can be used to great effect to power GameObjects in your game. For example, make any GameObject able to take damage with a `Damageable` component, or make it a damage dealer with a `Damager` component. The only limit is your imagination (and, well, CPU clock cycles and memory).
