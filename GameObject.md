@@ -24,5 +24,3 @@ The idea behind it is that a GameObject is nothing more than a container and man
   * **SoundEmitter**: Emits a sound at a specific position in space. _Requires Transform._
 
 To avoid ambiguity trouble, a GameObject may in general only contain one Component of each type. 
-
-_Quoted from [this blog posting](http://www.fetzenet.de/blog/?p=79)_
