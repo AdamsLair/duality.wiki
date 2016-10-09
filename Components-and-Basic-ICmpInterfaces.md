@@ -98,7 +98,7 @@ Again, the context you are most likely to be using most frequently is `Deactivat
 So, with that out of the way, the earlier example hopefully makes a little bit more sense. On initialization, we play a sound and write a message to the log. On shutdown, we do the same.
 
 # ICmpUpdatable
-This is probably the interface you will be seeing the most of when working with Duality. Any Component implementing this interface will be able to run its own per-frame logic. This is also probably the easiest one to implement; no checking for context, no bureaucracy. Just a function and its code:
+This is probably the interface you will be seeing the most of when working with Duality. Any Component implementing this interface will be able to run its own per-frame logic. It's also the easiest one to implement; no parameters to check, no bureaucracy. Just a function and its code:
 ```cs
 using Duality;
 
@@ -110,12 +110,13 @@ namespace MyNamespace
 
         void ICmpUpdatable.OnUpdate()
         {
+            // Example: We'll count how many frames have passed.
             this.frameCounter++;
         }
     }
 }
 ```
-Again, not a real-world example, but that's the gist of `ICmpUpdatable`. It's even easier to implement than `ICmpInitializable`!
+That's the gist of `ICmpUpdatable`, even though you probably want to do something else than counting frames in a real-world use case. The `OnUpdate` method is where you can put everything that you want to be executed each frame.
 
 # RequiredComponent
 Just as formerly mentioned, a Component can require that another Component of a specified type has to be present in the same GameObject. The Duality editor will then enforce this requirement by adding all required Components when adding this Component. Think of a sprite that can only render itself if there is also a `Transform` providing a location in space - or an actor that can only animate if there is a `SpriteRenderer` that displays the current frame.
@@ -158,8 +159,6 @@ In this example, we get a reference to the `SpriteRenderer` attached to the pare
 
 An important note: `RequiredComponent` is only an *editor-enforced* feature. It exists to make it easier to set up different kinds of GameObjects within the editor. It's not required to be able to use the `GetComponent<T>()` function.
 
-# The End
-A Component is the basic building block of logic in your Duality-powered game, and it's criminally trivial to add functionality to it.  
-Composition over inheritance is a principle that is supported by Duality's Component system (though by no means are you locked into it), and it can be used to great effect to power GameObjects in your game.  
-For example, make any GameObject able to take damage with a `Damageable` component, or make it a damage dealer with a `Damager` component.  
-The only limit is your imagination (also CPU clock cycles and memory).
+# Conclusion
+A Component is the basic building block of logic in your Duality-powered game, and it's quite easy to add functionality to it. How you structure it is up to you - nothing prevents you from putting all the logic into a single Component and there are situations where this can actually be useful. In other cases, you may want to move some common functionality to its own Component and re-use it in various places.
+Even though you are by no means locked into it, "composition over inheritance" is a principle that's at the core of Duality's Component system, and it can be used to great effect to power GameObjects in your game. For example, make any GameObject able to take damage with a `Damageable` component, or make it a damage dealer with a `Damager` component. The only limit is your imagination (and, well, CPU clock cycles and memory).
