@@ -9,15 +9,15 @@
   * [[Using Tilemaps|Tilemaps]]
 
 **Developer Guide**
-  * [[Components |Components and Basic ICmpInterfaces]]
+  * [[Components|Components and Basic ICmpInterfaces]]
   * [[GameObjects|GameObject]]
   * [[Resources|Resource]]
   * [[Best Practices]]
   * [[Common Pitfalls]]
   * [[Package Management]]
-  * [[Framework Structure]]
 
 **Advanced Topics**
+  * [[Framework Structure]]
 
 **Contributing**
   * [[List of Community Projects]]
