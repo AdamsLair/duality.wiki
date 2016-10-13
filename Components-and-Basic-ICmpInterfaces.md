@@ -1,10 +1,10 @@
 # The Beginning
-A **`Component`** is how one would primarily drive logic in a Duality-based game. But what is a Component, really? Just some magical black box you derive from in order to be able to attach your custom code to a GameObject? Or something more?
+A **`Component`** is how one would primarily drive logic in a Duality-based game. But what is a Component?
 
-# Magical Black Box
-Okay, so maybe it is a kind of a black box.
+# Building Blocks
+Components are the basic building blocks of your game: Each of them has a certain purpose and they interact with each other in order to produce complex behavior. One Component might provide a position in space, another might use that to draw a sprite. You can define your own Components to introduce your own code and logic into the engine.
 
-A Component provides the basic facilities that you'd expect from something of the moniker; it can be attached to a GameObject, it can run code (more on how later), you can get a reference to it from a Scene, and so on. It is not possible to add more than one Component of the same type to a GameObject, in order to avoid ambiguity, and a single Component may not belong to multiple GameObjects. Components can also require that another Component of a specified type to be present in its parent GameObject (though this is mostly useful in-editor).
+A Component can be attached to a GameObject, it can run code, you can get query the active Scene for instances of it, and so on. It is not possible to add more than one Component of the same type to a GameObject, in order to avoid ambiguity, and a single Component may not belong to multiple GameObjects. Components can also require another Component of a specified type to be present in its parent GameObject, which will be enforced by the editor.
 
 To make a custom component, you must derive (inherit) from it:
 ```cs
@@ -19,8 +19,8 @@ namespace MyNamespace
 ```
 There! Now we have a shiny new custom component, ready for action!
 
-# Contents of the Box
-A Component has a few properties and functions that you might find handy when writing a game in Duality:
+# The Component Base Class
+Every Component has a few properties and functions that you might find handy when writing a game in Duality:
 
 ##### Properties:
 * `bool Active`: Whether the component and all of its ancestors / parent objects are currently active in the scene.
