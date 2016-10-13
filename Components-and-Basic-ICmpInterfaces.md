@@ -37,8 +37,7 @@ Note that these aren't *all* the members of Component, just the ones you're most
 # Ready for Action
 ...and how do we get Components to "act", exactly?
 
-Components in Duality do not have any basic initialization, shutdown, or update functions associated with them. Actually, the custom component in the example above won't even be considered as a Component that *can* initialize, shut down, or update!  
-Why is this, you ask? This is because Duality classifies and gives functionality to components based on which interfaces they implement. Duality will consider a Component to be passive by default. If you want it to do something each frame, or react to certain events, you would implement an interface that represents this.
+Components in Duality do not have any basic initialization, shutdown, or update functions associated with them. Actually, the custom component in the example above won't even be considered as a Component that *can* initialize, shut down, or update! Duality classifies and gives functionality to components based on which interfaces they implement. By default, it will consider a Component to be passive. If you want it to do something each frame, or react to certain events, you would implement an interface that represents this.
 
 There are two basic interfaces you should be aware of: `ICmpInitializable` and `ICmpUpdatable`.
 
