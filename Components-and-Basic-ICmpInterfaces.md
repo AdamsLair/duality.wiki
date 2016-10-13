@@ -32,12 +32,12 @@ Every Component has a few properties and functions that you might find handy whe
 * `void DisposeLater()`: Schedule the Component for disposal (deletion/removal) at the end of the current update cycle. To reiterate: this function will only dispose of the Component itself, not its parent GameObject or any other sibling Components.
 * `Component Clone()`: Create a deep copy of the Component. *Note: you probably won't really be using this frequently, though. It doesn't really come up much in a regular workflow.*
 
-Note that these aren't *all* the members of Component, just the ones you're most likely to find interesting.
+This is not an exhaustive list, but a quick heads-up of some of the functionality that you might find interesting.
 
 # Ready for Action
 ...and how do we get Components to "act", exactly?
 
-Components in Duality do not have any basic initialization, shutdown, or update functions associated with them. Actually, the custom component in the example above won't even be considered as a Component that *can* initialize, shut down, or update! Duality classifies and gives functionality to components based on which interfaces they implement. By default, it will consider a Component to be passive. If you want it to do something each frame, or react to certain events, you would implement an interface that represents this.
+Components in Duality do not have any basic initialization, shutdown, or update functions associated with them. Instead of overriding base class methods or using hardcoded method names for certain purposes, Duality classifies and gives functionality to components based on which interfaces they implement. By default, it will consider a Component to be passive. If you want it to do something each frame, or react to certain events, you would implement an interface that represents this.
 
 There are two basic interfaces you should be aware of: `ICmpInitializable` and `ICmpUpdatable`.
 
