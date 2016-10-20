@@ -61,7 +61,7 @@ In the initial commit of your project, you will spend a lot of time adding files
 
 - `Source/Packages` is where Duality package management caches local copies of each package before copying them to their proper folder in the main directory. If any package that should be installed isn't represented in this directory, it will be re-installed. Since this is exactly what we want, this folder should not be version-controlled, so new checkouts won't have it.
 - `Source/Code/../bin` and `Source/Code/../obj` are the output and intermediate folders for building your game plugins. There is a post-build step that copies the binaries over to `Plugins` where they need to be, so we don't need either of those folders. Ignore!
-- `Plugins` (the entire content, not the folder) except for the game and editor plugin files that you build yourself from the `Source` folder. Adding them to version control means a few kilobytes of extra data, but it can pay off for the added convenience of not having to build the source code after checkout just to start the game or run the editor.
+- `Plugins` (the entire content, not the folder) except for the game and editor plugin files that you build yourself from the `Source` folder. Adding them to version control means a few megabytes of extra data, but it can pay off for the added convenience of not having to build the source code after checkout just to start the game or run the editor.
 - `Backup` because that's what our version control system already does.
 - The following files from the main folder, as they are auto-installed dependencies, user or temporary data:
 
