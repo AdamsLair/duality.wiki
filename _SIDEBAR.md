@@ -12,6 +12,7 @@
   * [[Components|Components and Basic ICmpInterfaces]]
   * [[GameObjects|GameObject]]
   * [[Resources|Resource]]
+  * [[Version Control|Duality and Version Control]]
   * [[Best Practices]]
   * [[Common Pitfalls]]
   * [[Package Management]]
