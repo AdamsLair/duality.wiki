@@ -51,4 +51,41 @@ If you're an experienced version control user, you know that you sometimes need 
 
 ## Duality as a Self-Installing Application
 
+When you initially downloaded and installed Duality, you may have noticed that there was no dedicated installer software, but a stripped-down version of the Duality editor itself. Running it for the first time, it started to download all the required packages, copied them into place and restarted itself to apply the update.
+
+This is not a one-off operation - if you delete all files except for the ones that came with the download, Duality will re-install itself and all packages in the exact version they were present before. We can use this behavior to keep our version control repository clean of most binaries, while at the same time making sure that a checkout is all that is needed for opening and running your Duality project.
+
 ## The Initial Setup Commit
+
+In the initial commit of your project, you will spend a lot of time adding files to your version control systems ignore list. Let's go through the most important files and folders to ignore, and see _why_ they should be ignored:
+
+- `Source/Packages` is where Duality package management caches local copies of each package before copying them to their proper folder in the main directory. If any package that should be installed isn't represented in this directory, it will be re-installed. Since this is exactly what we want, this folder should not be version-controlled, so new checkouts won't have it.
+- `Source/Code/../bin` and `Source/Code/../obj` are the output and intermediate folders for building your game plugins. There is a post-build step that copies the binaries over to `Plugins` where they need to be, so we don't need either of those folders. Ignore!
+- `Plugins` (the entire content, not the folder) except for the game and editor plugin files that you build yourself from the `Source` folder. Adding them to version control means a few kilobytes of extra data, but it can pay off for the added convenience of not having to build the source code after checkout just to start the game or run the editor.
+- `Backup` because that's what our version control system already does.
+- The following files from the main folder, as they are auto-installed dependencies, user or temporary data:
+
+```
+NVorbis.*
+OpenTK.GLControl.*
+OpenTK.*
+FarseerDuality.*
+Microsoft.Web.XmlTransform.*
+FarseerDuality.*
+PopupControl.*
+WeifenLuo.WinFormsUI.Docking.*
+logfile*.*
+perflog*.*
+Aga.Controls.*
+Duality.*
+AdamsLair.WinForms.*
+DualityLauncher.*
+DualityUpdater.*
+DualityPrimitives.*
+DDoc.chm
+DesignTimeData.dat
+DualityEditor.pdb
+DualityEditor.xml
+```
+
+If you're using **git**, you can find a sample `.gitignore` file [here](/Duality-Sample-GitIgnore.txt).
