@@ -14,6 +14,7 @@
   * [[Resources|Resource]]
   * [[Best Practices]]
   * [[Common Pitfalls]]
+  * [[Using External Libraries|Library Usage]]
   * [[Version Control|Duality and Version Control]]
   * [[Package Management]]
 
