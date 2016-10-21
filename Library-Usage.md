@@ -22,7 +22,9 @@ However, you should be careful not to mix core and editor plugins. While an edit
 
 ## Managed Libraries
 
-You can reference managed libraries that are not Duality plugins as well, same procedure as above. In order to make sure that the Duality runtime is able to locate your referenced library, put it into the Plugins folder, right next to your game plugin.
+You can reference managed libraries that are not Duality plugins as well, same procedure as above. In order to make sure that the Duality runtime is able to locate your referenced library, put it into the Plugins folder, right next to your game plugin. In most cases, that's all you need to know.
+
+### Portability and (non-) Portable Class Libraries
 
 By default, Duality game plugins are [[Portable Class Libraries|Framework Structure]], which means that they limit themselves to a subset of the .Net Framework that is known to be portable across a range of platforms. To keep this contract intact, you can only reference libraries that use a similar or smaller subset of .Net, thus retaining portability.
 
