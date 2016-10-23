@@ -148,11 +148,43 @@ public override void Draw(IDrawDevice device)
 }
 ```
 
-If you want to slap a texture on that circle, render it additively or with a special shader, use `canvas.State.SetMaterial`. You'll also find some other properties that will allow you to specify additional parameters, like depth offset, the applied region of the texture, Font to use for text rendering and so on.
+If you want to slap a texture on that circle, render it additively or with a special shader, use `canvas.State.SetMaterial`. You'll also find some other properties that will allow you to specify additional parameters, like depth offset, the applied region of the texture, Font to use for text rendering and so on. Other parameters allow you to transform the rendered shapes, so you can rotate or scale what is rendered easily.
 
 ## Using the `IDrawDevice` Interface
 
-ToDo
+If you have a great deal of things to render (like particles in a particle effect, or tiles in a tile map) using the high-level `Canvas` helper can get in the way of maximum performance. In other cases, `Canvas` might now provide what you need. Fortunately you can also talk directly to the drawing device and submit so-called "drawing batches".
+
+Each drawing batch consists of a set of vertices that define _which_ geometry to draw, as well as a Material that represents _how_ that geometry will be rendered. The vertices you submit need to be expressed relative to the Camera position and already scaled to apply the parallax effect based on Z distance - which you'll have to take care of manually.
+
+```C#
+public override void Draw(IDrawDevice device)
+{
+	// Determine relative position and scale of the object based on
+	// where the Camera is and whether a parallax effect is applied.
+	Vector3 posTemp = this.gameobj.Transform.Pos;
+	float scaleTemp = this.gameobj.Transform.Scale;
+	device.PreprocessCoords(ref posTemp, ref scaleTemp);
+
+	// Display a centered [50, 50] rectangle
+	Rect rectTemp = new Rect(-25, -25, 50, 50);
+
+	// Create an array containing the four vertices of our single quad
+	VertexC1P3T2[] vertices = new VertexC1P3T2[4];
+
+	// Define the first vertex
+	vertices[0].Pos.X = posTemp.X + rectTemp.TopLeft.X;
+	vertices[0].Pos.Y = posTemp.Y + rectTemp.TopLeft.Y;
+	vertices[0].Pos.Z = posTemp.Z;
+	vertices[0].Color = ColorRgba.Red;
+	
+	// ... define the other three vertices ...
+
+	// Submit a drawing batch
+	device.AddVertices(this.sharedMaterial, VertexMode.Quads, vertices);
+}
+```
+
+The power of this approach is in how pure it is: At its core, you only write data into an array. This allows you to perform a lot of optimizations when it comes to efficiently rendering thousands of tiles or particles - at the cost of convenience. In a lot of cases, the `Canvas` approach above is sufficient and easier to handle though and most of the time you don't need to go that extra mile.
 
 # Example: A Custum HUD Renderer
 
