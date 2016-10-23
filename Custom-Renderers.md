@@ -104,15 +104,51 @@ Last, there is a simple visibility check: Assuming a circle with our bounding ra
 
 ## Option B: Deriving From `Renderer`
 
-ToDo
+When writing a custom renderer that does the usual and simply renders a world space object, we can avoid duplicating some of the code that you saw in the `ICmpRenderer` version above. Instead of implementing the interface directly, derive your Component class from the abstract `Renderer` Component that [does some of the boilerplate things](https://github.com/AdamsLair/duality/blob/master/Duality/Components/Renderer.cs) for you. Our simplified implementation of the circle renderer would look like this:
 
-# Implementing a Renderer
+```C#
+public class SimpleCircleRenderer : Renderer
+{
+	private const float TheBestCircleRadius = 50.0f;
+	
+	public override float BoundRadius
+	{
+		get { return TheBestCircleRadius; }
+	}
 
-ToDo
+	public override void Draw(IDrawDevice device)
+	{
+		// Draw things!
+	}
+}
+```
+
+As a bonus, the base class also allows to assign your custom renderer to any of the visibility groups in the editor. Simple, isn't it?
+
+# Implementing Drawing Code
+
+In a somewhat similar way, we have two approaches for implementing our drawing code: A very high-level one using the `Canvas` helper class, and the bottom-line by talking to `IDrawDevice` directly.
 
 ## Using the `Canvas` Class
 
-ToDo
+The `Canvas` class allows us to draw geometric shapes easily without worrying too much about the details. Our circle renderer could look like this:
+
+```C#
+public override void Draw(IDrawDevice device)
+{
+	// Prepare a Canvas object to make drawing easier
+	Canvas canvas = new Canvas(device);
+	
+	// Where are we in world space?
+	Vector3 pos = this.GameObj.Transform.Pos;
+	
+	// Draw things!
+	canvas.State.ColorTint = ColorRgba.Green;
+	canvas.FillCircle(pos.X, pos.Y, pos.Z, TheBestCircleRadius);
+}
+```
+
+If you want to slap a texture on that circle, render it additively or with a special shader, use `canvas.State.SetMaterial`. You'll also find some other properties that will allow you to specify additional parameters, like depth offset, the applied region of the texture, Font to use for text rendering and so on.
 
 ## Using the `IDrawDevice` Interface
 
