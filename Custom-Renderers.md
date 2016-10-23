@@ -186,6 +186,54 @@ public override void Draw(IDrawDevice device)
 
 The power of this approach is in how pure it is: At its core, you only write data into an array. This allows you to perform a lot of optimizations when it comes to efficiently rendering thousands of tiles or particles - at the cost of convenience. In a lot of cases, the `Canvas` approach above is sufficient and easier to handle though and most of the time you don't need to go that extra mile.
 
+For a more complex and versatile implementation sample of a renderer Component that uses `IDrawDevice` directly, take a look at the [SpriteRenderer](https://github.com/AdamsLair/duality/blob/master/Duality/Components/Renderers/SpriteRenderer.cs) implementation.
+
 # Example: A Custum HUD Renderer
 
-ToDo
+The following example simply renders the mouse cursor and its position as part of a HUD. Note that, unlike the previous renderer samples, it operates in screen space and uses screen coordinates.
+
+```C#
+public class HudRenderer : Component, ICmpRenderer
+{
+	private ContentRef<Font> font = null;
+	[DontSerialize] private CanvasBuffer buffer = null;
+
+	public ContentRef<Font> Font
+	{
+		get { return this.font; }
+		set { this.font = value; }
+	}
+	float ICmpRenderer.BoundRadius
+	{
+		get { return float.MaxValue; }
+	}
+
+	bool ICmpRenderer.IsVisible(IDrawDevice device)
+	{
+		// Only render when in screen overlay mode and the visibility mask is non-empty.
+		return 
+			(device.VisibilityMask & VisibilityFlag.AllGroups) != VisibilityFlag.None &&
+			(device.VisibilityMask & VisibilityFlag.ScreenOverlay) != VisibilityFlag.None;
+	}
+	void ICmpRenderer.Draw(IDrawDevice device)
+	{
+		// Create a buffer to cache and re-use vertex arrays. Not required, but will boost performance.
+		if (this.buffer == null) this.buffer = new CanvasBuffer();
+
+		// Create a Canvas to auto-generate vertices from high-level drawing commands.
+		Canvas canvas = new Canvas(device, this.buffer);
+		canvas.State.SetMaterial(new BatchInfo(DrawTechnique.Alpha, ColorRgba.White));
+		canvas.State.ColorTint = ColorRgba.Green.WithAlpha(0.5f);
+		canvas.State.TextFont = this.font;
+
+		// Display a mouse cursor as a simple filled circle
+		canvas.FillCircle(DualityApp.Mouse.X, DualityApp.Mouse.Y, 5.0f);
+		
+		// Draw some text next to the cursor
+		string cursorText = string.Format("{0}, {1}", (int)DualityApp.Mouse.X, (int)DualityApp.Mouse.Y);
+		canvas.DrawText(cursorText, DualityApp.Mouse.X, DualityApp.Mouse.Y);
+	}
+}
+```
+
+For a real-world example, take a look at the [HUD renderer](https://github.com/AdamsLair/duality/blob/master/SampleProjects/DualStickSpaceShooter/Gameplay/HeadUpDisplay.cs) from the space shooter, which you can find among the sample packages.
