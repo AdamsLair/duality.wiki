@@ -1,7 +1,10 @@
-Welcome to the Duality project Wiki! 
+Welcome to the Duality project Wiki! If you're looking for a **user manual**, check the side bar to your right. 
 
-- If you don't know what Duality is, get an **overview** on the [project page](http://duality.adamslair.net/).
-- If you're still **new to Duality**, have a look at the [[Getting Started]] page.
-- If you're just looking for a **user manual**, check the side bar for available topics.
-- If you want to contribute, please refer to the [[How to Contribute]] page.
-- Something else? [Ask the community!](http://forum.adamslair.net/)
+## Quick navigation
+
+| Overview | Getting started | Community | Contributing |
+|----------|-----------------|-----------|--------------|
+| [[img/Misc/lightbulb.png]] | [[img/Misc/school.png]] | [[img/Misc/chat.png]] | [[img/Misc/work.png]] |
+| [Project Info Page](http://duality.adamslair.net/) | [[Getting Started]] | [Forum](http://forum.adamslair.net/) & [Chat](http://chat.adamslair.net/) | [[How to Contribute]] |
+| Just want a quick overview with hard facts, pictures and download links? This page is what you need. | Just discovered Duality and want to give it a try? Take a look at this guide. | Need help, want to get some feedback on your game, or just say hello? Join us! | You already know Duality well and want to start contributing to the project? Read how to do it. |
+
