@@ -81,7 +81,7 @@ bool anyGroupFlag =
 if (!anyGroupFlag) return false;
 ```
 
-There are up to 31 visibility groups and for our sample above, our renderer will belong to all of them. Thus, it will be fine with any of the group flags being set, but return `false` if the drawing device can't see any of them.
+There are up to 31 visibility groups and for our sample above, our renderer doesn't really care and thus will assume to belong to all of them. Thus, it will be fine with any of the group flags being set, but return `false` if the drawing device can't see any of them.
 
 ```C#
 bool screenOverlayFlag = 
