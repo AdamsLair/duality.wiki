@@ -14,6 +14,7 @@
   * [[Resources|Resource]]
   * [[Best Practices]]
   * [[Common Pitfalls]]
+  * [[Custom Renderers]]
   * [[Using External Libraries|Library Usage]]
   * [[Version Control|Duality and Version Control]]
   * [[Package Management]]
