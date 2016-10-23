@@ -95,7 +95,7 @@ if (screenOverlayFlag) return false;
 
 One of those flags is not a group flag and has a special role though. In Duality, a Camera can render an object either in world space, or in screen space. A world space rendering will not follow the Camera and remain in the same spot on- or off screen while the Camera moves around. On the other hand, a screen space rendering is like drawing directly on the Camera lens - it doesn't matter where the Camera is or what it is looking at, that drawing will always be in the same spot on the recording.
 
-By default, a Camera has two rendering passes: One that draws all world space objects and one that draws all screen space objects on top of them. Depending on what you want, `IsVisible` needs to return true for one of them and false for the other. The `VisiblityFlag.ScreenOverlay` is dedicated to identifying a rendering pass that renders in screen space: You renderer can simply check if the flag is either set or not set and decide in which of the two cases to be visible.
+By default, a Camera has two rendering passes: One that draws all world space objects and one that draws all screen space objects on top of them. Since Duality doesn't know which object belongs to which, it will ask all renderers whether they are visible in each pass. Depending on what you want, `IsVisible` needs to return `true` for one of them and `false` for the other. The `VisiblityFlag.ScreenOverlay` is dedicated to identifying a rendering pass that renders in screen space: Your renderer can simply check if the flag is either set or not set and decide in which of the two cases to be visible.
 
 ```C#
 Vector3 myWorldPos = this.gameobj.Transform.Pos;
