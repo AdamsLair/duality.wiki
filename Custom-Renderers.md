@@ -21,7 +21,9 @@ Choosing the bottom line approach, implementing the `ICmpRenderer` interface mea
 // object is, so it knows when the Camera is far enough to just skip rendering 
 // this object entirely.
 // Based on Transform.Pos, what is the radius of the smallest circle that
-// includes the entire visual representation of the object?
+// includes the entire visual representation of the object? If any part of that
+// circle is on screen, the object will be rendered. Otherwise, Duality may skip
+// rendering it.
 float BoundRadius { get; }
 
 // A method that checks whether this renderer is visible to the specified
