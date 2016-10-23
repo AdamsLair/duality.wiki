@@ -1,6 +1,6 @@
 Welcome to the Duality project Wiki! If you're looking for a **user manual**, check the side bar to your right. 
 
-## Quick navigation
+## Quick Navigation
 
 | Overview | Getting started | Community | Contributing |
 |----------|-----------------|-----------|--------------|
