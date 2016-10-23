@@ -40,11 +40,11 @@ Let's say you're implementing a very simple renderer that draws a circle object 
 ```C#
 public class SimpleCircleRenderer : Component, ICmpRenderer
 {
-	private const float TheBestCircleRadius = 50.0f;
+	private const float SampleCircleRadius = 50.0f;
 	
 	float ICmpRenderer.BoundRadius
 	{
-		get { return TheBestCircleRadius; }
+		get { return SampleCircleRadius; }
 	}
 
 	bool ICmpRenderer.IsVisible(IDrawDevice device)
@@ -60,7 +60,7 @@ public class SimpleCircleRenderer : Component, ICmpRenderer
 		if (screenOverlayFlag) return false;
 		
 		Vector3 myWorldPos = this.gameobj.Transform.Pos;
-		return device.IsCoordInView(myWorldPos, TheBestCircleRadius);
+		return device.IsCoordInView(myWorldPos, SampleCircleRadius);
 	}
 	void ICmpRenderer.Draw(IDrawDevice device)
 	{
@@ -99,7 +99,7 @@ By default, a Camera has two rendering passes: One that draws all world space ob
 
 ```C#
 Vector3 myWorldPos = this.gameobj.Transform.Pos;
-return device.IsCoordInView(myWorldPos, TheBestCircleRadius);
+return device.IsCoordInView(myWorldPos, SampleCircleRadius);
 ```
 
 Last, there is a simple visibility check: Assuming a circle with our bounding radius, could any of it be inside the viewing volume of the Camera that is asking? If yes, the object should be rendered. Otherwise, we can return `false` to avoid rendering it entirely for this frame and improve performance.
@@ -111,11 +111,11 @@ When writing a custom renderer that does the usual and simply renders a world sp
 ```C#
 public class SimpleCircleRenderer : Renderer
 {
-	private const float TheBestCircleRadius = 50.0f;
+	private const float SampleCircleRadius = 50.0f;
 	
 	public override float BoundRadius
 	{
-		get { return TheBestCircleRadius; }
+		get { return SampleCircleRadius; }
 	}
 
 	public override void Draw(IDrawDevice device)
@@ -146,7 +146,7 @@ public override void Draw(IDrawDevice device)
 	
 	// Draw things!
 	canvas.State.ColorTint = ColorRgba.Green;
-	canvas.FillCircle(pos.X, pos.Y, pos.Z, TheBestCircleRadius);
+	canvas.FillCircle(pos.X, pos.Y, pos.Z, SampleCircleRadius);
 }
 ```
 
