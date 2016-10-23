@@ -172,8 +172,8 @@ public override void Draw(IDrawDevice device)
 	VertexC1P3T2[] vertices = new VertexC1P3T2[4];
 
 	// Define the first vertex
-	vertices[0].Pos.X = posTemp.X + rectTemp.TopLeft.X;
-	vertices[0].Pos.Y = posTemp.Y + rectTemp.TopLeft.Y;
+	vertices[0].Pos.X = posTemp.X + rectTemp.TopLeft.X * scaleTemp;
+	vertices[0].Pos.Y = posTemp.Y + rectTemp.TopLeft.Y * scaleTemp;
 	vertices[0].Pos.Z = posTemp.Z;
 	vertices[0].Color = ColorRgba.Red;
 	
