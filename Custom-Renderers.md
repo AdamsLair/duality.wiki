@@ -47,8 +47,12 @@ public class SimpleCircleRenderer : Component, ICmpRenderer
 
 	bool ICmpRenderer.IsVisible(IDrawDevice device)
 	{
-		bool anyGroupFlag = (device.VisibilityMask & VisibilityFlag.AllGroups) != VisibilityFlag.None;
-		bool screenOverlayFlag = (device.VisibilityMask & VisibilityFlag.ScreenOverlay) != VisibilityFlag.None;
+		bool anyGroupFlag = 
+			(device.VisibilityMask & VisibilityFlag.AllGroups) 
+			!= VisibilityFlag.None;
+		bool screenOverlayFlag = 
+			(device.VisibilityMask & VisibilityFlag.ScreenOverlay)
+			!= VisibilityFlag.None;
 		
 		if (!anyGroupFlag) return false;
 		if (screenOverlayFlag) return false;
@@ -70,7 +74,9 @@ First of all, it is important to keep in mind that any renderer could get drawn 
 Every Camera and rendering pass can specify a bitmask that specifies which groups of objects it can see. These groups are for the most part user-defined and by default, all the objects belong to the first group and all Cameras and passes can see all groups. Each group has its own `VisibilityFlag` item that is set or not set in the `device.VisibilityMask` bitmask, depending on whether a Camera or rendering pass can see it.
 
 ```C#
-bool anyGroupFlag = (device.VisibilityMask & VisibilityFlag.AllGroups) != VisibilityFlag.None;
+bool anyGroupFlag = 
+	(device.VisibilityMask & VisibilityFlag.AllGroups)
+	!= VisibilityFlag.None;
 // ...
 if (!anyGroupFlag) return false;
 ```
@@ -78,7 +84,9 @@ if (!anyGroupFlag) return false;
 There are up to 31 visibility groups and for our sample above, our renderer will belong to all of them. Thus, it will be fine with any of the group flags being set, but return `false` if the drawing device can't see any of them.
 
 ```C#
-bool screenOverlayFlag = (device.VisibilityMask & VisibilityFlag.ScreenOverlay) != VisibilityFlag.None;
+bool screenOverlayFlag = 
+	(device.VisibilityMask & VisibilityFlag.ScreenOverlay) 
+	!= VisibilityFlag.None;
 // ...
 if (screenOverlayFlag) return false;
 ```
