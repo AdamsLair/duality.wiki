@@ -71,9 +71,9 @@ public class SimpleCircleRenderer : Component, ICmpRenderer
 
 Now the `IsVisible` isn't as trivial as you thought it would be, right? Let me explain how it works.
 
-First of all, it is important to keep in mind that any renderer could get drawn multiple times per frame - if there is more than one Camera, for example, the same object might appear in different views and be seen from different points in space. Naturally, every Camera will ask all renderers if it can or should see them. The same is true if a Camera has multiple rendering passes where one pass might see an object and another might not: `IsVisible` will be called for each pass that _might_ see it.
+First of all, it is important to keep in mind that any renderer could get drawn multiple times per frame - if there is more than one Camera, for example, the same object might appear in different views and be seen from different points in space. Every Camera will ask all renderers if it can or should see them. The same is true if a Camera has multiple rendering passes where one pass might see an object and another might not: `IsVisible` will be called for each pass that _might_ see it.
 
-Every Camera and rendering pass can specify a bitmask that specifies which groups of objects it can see. These groups are for the most part user-defined and by default, all the objects belong to the first group and all Cameras and passes can see all groups. Each group has its own `VisibilityFlag` item that is set or not set in the `device.VisibilityMask` bitmask, depending on whether a Camera or rendering pass can see it.
+Every Camera and rendering pass has a bitmask that specifies which groups of objects it can see. These groups are for the most part user-defined and by default, all the objects belong to the first group and all Cameras and passes can see all groups. Each group has its own `VisibilityFlag` item that is set or not set in the `device.VisibilityMask` bitmask, depending on whether a Camera or rendering pass can see it.
 
 ```C#
 bool anyGroupFlag = 
