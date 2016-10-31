@@ -1,7 +1,7 @@
 **Introduction**
   * [[Home]]
   * [[Requirements]]
-  * [[Is Duality the right choice for you?|Choosing Duality]]
+  * [[Should You Use Duality?|Choosing Duality]]
 
 **Tutorials**
   * [[Getting Started]]
