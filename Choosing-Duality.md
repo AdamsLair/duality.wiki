@@ -9,7 +9,7 @@ So let's take a close, honest look. If you're with us by the end of this chapter
 ## Where it sucks
 
 - **Its tooling is Windows-only**, so you need a Windows dev machine.
-- **It doesn't export to a lot of platforms**, in fact the only one that's truly battle-tested is Windows. Duality has been reported to run on [Linux](https://github.com/AdamsLair/duality/issues/288) and [MacOS](https://github.com/AdamsLair/duality/issues/287), but there's no official support on that yet. And mobile platforms are off limits, unless you are ready to put in some serious effort.
+- **It doesn't export to a lot of platforms**, in fact the only one that's truly battle-tested is Windows. Duality has been reported to run on [Linux](https://github.com/AdamsLair/duality/issues/288) and [MacOS](https://github.com/AdamsLair/duality/issues/287), but there's no official support on that yet. And mobile platforms are off limits for now, unless you are ready to put in some serious effort.
 - **Limited out-of-the-box capabilities** - there is, for example, no builtin UI system or multiplayer netcode. Be prepared to write code that you will rely on. Scripting together pre-built stuff is not going to cut it.
 - **It's the road less traveled by**. We are not Unity, Cry or Unreal. There is uncharted territory and, when faced with a very specific problem, you may be the first one to solve it in our entire community.
 
