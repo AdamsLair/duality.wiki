@@ -91,7 +91,7 @@ The following is a list of exceptions from the above list of supported data:
 
 - `IntPtr` or `UIntPtr` data
 - Native pointers
-- Multi-dimensional arrays (don't use `[5, 5]`)
+- Multi-dimensional arrays (don't use `[5, 5]`, use `[5][5]` instead)
 - Objects that store runtime-only data, or do not expect to be serialized. Mind what you serialize, and add a `[DontSerialize]` attribute to the fields that you want to omit.
 
 # Cloning
