@@ -16,6 +16,7 @@
   * [[Best Practices]]
   * [[Common Pitfalls]]
   * [[Custom Renderers]]
+  * [[Handling Object Data]]
   * [[Using External Libraries|Library Usage]]
   * [[Version Control|Duality and Version Control]]
   * [[Package Management]]
