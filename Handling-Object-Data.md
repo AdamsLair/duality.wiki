@@ -69,6 +69,8 @@ The term serialization refers to the process of transforming a complex object gr
 
 When serializing an object, Duality will not use the public API surface that is defined by its properties, but **iterate directly over its fields**, whether they are private or not. The goal is not to store the visible subset of data that the object chose to make publicly available, but to make its entire internal state persistent. By default, all fields are serialized, but you can decorate any field (or type!) with a `[DontSerialize]` attribute to skip it.
 
+If you want to take full control, you can also implement the `ISerializeExplicit` interface in any type and do it manually, or implement a `SerializeSurrogate<T>` to represent a type that you have no control over, like types defined in a library you didn't write.
+
 ## Supported Data
 
 It is usually safe to assume that Duality can serialize it, even if it is not based on a Duality type. The following list should give you an idea of what it can do:
@@ -96,4 +98,11 @@ The following is a list of exceptions from the above list of supported data:
 
 # Cloning
 
-ToDo
+Copying and cloning objects is handled by a different subsystem of Duality and generally is a much more complex operation. When serializing something, it is the assumption that the object (graph) we're dealing with is already a self-contained unit, like a Pixmap, a Prefab or a Scene - so all referenced objects can simply be dragged into the serialization process and saved along with the rest. When cloning an object, we do not have this luxury and thus the question of ownership becomes a central topic: Does `Foo` _own_ `Bar`, or is it merely _referencing_ it? When cloning `Foo`, will the clone still reference the same `Bar` as the original `Foo`, or one that has been cloned as well? To complicate things even more, copy operations may also target an object graph that partially exists already, requiring a degree of object re-use. It's not the goal of this article to go in too much detail on this, but it is useful to know that there is a certain complexity in the depths of this operation.
+
+Typically, cloning is used when duplicating an object in the editor, when using the `DeepClone()` or `DeepCopyTo()` extension methods or when applying or instantiating a Prefab. It also plays an extensive role in the Undo / Redo system of the editor.
+
+In 99% of all cases, you don't have to worry at all about your objects cloning behavior. By default, **all fields that are serialized will also be cloned**, so `[DontSerialize]` will also have an effect on cloning. It is also assumed that all objects that do not derive from `Component`, `GameObject` or `Resource` are owned and not referenced, thus they will be deep-cloned along with the object that holds their reference. You can alter cloning behavior on a per-field and per-type basis using the `[CloneField]` and `[CloneBehavior]` attributes.
+
+If you want to take full control, you can also implement the `ICloneExplicit` interface in any type and do it manually (see also the `[ManuallyCloned]` attribute), or implement a `CloneSurrogate<T>` to represent a type that you have no control over, like types defined in a library you didn't write.
+
