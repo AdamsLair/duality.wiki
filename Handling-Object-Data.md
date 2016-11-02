@@ -65,7 +65,34 @@ To take all matters into your own hands, you can also go the extra mile and impl
 
 # Serialization
 
-ToDo
+The term serialization refers to the process of transforming a complex object graph into a plain and simple stream of data, into a "series of bytes", that can then be stored inside a file or in memory. It is used when loading or saving Resources and other application data, when reading or writing a persistent representation of game data. It does _not_ play a role during object inspection.
+
+When serializing an object, Duality will not use the public API surface that is defined by its properties, but **iterate directly over its fields**, whether they are private or not. The goal is not to store the visible subset of data that the object chose to make publicly available, but to make its entire internal state persistent. By default, all fields are serialized, but you can decorate any field (or type!) with a `[DontSerialize]` attribute to skip it.
+
+## Supported Data
+
+It is usually safe to assume that Duality can serialize it, even if it is not based on a Duality type. The following list should give you an idea of what it can do:
+
+- Primitive data types
+- Enums
+- Structs
+- Class instances and references to them (while maintaining identity)
+- Delegates
+- Type or MemberInfo data
+- Arrays, lists, dictionaries and other collections
+- Boxed value types
+- References that hide the true type of an object, so whatever is behind that `private object foo;` field, it will be serialized as expected. Works with both inheritance and interface implementations.
+- Nested structures including any of the above in any configuration, such as a `Dictionary<Type,List<CustomClass[][]>>` where `CustomClass` contains references to game objects and resources.
+- It doesn't matter in which Assembly a type is defined
+
+## Unsupported Data
+
+The following is a list of exceptions from the above list of supported data:
+
+- `IntPtr` or `UIntPtr` data
+- Native pointers
+- Multi-dimensional arrays (don't use `[5, 5]`)
+- Objects that store runtime-only data, or do not expect to be serialized. Mind what you serialize, and add a `[DontSerialize]` attribute to the fields that you want to omit.
 
 # Cloning
 
