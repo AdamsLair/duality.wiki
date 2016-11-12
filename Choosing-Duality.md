@@ -13,6 +13,11 @@ So let's take a close, honest look. If you're with us by the end of this chapter
 - **Limited out-of-the-box capabilities** - there is, for example, no builtin UI system or multiplayer netcode. Be prepared to write code that you will rely on. Scripting together pre-built stuff is not going to cut it.
 - **It's the road less traveled by**. We are not Unity, Cry or Unreal. There is uncharted territory and, when faced with a very specific problem, you may be the first one to solve it in our entire community.
 
+## Where it's allright
+
+- **A nice Editor** that doesn't have every function ever, but focuses on a small set of polished modules. User experience is a priority and we're continuously working on making things a little nicer. You'll find the usual asset import and hot-reload features.
+- **A reasonable API** that does have some pain points, but generally favors sustainable and well-engineered solutions over quickfix scripting. You are in control if you want to be, and understanding is favored over unexpected magic.
+
 ## Where it excels
 
 - **Open Source!** No really, I mean it. This is not a philosophical or idealistic argument, it's a practical advantage. You can read Duality code to see how everything works internally and truly understand what's happening behind the curtain. There is no such thing as an unsolvable problem, simply because you have all the source code. The sky is the limit.
