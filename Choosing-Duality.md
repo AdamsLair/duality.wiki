@@ -16,7 +16,7 @@ So let's take a close, honest look. If you're with us by the end of this chapter
 ## Where it's allright
 
 - **A nice Editor** that doesn't have every function ever, but focuses on a small set of polished modules. User experience is a priority and we're continuously working on making things a little nicer.
-- **A reasonable API** that does have some pain points, but generally favors sustainable and well-engineered solutions over quickfix scripting. You are in control if you want to be, and understanding is favored over unexpected magic.
+- **A reasonable API** that does have some pain points, but generally favors sustainable and well-engineered solutions over quickfix scripting. You are in control if you want to be, and overall understanding is favored over magic.
 
 ## Where it excels
 
