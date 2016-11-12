@@ -84,7 +84,7 @@ It is usually safe to assume that Duality can serialize it, even if it is not ba
 - Arrays, lists, dictionaries and other collections
 - Boxed value types
 - References that hide the true type of an object, so whatever is behind that `private object foo;` field, it will be serialized as expected. Works with both inheritance and interface implementations.
-- Nested structures including any of the above in any configuration, such as a `Dictionary<Type,List<CustomClass[][]>>` where `CustomClass` contains references to game objects and resources.
+- Nested structures including any of the above in any configuration, such as a `Dictionary<Type,List<CustomClass[][]>>` even if `CustomClass` contains references to more objects.
 - It doesn't matter in which Assembly a type is defined
 
 ## Unsupported Data
