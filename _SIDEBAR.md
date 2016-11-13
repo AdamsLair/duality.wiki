@@ -1,15 +1,15 @@
-**Introduction**
+# Introduction
   * [[Home]]
   * [[Requirements]]
   * [[Should You Use Duality?|Choosing Duality]]
 
-**Tutorials**
+# Tutorials
   * [[Getting Started]]
   * [[Working with Animations|Working With Animations]]
   * [[Creating Bullet like Objects|Creating Bullet like Objects]]
   * [[Using Tilemaps|Tilemaps]]
 
-**Developer Guide**
+# Developer Guide
   * [[Components|Components and Basic ICmpInterfaces]]
   * [[GameObjects|GameObject]]
   * [[Resources|Resource]]
@@ -21,10 +21,10 @@
   * [[Version Control|Duality and Version Control]]
   * [[Package Management]]
 
-**Advanced Topics**
+# Advanced Topics
   * [[Framework Structure]]
 
-**Contributing**
+# Contributing
   * [[List of Community Projects]]
   * [[How to Contribute]]
   * [[Development Cycle]]
