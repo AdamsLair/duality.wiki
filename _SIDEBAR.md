@@ -1,39 +1,30 @@
-## Introduction
+**Introduction**
   * [[Home]]
   * [[Requirements]]
   * [[Should You Use Duality?|Choosing Duality]]
 
-## Tutorials
+**Tutorials**
   * [[Getting Started]]
   * [[Working with Animations|Working With Animations]]
   * [[Creating Bullet like Objects|Creating Bullet like Objects]]
   * [[Using Tilemaps|Tilemaps]]
 
-## Developer Guide
-
-### Basics
-
+**Developer Guide**
   * [[Components|Components and Basic ICmpInterfaces]]
   * [[GameObjects|GameObject]]
   * [[Resources|Resource]]
-
-### Workflow
-
   * [[Best Practices]]
   * [[Common Pitfalls]]
-
-### Other Topics
-
   * [[Custom Renderers]]
   * [[Handling Object Data]]
   * [[Using External Libraries|Library Usage]]
   * [[Version Control|Duality and Version Control]]
   * [[Package Management]]
 
-## Advanced Topics
+**Advanced Topics**
   * [[Framework Structure]]
 
-## Contributing
+**Contributing**
   * [[List of Community Projects]]
   * [[How to Contribute]]
   * [[Development Cycle]]
