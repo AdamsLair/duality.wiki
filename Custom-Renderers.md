@@ -106,7 +106,7 @@ Last, there is a simple visibility check: Assuming a circle with our bounding ra
 
 ## Option B: Deriving From `Renderer`
 
-When writing a custom renderer that does the usual and simply renders a world space object, we can avoid duplicating some of the code that you saw in the `ICmpRenderer` version above. Instead of implementing the interface directly, derive your Component class from the abstract `Renderer` Component that [does some of the boilerplate things](https://github.com/AdamsLair/duality/blob/master/Duality/Components/Renderer.cs) for you. Our simplified implementation of the circle renderer would look like this:
+When writing a custom renderer that does the usual and simply renders a world space object, we can avoid duplicating some of the code that you saw in the `ICmpRenderer` version above. Instead of implementing the interface directly, derive your Component class from the abstract `Renderer` Component that [does some of the boilerplate things](https://github.com/AdamsLair/duality/blob/master/Source/Core/Duality/Components/Renderer.cs) for you. Our simplified implementation of the circle renderer would look like this:
 
 ```C#
 public class SimpleCircleRenderer : Renderer
@@ -188,7 +188,7 @@ public override void Draw(IDrawDevice device)
 
 The power of this approach is in how pure it is: At its core, you only write data into an array. This allows you to perform a lot of optimizations when it comes to efficiently rendering thousands of tiles or particles - at the cost of convenience. In a lot of cases, the `Canvas` approach above is sufficient and easier to handle though and most of the time you don't need to go that extra mile.
 
-For a more complex and versatile implementation sample of a renderer Component that uses `IDrawDevice` directly, take a look at the [SpriteRenderer](https://github.com/AdamsLair/duality/blob/master/Duality/Components/Renderers/SpriteRenderer.cs) implementation.
+For a more complex and versatile implementation sample of a renderer Component that uses `IDrawDevice` directly, take a look at the [SpriteRenderer](https://github.com/AdamsLair/duality/blob/master/Source/Core/Duality/Components/Renderers/SpriteRenderer.cs) implementation.
 
 # Example: A Custum HUD Renderer
 
@@ -238,4 +238,4 @@ public class HudRenderer : Component, ICmpRenderer
 }
 ```
 
-For a real-world example, take a look at the [HUD renderer](https://github.com/AdamsLair/duality/blob/master/SampleProjects/DualStickSpaceShooter/Gameplay/HeadUpDisplay.cs) from the space shooter, which you can find among the sample packages.
+For a real-world example, take a look at the [HUD renderer](https://github.com/AdamsLair/duality/blob/master/Samples/DualStickSpaceShooter/Gameplay/HeadUpDisplay.cs) from the space shooter, which you can find among the sample packages.

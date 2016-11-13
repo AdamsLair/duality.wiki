@@ -41,7 +41,7 @@ If you're proficient with NuGet, you can also use a custom Package repository in
 
 Another cool thing about Package Management is, that everyone is free to introduce new Packages into the mix - and they will be available to all Duality users just like the official ones. Here's a quick overview on how to get started:
 
-1. Create a new Duality plugin. Bonus points for hosting it on GitHub. If you need examples on how a Duality plugin project looks like, you may want to take a look at official [Core](https://github.com/AdamsLair/duality/tree/master/DualityPlugins) and [Editor](https://github.com/AdamsLair/duality/tree/master/DualityEditorPlugins) plugins.
+1. Create a new Duality plugin. Bonus points for hosting it on GitHub. If you need examples on how a Duality plugin project looks like, you may want to take a look at official [Core](https://github.com/AdamsLair/duality/tree/master/Source/Plugins) and [Editor](https://github.com/AdamsLair/duality/tree/master/Source/Plugins/EditorModules) plugins.
 2. Develop a first stable or prototype version that is somewhat ready to be used.
 3. Get a [NuGet account](https://www.nuget.org/) and read about [how to publish Nuget Packages](http://docs.nuget.org/docs/creating-packages/creating-and-publishing-a-package).
 4. Create a `.nuspec` file for your new Duality Package. There is also an [official specification](http://docs.nuget.org/docs/reference/nuspec-reference) of these, in case you need it.
@@ -56,6 +56,6 @@ Another cool thing about Package Management is, that everyone is free to introdu
     - Content / Data / Resource files go to the "content" `target`, or a subdirectory of it.
   - As far as dependencies go, Core plugins should at least depend on `AdamsLair.Duality` and Editor plugins should at least depend on `AdamsLair.Duality.Editor`. Feel free to add more dependencies to other (Duality and non-Duality) Packages when required.
     - **Do not** explicitly refer to any of the Assemblies that are already included in Duality itself, e.g. **do not** refer to `AdamsLair.OpenTK`, `AdamsLair.WinForms` or similar. Those are to be considered part of the overall environment.
-  - You can find plenty of examples [here](https://github.com/AdamsLair/duality/tree/master/NuGetPackageSpecs).
+  - You can find plenty of examples [here](https://github.com/AdamsLair/duality/tree/master/Build/NuGetPackageSpecs).
   - Also, **do not** use the online editor of the NuGet Gallery to edit any of the properties you've set in the `.nuspec` file, as this [will apparently introduce inconsistencies](http://forum.adamslair.net/viewtopic.php?p=5003#p5003) between the gallery entry and the package.
 5. Let NuGet build the package and push it to the repository. It will be available to everyone in a few minutes.
