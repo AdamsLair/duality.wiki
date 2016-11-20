@@ -239,36 +239,9 @@ There is also a third way to run the game and it is especially useful for debugg
 
 If you use the Professional or Community version of Visual Studio, you can also attach the debugger manually - to both the standalone app and the editor.
 
-Publishing your game is as easy as cloning your project folder and deleting a couple of unnecessary files, depending on what you want the end user to have access to. The following files can be safely deleted before packing a Release version of your game:
+To get your game ready for deployment and provide a download for others, select the `File / Publish Game` option that will create a folder or `.zip` file containing your game and, if you want to, the editor and / or source code as well.
 
-* `logfile.txt`: The launcher application's log file. Will be rewritten after each start.
-* `logfile_editor.txt`: The editor's log file. Will be rewritten after each start.
-* `perflog.txt`: The launcher application's performance report file. Will be rewritten after each start.
-* `perflog_editor.txt`: The editor's performance report file. Will be rewritten after each start.
-* `Backup`: An automatically generated backup folder while editing project Resources. Never accessed.
-* `Source/Media`: A temporary folder that holds source media files while editing them. Can be safely deleted without losing any data.
-* `Source/Code`: Holds the project's source code. It's your choice whether you deliver it or not.
-
-In case you don't want to deliver the editor application with your game, you can also remove the following:
-
-* `DualityEditor.exe`: The editor.
-* `DualityEditor.exe.config`: Some runtime configuration for the editor app.
-* `DualityEditor.pdb`: Debug symbols for the editor.
-* `DualityEditor.xml`: XML documentation for Visual Studio Intellisense.
-* `Duality.xml`: More XML documentation.
-* `OpenTK.xml`: Even more XML documentation.
-* `DDoc.chm`: API reference for Duality.
-* `editoruserdata.xml`: Editor layout and settings.
-* `designtimedata.dat`: Design-time data for GameObjects such as their locked / hidden state.
-* `Aga.Controls.dll`: Some Editor user interface library.
-* `CustomPropertyGrid.dll`: Some Editor user interface library.
-* `VistaBridgeLibrary.dll`: Some Editor user interface library.
-* `WeifenLuo.WinFormsUI.Docking.dll`: Some Editor user interface library.
-* `Windows7.DesktopIntegration.dll`: Some Editor user interface library.
-* `Plugins/*.editor.dll`: Duality editor plugins.
-* `Plugins/*.xml`: XML documentation of Duality plugins.
-
-Although it might be tempting to hide your precious source code and game Resources from public access, delivering both editor and source code is highly encouraged! Everyone who plays your game will be able to create mods using the same tools you had - which will be a great contribution to your game's community.
+Although it might be tempting to hide both source code and game Resources from public access, delivering either of them is highly encouraged! Everyone who plays your game will be able to create mods using the same tools you had - which will be a great contribution to your game's community.
 
 #What next?
 
