@@ -9,19 +9,19 @@
   * [[Creating Bullet like Objects|Creating Bullet like Objects]]
   * [[Using Tilemaps|Tilemaps]]
 
-**Developer Guide**
+**Basic Topics**
   * [[Components|Components and Basic ICmpInterfaces]]
   * [[GameObjects|GameObject]]
   * [[Resources|Resource]]
   * [[Best Practices]]
   * [[Common Pitfalls]]
+
+**Advanced Topics**
   * [[Custom Renderers]]
   * [[Handling Object Data]]
   * [[Using External Libraries|Library Usage]]
   * [[Version Control|Duality and Version Control]]
   * [[Package Management]]
-
-**Advanced Topics**
   * [[Framework Structure]]
 
 **Contributing**
