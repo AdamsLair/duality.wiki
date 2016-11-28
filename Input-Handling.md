@@ -19,17 +19,36 @@ All positions that are provided are relative to the game window, so `(0, 0)` wil
 To check whether a mouse button is currently pressed, either use the `MouseButton` indexer, or the `ButtonPressed` method. When you're interested in a one-time hit of a button, use the `ButtonHit` method instead.
 
 ```C#
-// ToDo: Button sample
+bool isPressed = DualityApp.Mouse[MouseButton.Left];
 ```
 
-ToDo: State change events
+```C#
+bool isPressed = DualityApp.Mouse.ButtonPressed(MouseButton.Left);
+bool justHit   = DualityApp.Mouse.ButtonHit(MouseButton.Left);
+```
+
+Besides polling mouse state every frame, you can also subscribe to events to be notified when mouse state changes. Note that you will have to unsubscribe your event handlers again when using events. There is no significant performance advantage of one way or another, so use whatever fits your design best.
 
 ## Keyboard
 
-ToDo: Querying the current state
-ToDo: Querying changes in state
-ToDo: State change events
-ToDo: Setting state
+Keyboard input is available via `DualityApp.Keyboard` and it provides information about two things: Pressing keys, and entering text. While the two might seem very identical on a surface level, they do differ quite a bit when it comes to keyboard layout schemes and special character mapping.
+
+Checking whether a certain key is pressed works the same as with retrieving mouse button input:
+
+```C#
+bool isPressed = DualityApp.Keyboard[Key.Escape];
+```
+
+```C#
+bool isPressed = DualityApp.Keyboard.KeyPressed(Key.Escape);
+bool justHit   = DualityApp.Keyboard.KeyHit(Key.Escape);
+```
+
+State change events for keys being pressed or released are available as well, with the same rules applying.
+
+Retrieving text that was entered by the user can be done by checking the `CharInput` property for a non-empty string, and joining it with previously entered text. The user's operating system settings and keyboard layout schemes are applied in the background, so you don't have to care about any of this when retrieving text.
+
+Key checks, on the other hand, are based on what is also known as Scan Codes and thus are tied to an approximate physical location on the keyboard, rather than the symbol that is written on it. Based on a standard american [QWERTY keyboard](https://en.wikipedia.org/wiki/QWERTY), `Key.Y` for example will always be the one "next to T", regardless of whether it's actually a Y, Z, or something else. As a consequence, your "WASD" input will work in any typical keyboard layout, while looking like "WASD" on a QWERTY keyboard and "ZQSD" on an AZERTY keyboard. _If you're interested, you can read more about the reasoning behind this [here](https://github.com/opentk/opentk/pull/269#issuecomment-184367936)._
 
 ## Gamepads
 
