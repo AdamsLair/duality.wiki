@@ -1,4 +1,4 @@
-This article will provide a quick overview on how to retrieve and simulate user input in Duality.
+This article will provide a quick overview on how to manage user input in Duality.
 
 # Getting User Input
 
