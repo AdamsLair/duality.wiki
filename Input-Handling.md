@@ -72,17 +72,22 @@ Handling and public API surface are similar to what was described in the Gamepad
 
 # Internals and Advanced Input Management
 
-ToDo: Overview
+Duality's input system is designed in two layers: The upper "state manager" layer, and the lower "input source" layer. In your typical game, you only interact with state managers, but when writing custom launchers, backends, debugging utility or simulated input, you may be interested in the "input source" layer as well.
 
 ## State Managers
 
-ToDo: What is a state manager?
+A state manager is a mid-level construct where your game asks for user input. All previously discussed `DualityApp` properties return state managers. They query the low-level user input from the backend, store it consistently for the entire simulation frame, keep track of changes and velocities, and emit events when you are subscribed to them.
+
+They form an abstraction layer that hides away changes, so that a gamepad instance remains the same when unplugging and reconnecting the gamepad later. State managers also provide a fixed API surface which cannot be modified and does not provide support for overrides. You can, however, inject custom input sources.
 
 ## Input Sources
 
-ToDo: What is an input source?
+Unlike a state manager, an input source is a thin interface for querying device stated. Every state manager needs an input source: The standard sources are assigned automatically, but you can replace the source of any input device easily by assigning the `Source` property. You can also add more gamepads and joysticks by adding their sources using the respective `DualityApp` API: For every source that you add, a matching state manager will be automatically generated and available.
+
+Input sources share the `IUserInputSource` interface, but otherwise [diverge in their API contract](https://github.com/AdamsLair/duality/tree/master/Source/Core/Duality/Input/Sources) depending on the requirements of the device type they're dealing with. They provide the means to query momentary state, but do not require memory or processing of any kind - that's what state manager will add on top.
 
 # Custom Input Devices
 
-ToDo: Implementing custom input sources
-ToDo: Registering and unregistering custom input sources
+You can provide custom input devices using the same input facilities that every Duality application uses by implementing the appropriate `IUserInputSource` interface and assigning an instance of your class to the `Source` parameter of the target state manager. In case of joystick or gamepad input, you can also use the `AddSource` and `RemoveSource` methods to generate new input devices based on your source implementation.
+
+The manager / source abstraction is useful mainly in the context of both platform and execution environment abstraction, but you can also use it to provide an interface to completely custom input devices, or to record and replay, or even simulate user input.
