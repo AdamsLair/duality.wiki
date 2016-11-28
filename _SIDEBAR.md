@@ -13,6 +13,7 @@
   * [[Components|Components and Basic ICmpInterfaces]]
   * [[GameObjects|GameObject]]
   * [[Resources|Resource]]
+  * [[Input Handling]]
   * [[Best Practices]]
   * [[Common Pitfalls]]
 
