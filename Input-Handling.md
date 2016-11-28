@@ -4,6 +4,8 @@ This article will provide a quick overview on how to manage user input in Dualit
 
 In Duality, user input comes in one of four different forms, depending on the input device you're querying: Mouse, keyboard, gamepad and joystick input are supported. All the input devices are accessible using public, static `DualityApp` API and are identified by a description string that they provide. They may become available or unavailable at runtime.
 
+To get a quick overview, you can also check out the **Input Handling sample** in the package manager. It demonstrates how to use ever input device and as all samples, it comes with source code.
+
 ## Mouse
 
 Mouse input is available via `DualityApp.Mouse` and provides the usual information with its `X`, `Y` and `Wheel` properties. For each of them, you can also query a `*Speed` value that represents the difference of the value since last frame. For position, there is also `Pos` and `Vel` as a vector-based shorthand.
@@ -50,20 +52,25 @@ Retrieving text that was entered by the user can be done by checking the `CharIn
 
 Key checks, on the other hand, are roughly based on [Scan Codes](https://en.wikipedia.org/wiki/Scancode) and thus are tied to an approximate physical location on the keyboard, rather than the symbol that is written on it. Based on a standard american [QWERTY keyboard](https://en.wikipedia.org/wiki/QWERTY), `Key.Y` for example will always be the one "next to T", regardless of whether it's actually a Y, Z, or something else. As a consequence, your "WASD" input will work in any typical keyboard layout, while looking like "WASD" on a QWERTY keyboard and "ZQSD" on an AZERTY keyboard. _If you're interested, you can read more about the reasoning behind this [here](https://github.com/opentk/opentk/pull/269#issuecomment-184367936)._
 
+Like the mouse input, keyboard input can become available and unavailable based on window state: It's available as long as the game window has focus, and unavailable otherwise.
+
 ## Gamepads
 
-ToDo: Querying the current state
-ToDo: Querying changes in state
-ToDo: State change events
-ToDo: Setting state
+Gamepad input retrieval works very similar to keyboard and mouse and doesn't really require much more explanation. They provide API for retrieving both buttons and continuous axes, as well as lots of specialized properties and methods to access thumbsticks, triggers and DPad explicitly. The biggest difference to the previously described input methods is that there can be any number of gamepads, which you can select via index or description string.
+
+```C#
+Vector2 leftStick = DualityApp.Gamepads[0].LeftThumbstick;
+```
+
+Note that you can access any gamepad index or description, even if no such gamepad has been detected yet - non-existent or currently disconnected gamepads will report to be unavailable. You can enumerate all gamepads that have been detected at some point by checking `Gamepads.Count` or iterating over `Gamepads` using a `foreach` loop.
 
 ## Joysticks
 
-ToDo: Querying the current state
-ToDo: Querying changes in state
-ToDo: State change events
+Gamepads are a specialized form of joystick, so every gamepad input will also show up as a joystick input. In addition, `DualityApp.Joysticks` will list all user input devices that are not mouse or keyboard.
 
-# Input Management
+Handling and public API surface are similar to what was described in the Gamepads section, and need not be repeated. What's different is that there are no specialized properties and methods for "DPads" or "triggers", because we do not have any information about the actual shape of the input device. Instead, there are generic buttons, axes and hats, which can be queried. Each of them has a distinct `Count` property, so it is possible to detect a limited set of joystick capabilities as well.
+
+# Internals and Advanced Input Management
 
 ToDo: Overview
 
