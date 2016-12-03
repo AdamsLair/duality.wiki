@@ -36,17 +36,17 @@ Since the `master` branch does not allow breaking changes, all the bigger stuff 
 
 When starting to develop on a new major version number of Duality, the first thing that needs to be done it creating a new major version development branch. Say, the current Duality version is `2.x`, then the next major version step would be `3.0`. 
 
-- Create a distinct `develop_3.0` branch from `master`, including its own continuous integration status badge on the main repository page.
-- All breaking or major changes will be developed in `develop_3.0`.
+- Create a distinct `develop-3.0` branch from `master`, including its own continuous integration status badge on the main repository page.
+- All breaking or major changes will be developed in `develop-3.0`.
 - All non-breaking, non-major changes should continue to be developed in `master`.
-- Occasionally merge the most recent `master` version into `develop_3.0`. Note that **this is a unidirectional merge**: It is **not** allowed to ever merge back from `develop_3.0` into `master`.
+- Occasionally merge the most recent `master` version into `develop-3.0`. Note that **this is a unidirectional merge**: It is **not** allowed to ever merge back from `develop-3.0` into `master`.
 
 ## Ending a Major Version Cycle
 
 At some point, the next major version will be considered ready for review by the overall crowd, and eventually release. Let's keep the `2.x` / `3.0` sample from above.
 
 - First, create a `2.x` archive branch from `master`.
-- Merge `develop_3.0` back into `master` and delete `develop_3.0` afterwards.
+- Merge `develop-3.0` back into `master` and delete `develop-3.0` afterwards.
 - Let the community review the new `master` branch for a while and continue ongoing development in `master` as usual - just now on the new major version.
 - When considered ready for release, merge `master` into `release` and perform a full binary package deployment as described above.
 
