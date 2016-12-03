@@ -10,7 +10,7 @@ Whenever a new binary release is done, the master branch is merged into the rele
 
 # develop-3.0
 
-Ongoing development on the [next major version step](https://github.com/AdamsLair/duality/milestone/6) for Duality.
+Ongoing development on the [next major version step](https://github.com/AdamsLair/duality/milestone/6) for Duality. Due to the amount and impact of breaking changes in this branch, there are some [special restrictions](https://github.com/AdamsLair/duality/wiki/Development-Cycle) applying.
 
 # 1.x
 
