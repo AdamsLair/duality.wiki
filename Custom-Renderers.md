@@ -59,7 +59,7 @@ public class SimpleCircleRenderer : Component, ICmpRenderer
 		if (!anyGroupFlag) return false;
 		if (screenOverlayFlag) return false;
 		
-		Vector3 myWorldPos = this.gameobj.Transform.Pos;
+		Vector3 myWorldPos = this.GameObj.Transform.Pos;
 		return device.IsCoordInView(myWorldPos, SampleCircleRadius);
 	}
 	void ICmpRenderer.Draw(IDrawDevice device)
