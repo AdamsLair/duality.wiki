@@ -282,7 +282,7 @@ public void OnCollisionBegin(Component sender, CollisionEventArgs args)
 Second, let's spawn bullets at an offset from the Player:
 
 ```csharp
-public Vector2 FiringOffset { get; set; } = new Vector3(0, -40, 0);
+public Vector3 FiringOffset { get; set; } = new Vector3(0, -40, 0);
 
 void ICmpUpdatable.OnUpdate()
 {
