@@ -38,7 +38,7 @@
   
   [[/img/ProjectVersionHistory/Duality7.jpg|align=center|width=300px]]
 
-  * **2011-05-03**: Moved the project to google code and made it open source.
+  * **2011-05-03**: Moved the project to [google code](https://code.google.com/archive/p/duality/) and made it open source.
   * **2011-05-25**: First public demonstration of Dualtiy via [video blog](http://www.youtube.com/watch?v=g3FmwBSEy-U).
   * **2011-06-04**: Implemented an audio subsystem based on OpenAL. Mostly a refined version of the one that was implemented in [ZweiDe](http://zweide.fetzenet.de) and [Nullpunkt]([http://www.indiedb.com/games/nullpunkt-point-zero).
   
