@@ -69,5 +69,5 @@
 
   [[/img/ProjectVersionHistory/Duality20.jpg|width=150px]][[/img/ProjectVersionHistory/Duality21.jpg|width=150px]][[/img/ProjectVersionHistory/Duality22.jpg|width=150px]][[/img/ProjectVersionHistory/Duality23.jpg|width=150px]][[/img/ProjectVersionHistory/Duality24.jpg|width=150px]]
 
-  * **2013-02-18**: Released a [bachelor thesis](https://duality.googlecode.com/svn/trunk/Other/Resources/Bachelorarbeit_PdfReader.pdf) dealing with the internals of Duality to the public.
+  * **2013-02-18**: Released a [bachelor thesis](http://bachelorthesis.adamslair.net/) dealing with the internals of Duality to the public.
   * **2013-07-21**: Moved project from [google code](https://code.google.com/p/duality/) to to GitHub.
