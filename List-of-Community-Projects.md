@@ -9,3 +9,4 @@ RockyTV's Git Plugin | (WiP) Editor plugin that integrates the Duality editor wi
 BMFont Importer | (WiP) Editor plugin that allows to import bitmap fonts using the BMFont format. | No / Yes | [GitHub](https://github.com/mika76/duality-bitmapfont-importer) | 2016-05-04
 InputPlugin | Editor and Core plugin which introduces a layer of virtual buttons between the computer keyboard and your game. | Yes / Yes | [GitHub](https://github.com/mfep/Duality.InputPlugin) / [Forum](http://forum.adamslair.net/viewtopic.php?f=18&t=832) | 2016-06-24
 Procedural Animation | Animate by code in Duality! | Yes / Yes | [Docs](https://github.com/mfep/Duality.ProceduralAnimation/blob/master/README.md) / [Forum](http://forum.adamslair.net/viewtopic.php?f=18&t=970) | 2016-10-22
+Pathfindax | Pathfinder for duality | Yes / Yes | [Github](https://github.com/Barsonax/Pathfindax) / [Forum](http://forum.adamslair.net/viewtopic.php?f=18&t=1061) | 2017-02-12
