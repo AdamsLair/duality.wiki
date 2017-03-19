@@ -1,8 +1,8 @@
-#Introduction
+# Introduction
 
 Whenever you need to store, modify or access game content, Resources are the way to go. There are a lot of different Resource types and each of them encapsules a different kind of data. This article is here to clarify some of the concepts behind Dualitys Resource system and show you how to use it most effectively.
 
-#Overview
+# Overview
 
 In Dualitys editing environment, the Project View is where you'll find all currently existing Resources. When starting a new project, it is typically empty and you'll fill it during development. Any kind of game content is stored as Resource file in Dualitys Data folder and is either created directly in the editor (Scene, Prefab, etc.) or imported from external source files (Pixmap, AudioData, etc.). You can easily create new Resources by right-clicking on an empty spot in the Project View and selecting the appropriate entry from the New menu. 
 
@@ -16,7 +16,7 @@ Instead of creating game content in Duality, you can also import Resources from 
 
 [[/img/Resource/ImportResources.png|align=center]]
 
-#Accessing Resources
+# Accessing Resources
 
 After importing and setting up some Resources in your project, it is likely that you want to use them in some way. For small prototype projects, you might get away with dragging them around in the editor UI without ever having to access them yourself via source code: Want to assign a new Material to a SpriteRenderer? Just dragdrop the Material Resource to the Components SharedMaterial property. Most of the time, actions like this are sufficient. But what if you want to switch the current Scene, instantiate a Prefab or lookup some static data?
 
@@ -110,7 +110,7 @@ A ContentRef is able to provide some basic information about its content without
     // ... access properties, Is, As, etc.
 ```
 
-#Custom Resources
+# Custom Resources
 
 In some cases, you might want to have your own kind of static or global data: Game rules, blueprints, shared states, whatever your specific game needs to store in or read from files. Long story short, here's how it works:
 
@@ -132,7 +132,7 @@ In some cases, you might want to have your own kind of static or global data: Ga
 
 It's quite easy. Just derive from the Resource base class and implement as needed. You will be able to create, configure and use your custom Resource type in the editor just like all the other Resources. For a quick test, right-click in the Project View and select New / YourProjectNamespace / YourCustomResource.
 
-#Best Practices
+# Best Practices
 
 On referencing Resources:
 
