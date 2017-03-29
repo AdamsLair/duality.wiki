@@ -162,5 +162,5 @@ On other topics:
     * Don't load external data on construction or initialization of a Resource. Instead, this data should be contained within the Resource itself or another Resource that is referenced via `ContentRef<T>`.
     * Don't refer to external file or directory paths in general.
     * Refer to other Resources only using `ContentRef<T>`. Don't refer to them using a string path.
-  * Resources are self-contained units and unlike custom Components, they should not reference objects that are stored in different Resources. This also means that you shouldn't reference GameObjects, Components or anything else that is part of a Scene from within a custom Resource.
+  * Resources are self-contained units and they should not reference objects that are stored in different Resources. This also means that you shouldn't reference GameObjects, Components or anything else that is part of a Scene from within a custom Resource.
   * Flag non-persistent / temporary fields with the `[DontSerialize]` attribute.
