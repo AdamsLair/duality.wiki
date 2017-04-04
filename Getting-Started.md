@@ -13,7 +13,7 @@ Answering this question extensively isn't really in the scope of this tutorial -
 
 Enough with the feature circus. Let's begin.
 
-#Installing Duality
+# Installing Duality
 
 Your first step should be to check whether your system meets all the requirements for developing games with Duality. Don't worry. There aren't that many:
 
@@ -25,7 +25,7 @@ That's it! You have successfully installed Duality.
 
 [[/img/GettingStarted/DualitorSplash.png|align=center]]
 
-#Setting up a Project
+# Setting up a Project
 
 Each application handles its files and projects differently, but most of them detach project from application. Duality doesn't do that. Each project you set up comes with its own version of engine and editor and there is no central location in which the "Duality Editor Application" resides.
 
@@ -33,7 +33,7 @@ While this approach may sound ridiculous at first, there is a practical reason f
 
 A Duality project spans the folder in which editor and engine application are located, as well as all of its subfolders. Thus, the folder to which you've extracted the binary package during installation already _is_ a Duality project! It hasn't been set up specifically, but still: Nothing prevents you from developing your game right there. Duality also has a `File / New Project...` dialog that allows you to do some more advanced setup, but let's skip that for now.
 
-#Editor Layout
+# Editor Layout
 
 There you are, sitting in front of your computer screen and staring at some grey-ish thing named Dualitor. What next? Where is the game content going to be? When do you get to write some code? What are all these areas and why are they _all empty?_ Well. May I Introduce?
 
@@ -47,7 +47,7 @@ There you are, sitting in front of your computer screen and staring at some grey
 6. **Log View:** Logging is a powerful debugging device and the Log View provides a clean look at what your game, engine and editor are writing to their logs. If expected errors occur, they will be logged. If unexpected errors occur, they will be logged as well. Ideally, both shouldn't happen - but you know how it is. The Log View helps you keep an eye on problems.
 
 
-#Building a Scene
+# Building a Scene
 
 Time to get your hands on actual development. Let's start with something simple, a space shooter maybe. Space has the advantage of being completely empty, which naturally ressembles the state of a new project, so we're authentic right from the beginning. All we need to do now is fill the void with _stuff_. Here's a background and a space ship. Download them:
 
@@ -68,7 +68,7 @@ Before proceeding we should take a closer look at what just happened. It was a s
 
 When you dragged your newly created Pixmaps into the Scene or Camera View, Duality recognized that you were about to create some objects using them - so it quickly provided the appropriate Textures and Materials as well. You could have created them yourself beforehand, but since you didn't, Duality did. 
 
-##Editing Gameobjects
+## Editing Gameobjects
 
 Now take a look at the Gameobjects that have been created by your dragdrop action. They are displayed as yellow boxes in the Scene View. Expand them and you will see that each of those objects in fact seems to consist of two pieces: Transform and SpriteRenderer. 
 
@@ -88,7 +88,7 @@ To prevent us from accidently selecting, moving or scaling the background object
 
 [[/img/GettingStarted/LockSpaceBg.png|align=center]]
 
-##Physics and Collision Detection
+## Physics and Collision Detection
 
 After configuring the background, we should do the same for the player ship. Right now, it isn't different from the background object at all: A sprite located somewhere in space, not able to do anything useful. Our goal is to make it fly around based on user input. There are at least two methods to achieve that - both require some programming, but are based on different concepts:
 
@@ -112,7 +112,7 @@ However, there are two things to keep in mind:
 
 [[/img/GettingStarted/DefineShipShape.png|align=center]]
 
-##Testing the Scene Setup
+## Testing the Scene Setup
 
 After defining the ship's shape, be sure to switch back to the Scene Editor mode. Let's see what happens when we run the game. In Duality, you don't need to actually run the game to see that: The editing environment has a built-in testing mode called **Sandbox**, which allows you to see the game in action while at the same time being able to use full editing functionality. The current Scene's state is saved when entering the Sandbox and restored after exiting it. However, the current Scene has never been saved anywhere, so we better do it now. Click on the `Save Scene` button in the Scene View and a new Scene Resource will appear in the Project View. Enter a suitable name and hit return to accept.
 
@@ -146,7 +146,7 @@ To be complete, right-click on the Camera Gameobject in the Scene View and selec
 
 [[/img/GettingStarted/CreateSoundListener.png|align=center]]
 
-#Writing Code
+# Writing Code
 
 Enough with all the preparations. Time to write some code! Click on the `Open Sourcecode` button in the upper left to bring up Visual Studio with the game plugin project open. While other game frameworks are referenced and used by your own code, Duality does the reverse: In a Duality game, it's not your code that is using the engine - the engine is using your code! Every custom Component, each and every feature you implement is compiled to a Plugin .dll file, which Duality will load and use as it sees fit. The Visual Studio solution that is opened using that button contains a new project that is a fully configured Duality Plugin - ready to be filled with your code.
 
@@ -221,7 +221,7 @@ namespace YourFirstProject
 
 That's all we need for now. Right-click on the `CorePlugin` project (not the .cs file) in the Solution Explorer and select `Build` to compile the Plugin. Now switch back to the Dualitor - it will notice that you recompiled and automatically reload the Plugin. Now right-click on the player ship Gameobject in the Scene View and select `New / YourFirstProject / Player`. Enter the Sandbox mode. Fly using the arrow keys.
 
-#Run, Debug and Publish
+# Run, Debug and Publish
 
 Running your game in the editor is fine as a first test - but sooner or later, you'll want to publish your game, or run it as a standalone application. That application is called **`DualityLauncher.exe`** and is also available through the editor UI. Click on the `Run Game` button in the toolbar.
 
@@ -243,7 +243,7 @@ To get your game ready for deployment and provide a download for others, select 
 
 Although it might be tempting to hide both source code and game Resources from public access, delivering either of them is highly encouraged! Everyone who plays your game will be able to create mods using the same tools you had - which will be a great contribution to your game's community.
 
-#What next?
+# What next?
 
 If you're reading this, you've probably completed this tutorial. So far so good - but what you've got is hardly a game. There may be a lot of open questions, more than a quick intro article like this can cover. How to proceed? First of all, there is the integrated help system (called "Advisor", as you may recall) and the API reference you can invoke via F1 or by opening `DDoc.chm` from the Duality installation package. It explains a lot of vital concepts and may prove to be a helpful source of information. When encountering problems that you can't seem to solve by yourself or just want to ask some questions, a visit to the [Duality forums](http://forum.adamslair.net/) might pay off, especially the [tutorial section](http://forum.adamslair.net/viewforum.php?f=17) where you can find a lot of other sources for learning.
 
