@@ -1,5 +1,6 @@
 YourProjectFolder/Source/Packages/
 YourProjectFolder/Backup/
+YourProjectFolder/Temp/
 YourProjectFolder/Plugins/*
 !YourProjectFolder/Plugins/GamePlugin.core.dll
 !YourProjectFolder/Plugins/GamePlugin.core.pdb
