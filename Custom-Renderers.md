@@ -190,7 +190,7 @@ The power of this approach is in how pure it is: At its core, you only write dat
 
 For a more complex and versatile implementation sample of a renderer Component that uses `IDrawDevice` directly, take a look at the [SpriteRenderer](https://github.com/AdamsLair/duality/blob/master/Source/Core/Duality/Components/Renderers/SpriteRenderer.cs) implementation.
 
-# Example: A Custum HUD Renderer
+# Example: A Custom HUD Renderer
 
 The following example simply renders the mouse cursor and its position as part of a HUD. Note that, unlike the previous renderer samples, it operates in screen space and uses screen coordinates.
 
