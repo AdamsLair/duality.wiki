@@ -12,3 +12,4 @@ Procedural Animation | Animate by code in Duality! | Yes / Yes | [Docs](https://
 Pathfindax | Pathfinder for Duality. | Yes / Yes | [Github](https://github.com/Barsonax/Pathfindax) / [Forum](http://forum.adamslair.net/viewtopic.php?f=18&t=1061) | 2017-02-12
 YAUI | Yet Another UI plugin. | Yes / Yes | [Github](https://github.com/SirePi/duality-ui) / [Forum](https://forum.adamslair.net/viewtopic.php?f=18&t=940) | 2017-09-05
 Companion plugin | A collection of utilities and nice-to-have features that could one day be part of the Duality Core. | No / Yes | [Github](https://github.com/SirePi/duality-companion) | 2017-09-05
+VS Templates | Visual Studio project templates for core and editor plugins, as well as Component classes. | No / Yes | [Github](https://github.com/Barsonax/DualityVSExtension) | 2017-10-23
