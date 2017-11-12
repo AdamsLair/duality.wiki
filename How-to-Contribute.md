@@ -25,7 +25,7 @@ This might look like a whole lot of work, but really, if you're even starting to
 
 ## Step Two: Be a Plugin Developer
 
-This one of the easier ways to help, and certainly a very independent one. Compared to big players like Unity, the Duality framework hasn't seen nearly as much "man hours" of work and thus lacks certain functionality that you might require or wish for. But thankfully, Duality is a very modular framework as well! There's nothing that stops you from implementing the functionality you need in a distinct Core- or EditorPlugin and then distributing that plugin for others to use. It might feel more like a side-project to Duality instead of actually contributing, but rest assured that this is a task just as vital and helpful as any other, and a lot of Duality's core functionality is implemented in plugins as well! 
+This is one of the easier ways to help, and certainly a very independent one. Compared to big players like Unity, the Duality framework hasn't seen nearly as much "man hours" of work and thus lacks certain functionality that you might require or wish for. But thankfully, Duality is a very modular framework as well! There's nothing that stops you from implementing the functionality you need in a distinct Core- or EditorPlugin and then distributing that plugin for others to use. It might feel more like a side-project to Duality instead of actually contributing, but rest assured that this is a task just as vital and helpful as any other, and a lot of Duality's core functionality is implemented in plugins as well! 
 
 So, how do you proceed? Well, this is mostly your own choice, because you're working in a distinct module that you can shape exactly the way you like. Here are some pointers, though:
 
