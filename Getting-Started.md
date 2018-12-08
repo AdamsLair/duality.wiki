@@ -1,1 +1,1 @@
-The Duality Wiki is now superseded by the new [docs page](http://dualitydocs.adamslair.net). The Getting Started tutorial [has been moved here](https://adamslair.github.io/duality-docs/pages/v2/getting-started.html).
+The Duality Wiki is now superseded by the new [docs page](https://docs.duality2d.net). The Getting Started tutorial [has been moved here](https://docs.duality2d.net/pages/v3/getting-started.html).
