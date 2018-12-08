@@ -1,1 +1,1 @@
-The Duality Wiki is now superseded by the new [docs page](http://dualitydocs.adamslair.net). Of course we're still accepting contributions! Head over to the [docs project on GitHub](https://github.com/AdamsLair/duality-docs) to see how you can help.
+The Duality Wiki is now superseded by the new [docs page](https://docs.duality2d.net). Of course we're still accepting contributions! Head over to the [docs project on GitHub](https://github.com/AdamsLair/duality-docs) to see how you can help.
